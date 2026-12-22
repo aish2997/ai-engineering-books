@@ -1,0 +1,57 @@
+MASTER SERVICES AGREEMENT
+
+This Agreement is made on 1 March 2026 between Tessel Software Inc. (the "Supplier") and Brightwater Logistics Ltd (the "Customer").
+
+1. DEFINITIONS
+1.1 "Services" means the hosted route-planning software and related support described in Schedule 1.
+1.2 "Fees" means the charges payable by the Customer for the Services under clause 5.
+1.3 "Customer Data" means all data that the Customer or its users enter into the Services.
+
+2. TERM AND RENEWAL
+2.1 This Agreement starts on 1 March 2026 and continues for an initial term of thirty-six (36) months.
+2.2 After the initial term this Agreement renews automatically for successive periods of twelve (12) months unless either party gives written notice of non-renewal at least ninety (90) days before the end of the then-current term.
+
+3. SERVICES
+3.1 The Supplier shall provide the Services to the Customer in accordance with Schedule 1.
+3.2 The Supplier may use subcontractors to perform the Services but remains responsible for their acts and omissions.
+
+4. SERVICE LEVELS
+4.1 The Supplier shall make the Services available at least 99.5% of the time in each calendar month, excluding scheduled maintenance notified at least five (5) days in advance.
+4.2 If availability in a calendar month falls below 99.5%, the Customer is entitled to a service credit of 5% of the monthly Fees for each full 0.5% below that level, up to a maximum of 25% of the monthly Fees.
+4.3 Service credits are the Customer's sole remedy for a failure to meet the availability level in clause 4.1.
+
+5. FEES AND PAYMENT
+5.1 The Customer shall pay Fees of USD 18,500 per month, invoiced monthly in advance.
+5.2 The Customer shall pay each undisputed invoice within forty-five (45) days of the invoice date.
+5.3 Overdue amounts bear interest at 4% per year above the base rate of the Bank of England.
+
+6. CONFIDENTIALITY
+6.1 Each party shall keep the other party's Confidential Information confidential and use it only to perform this Agreement.
+6.2 The obligations in this clause 6 continue for five (5) years after termination or expiry of this Agreement.
+
+7. INTELLECTUAL PROPERTY
+7.1 The Supplier retains all intellectual property rights in the Services. The Customer retains all rights in Customer Data.
+
+8. DATA PROTECTION
+8.1 The Supplier shall process personal data contained in Customer Data only on the Customer's documented instructions.
+8.2 The Supplier shall implement appropriate technical and organisational measures to protect Customer Data against unauthorised access, loss or destruction.
+
+9. LIABILITY
+9.1 Neither party excludes liability for death or personal injury caused by negligence, or for fraud.
+9.2 Subject to clause 9.1, each party's total liability under this Agreement in any contract year is limited to 100% of the Fees paid or payable in that contract year.
+9.3 Neither party is liable for loss of profit or for indirect or consequential loss.
+
+10. TERMINATION
+10.1 The Customer may terminate this Agreement for convenience by giving at least sixty (60) days' written notice.
+10.2 Either party may terminate this Agreement immediately by written notice if the other party commits a material breach and fails to remedy it within thirty (30) days of being asked to do so.
+10.3 On termination the Customer shall pay all Fees due up to the date of termination.
+
+11. EXIT
+11.1 For thirty (30) days after termination or expiry, the Supplier shall make Customer Data available for export by the Customer in a commonly used machine-readable format.
+11.2 After that period the Supplier shall delete Customer Data from its systems within sixty (60) days, except where the law requires it to be kept.
+
+12. GENERAL
+12.1 Neither party may assign this Agreement without the other party's prior written consent, which shall not be unreasonably withheld.
+12.2 This Agreement is governed by the laws of England and Wales.
+12.3 The courts of England and Wales have exclusive jurisdiction over any dispute arising out of this Agreement.
+12.4 Notices under this Agreement must be in writing and sent to the addresses set out in Schedule 2.

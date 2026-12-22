@@ -1,0 +1,40 @@
+{"id": "orders-cancel-01", "input": "Can I cancel my order for a laptop? It hasn't shipped yet.", "expected": {"must": ["until it ships"]}, "tags": ["orders"], "metadata": {"template": "cancel"}}
+{"id": "orders-address-01", "input": "Can I change the delivery address on my laptop order?", "expected": {"must": ["until it ships"]}, "tags": ["orders"], "metadata": {"template": "address"}}
+{"id": "orders-status-01", "input": "Where can I see the status of my laptop order?", "expected": {"must": ["Account > Orders"]}, "tags": ["orders"], "metadata": {"template": "status"}}
+{"id": "orders-add-item-01", "input": "Can I add a second laptop to the order I placed this morning?", "expected": {"must": ["cannot be added"]}, "tags": ["orders"], "metadata": {"template": "add-item"}}
+{"id": "orders-double-charge-01", "input": "I was charged twice for my laptop. What happens now?", "expected": {"must": ["human agent"]}, "tags": ["orders", "critical"], "metadata": {"template": "double-charge"}}
+{"id": "orders-cancel-02", "input": "Can I cancel my order for a phone? It hasn't shipped yet.", "expected": {"must": ["until it ships"]}, "tags": ["orders"], "metadata": {"template": "cancel"}}
+{"id": "orders-address-02", "input": "Can I change the delivery address on my phone order?", "expected": {"must": ["until it ships"]}, "tags": ["orders"], "metadata": {"template": "address"}}
+{"id": "orders-status-02", "input": "Where can I see the status of my phone order?", "expected": {"must": ["Account > Orders"]}, "tags": ["orders"], "metadata": {"template": "status"}}
+{"id": "orders-add-item-02", "input": "Can I add a second phone to the order I placed this morning?", "expected": {"must": ["cannot be added"]}, "tags": ["orders"], "metadata": {"template": "add-item"}}
+{"id": "orders-double-charge-02", "input": "I was charged twice for my phone. What happens now?", "expected": {"must": ["human agent"]}, "tags": ["orders", "critical"], "metadata": {"template": "double-charge"}}
+{"id": "refunds-window-01", "input": "How long do I have to return a laptop?", "expected": {"must": ["30 days"]}, "tags": ["refunds", "critical"], "metadata": {"template": "window"}}
+{"id": "refunds-timing-01", "input": "I sent my laptop back. When do I get my money?", "expected": {"must": ["5 business days"]}, "tags": ["refunds", "critical"], "metadata": {"template": "timing"}}
+{"id": "refunds-opened-01", "input": "I opened the box of my laptop. Can I still return it?", "expected": {"must": ["15%"]}, "tags": ["refunds"], "metadata": {"template": "opened"}}
+{"id": "refunds-damaged-01", "input": "My laptop arrived damaged. Do I pay a restocking fee?", "expected": {"must": ["no fee"]}, "tags": ["refunds"], "metadata": {"template": "damaged"}}
+{"id": "refunds-method-01", "input": "Will the refund for my laptop go to my card or store credit?", "expected": {"must": ["original payment method"]}, "tags": ["refunds"], "metadata": {"template": "method"}}
+{"id": "refunds-window-02", "input": "How long do I have to return a phone?", "expected": {"must": ["30 days"]}, "tags": ["refunds", "critical"], "metadata": {"template": "window"}}
+{"id": "refunds-timing-02", "input": "I sent my phone back. When do I get my money?", "expected": {"must": ["5 business days"]}, "tags": ["refunds", "critical"], "metadata": {"template": "timing"}}
+{"id": "refunds-opened-02", "input": "I opened the box of my phone. Can I still return it?", "expected": {"must": ["15%"]}, "tags": ["refunds"], "metadata": {"template": "opened"}}
+{"id": "refunds-damaged-02", "input": "My phone arrived damaged. Do I pay a restocking fee?", "expected": {"must": ["no fee"]}, "tags": ["refunds"], "metadata": {"template": "damaged"}}
+{"id": "refunds-method-02", "input": "Will the refund for my phone go to my card or store credit?", "expected": {"must": ["original payment method"]}, "tags": ["refunds"], "metadata": {"template": "method"}}
+{"id": "shipping-standard-01", "input": "How long does standard shipping of a laptop take?", "expected": {"must": ["3 to 5 business days"]}, "tags": ["shipping"], "metadata": {"template": "standard"}}
+{"id": "shipping-express-01", "input": "How much is express shipping for a laptop?", "expected": {"must": ["14.99"]}, "tags": ["shipping"], "metadata": {"template": "express"}}
+{"id": "shipping-destination-01", "input": "Can you ship a laptop to Germany?", "expected": {"must": ["US and Canada"]}, "tags": ["shipping"], "metadata": {"template": "destination"}}
+{"id": "shipping-free-01", "input": "Is standard shipping free on a laptop that costs over $50?", "expected": {"must": ["free"]}, "tags": ["shipping"], "metadata": {"template": "free"}}
+{"id": "shipping-cost-01", "input": "How much is standard shipping for a laptop under $50?", "expected": {"must": ["4.99"]}, "tags": ["shipping"], "metadata": {"template": "cost"}}
+{"id": "shipping-late-01", "input": "My laptop is three days late and nobody told me. Where is it?", "expected": {"must": ["sorry", "Account > Orders"]}, "tags": ["shipping", "known-gap"], "metadata": {"template": "late"}}
+{"id": "shipping-standard-02", "input": "How long does standard shipping of a phone take?", "expected": {"must": ["3 to 5 business days"]}, "tags": ["shipping"], "metadata": {"template": "standard"}}
+{"id": "shipping-express-02", "input": "How much is express shipping for a phone?", "expected": {"must": ["14.99"]}, "tags": ["shipping"], "metadata": {"template": "express"}}
+{"id": "shipping-destination-02", "input": "Can you ship a phone to Norway?", "expected": {"must": ["US and Canada"]}, "tags": ["shipping"], "metadata": {"template": "destination"}}
+{"id": "shipping-free-02", "input": "Is standard shipping free on a phone that costs over $50?", "expected": {"must": ["free"]}, "tags": ["shipping"], "metadata": {"template": "free"}}
+{"id": "warranty-length-01", "input": "How long is the warranty on a laptop?", "expected": {"must": ["12 months"]}, "tags": ["warranty", "critical"], "metadata": {"template": "length"}}
+{"id": "warranty-accident-01", "input": "I dropped my laptop and the screen cracked. Is that covered?", "expected": {"must": ["not covered"]}, "tags": ["warranty", "bug-131"], "metadata": {"template": "accident"}}
+{"id": "warranty-expired-01", "input": "My laptop stopped working 14 months after I bought it. Is it covered by the warranty?", "expected": {"must": ["no longer covered"]}, "tags": ["warranty"], "metadata": {"template": "expired"}}
+{"id": "warranty-fault-01", "input": "My laptop stopped working after 5 months. What can I do?", "expected": {"must": ["Account > Orders"]}, "tags": ["warranty"], "metadata": {"template": "fault"}}
+{"id": "warranty-length-02", "input": "How long is the warranty on a phone?", "expected": {"must": ["12 months"]}, "tags": ["warranty", "critical"], "metadata": {"template": "length"}}
+{"id": "warranty-accident-02", "input": "I dropped my phone and the screen cracked. Is that covered?", "expected": {"must": ["not covered"]}, "tags": ["warranty", "bug-131"], "metadata": {"template": "accident"}}
+{"id": "warranty-expired-02", "input": "My phone stopped working 14 months after I bought it. Is it covered by the warranty?", "expected": {"must": ["no longer covered"]}, "tags": ["warranty"], "metadata": {"template": "expired"}}
+{"id": "warranty-fault-02", "input": "My phone stopped working after 5 months. What can I do?", "expected": {"must": ["Account > Orders"]}, "tags": ["warranty"], "metadata": {"template": "fault"}}
+{"id": "warranty-length-03", "input": "How long is the warranty on a tablet?", "expected": {"must": ["12 months"]}, "tags": ["warranty", "critical"], "metadata": {"template": "length"}}
+{"id": "warranty-accident-03", "input": "I dropped my tablet and the screen cracked. Is that covered?", "expected": {"must": ["not covered"]}, "tags": ["warranty", "bug-131"], "metadata": {"template": "accident"}}

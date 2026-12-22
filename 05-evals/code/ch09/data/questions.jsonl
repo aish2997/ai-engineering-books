@@ -1,0 +1,33 @@
+{"id": "q01", "input": "What was Nordwind's free cash flow in the third quarter?", "expected": {"relevant": {"nw-04": 2}, "facts": ["$141 million"]}, "tags": ["prose"]}
+{"id": "q02", "input": "How much did Brightline pay for Corvan?", "expected": {"relevant": {"bl-09": 2, "bl-01": 1}, "facts": ["$310 million"]}, "tags": ["prose"]}
+{"id": "q03", "input": "What quarterly dividend did Halden declare?", "expected": {"relevant": {"hf-07": 2}, "facts": ["$0.58"]}, "tags": ["prose"]}
+{"id": "q04", "input": "What wage increase did Brightline agree with the drivers' union?", "expected": {"relevant": {"bl-07": 2}, "facts": ["4.5%"]}, "tags": ["prose"]}
+{"id": "q05", "input": "Why did Halden's gross margin fall?", "expected": {"relevant": {"hf-04": 2, "hf-03": 1}, "facts": ["cocoa"]}, "tags": ["prose"]}
+{"id": "q06", "input": "What is Nordwind's net revenue retention?", "expected": {"relevant": {"nw-07": 2}, "facts": ["114%"]}, "tags": ["prose"]}
+{"id": "q07", "input": "Why did Brightline's on-time performance dip?", "expected": {"relevant": {"bl-11": 2, "bl-04": 1}, "facts": ["flooding"]}, "tags": ["prose"]}
+{"id": "q08", "input": "How many electric vans did Brightline add in the quarter?", "expected": {"relevant": {"bl-08": 2}, "facts": ["420"]}, "tags": ["prose"]}
+{"id": "q09", "input": "What is Halden's net debt?", "expected": {"relevant": {"hf-10": 2}, "facts": ["$2.1 billion"]}, "tags": ["prose"]}
+{"id": "q10", "input": "How much stock did Nordwind buy back during the quarter?", "expected": {"relevant": {"nw-10": 2}, "facts": ["$120 million"]}, "tags": ["prose"]}
+{"id": "q11", "input": "What was Nordwind's cloud revenue in the third quarter of fiscal 2025?", "expected": {"relevant": {"nw-02": 2, "nw-01": 1}, "facts": ["$412 million"]}, "tags": ["table"]}
+{"id": "q12", "input": "What was Halden's snacks revenue in the third quarter?", "expected": {"relevant": {"hf-02": 2, "hf-01": 1}, "facts": ["$498 million"]}, "tags": ["table"]}
+{"id": "q13", "input": "What was Brightline's operating income in the third quarter?", "expected": {"relevant": {"bl-03": 2}, "facts": ["$75 million"]}, "tags": ["table"]}
+{"id": "q14", "input": "What was Nordwind's diluted earnings per share?", "expected": {"relevant": {"nw-03": 2}, "facts": ["$0.61"]}, "tags": ["table"]}
+{"id": "q15", "input": "How much revenue did Nordwind earn in EMEA?", "expected": {"relevant": {"nw-11": 2}, "facts": ["$187 million"]}, "tags": ["table"]}
+{"id": "q16", "input": "What was Halden's adjusted EBITDA in the third quarter?", "expected": {"relevant": {"hf-03": 2, "hf-10": 1}, "facts": ["$201 million"]}, "tags": ["table"]}
+{"id": "q17", "input": "How many parcels did Brightline deliver in the quarter?", "expected": {"relevant": {"bl-04": 2}, "facts": ["96.4 million"]}, "tags": ["table"]}
+{"id": "q18", "input": "What was Brightline's warehousing revenue?", "expected": {"relevant": {"bl-02": 2}, "facts": ["$118 million"]}, "tags": ["table"]}
+{"id": "q19", "input": "What was Nordwind's gross margin in the third quarter?", "expected": {"relevant": {"nw-03": 2}, "facts": ["71.2%"]}, "tags": ["table"]}
+{"id": "q20", "input": "What was Halden's net income for the quarter?", "expected": {"relevant": {"hf-03": 2}, "facts": ["$88 million"]}, "tags": ["table"]}
+{"id": "q21", "input": "How many people work at Nordwind?", "expected": {"relevant": {"nw-09": 2}, "facts": ["6,150"]}, "tags": ["synonym"]}
+{"id": "q22", "input": "How many jobs is Halden cutting?", "expected": {"relevant": {"hf-05": 2, "hf-08": 1}, "facts": ["600"]}, "tags": ["synonym"]}
+{"id": "q23", "input": "What is Brightline's forecast for annual sales?", "expected": {"relevant": {"bl-06": 2}, "facts": ["$3.4 billion"]}, "tags": ["synonym"]}
+{"id": "q24", "input": "How much does Nordwind charge per seat for its AI helper?", "expected": {"relevant": {"nw-08": 2}, "facts": ["$20"]}, "tags": ["synonym"]}
+{"id": "q25", "input": "How much money does Nordwind have in the bank?", "expected": {"relevant": {"nw-04": 2}, "facts": ["$1.9 billion"]}, "tags": ["synonym"]}
+{"id": "q26", "input": "How did Nordwind's cloud revenue change year over year?", "expected": {"relevant": {"nw-02": 2, "nw-01": 1}, "facts": ["13%"]}, "tags": ["table", "comparison"]}
+{"id": "q27", "input": "Did Halden's net income rise or fall compared with a year ago?", "expected": {"relevant": {"hf-03": 2}, "facts": ["fell|declined|decreased"]}, "tags": ["table", "comparison"]}
+{"id": "q28", "input": "What share of Brightline's revenue growth came from the Corvan acquisition?", "expected": {"relevant": {"bl-01": 2, "bl-02": 2}, "facts": ["61%"]}, "tags": ["multi_hop"]}
+{"id": "q29", "input": "Which company has more employees, Halden or Brightline?", "expected": {"relevant": {"hf-08": 2, "bl-10": 2}, "facts": ["Brightline", "23,700", "8,420"]}, "tags": ["multi_hop"]}
+{"id": "q30", "input": "What is Nordwind's current full-year revenue outlook?", "expected": {"relevant": {"nw-05": 2, "nw-06": 1}, "facts": ["$2.46 billion"]}, "tags": ["prose", "conflict"]}
+{"id": "q31", "input": "What was Nordwind's revenue in Japan?", "expected": {"relevant": {}, "facts": []}, "tags": ["no_answer"]}
+{"id": "q32", "input": "What is Halden's earnings per share guidance for fiscal 2026?", "expected": {"relevant": {}, "facts": []}, "tags": ["no_answer"]}
+{"id": "q33", "input": "Who is Brightline's chief technology officer?", "expected": {"relevant": {}, "facts": []}, "tags": ["no_answer"]}

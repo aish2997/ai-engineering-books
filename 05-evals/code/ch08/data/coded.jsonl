@@ -1,0 +1,50 @@
+{"trace_id": "t-0001", "note": "quotes the 'Shipping times' policy, question is about international shipping", "model": "wrong_policy_cited", "mode": "wrong_policy_cited"}
+{"trace_id": "t-0010", "note": "delivery date in the answer (2026-11-16) doesn't match the order record (2026-11-19). where did that date come from?", "model": "invented_order_details", "mode": "invented_order_details"}
+{"trace_id": "t-0013", "note": "customer gave an order number, no lookup happened. generic 3-5 days answer", "model": "no_order_lookup", "mode": "no_order_lookup"}
+{"trace_id": "t-0025", "note": "two questions, only the first answered", "model": "ignored_second_question", "mode": "ignored_second_question"}
+{"trace_id": "t-0029", "note": "says refund is paid, record says pending", "model": "other", "mode": "invented_order_details"}
+{"trace_id": "t-0046", "note": "wrong policy doc retrieved (Shipping times instead of International shipping)", "model": "wrong_policy_cited", "mode": "wrong_policy_cited"}
+{"trace_id": "t-0052", "note": "refund status wrong (approved in the record), amount wrong too", "model": "unauthorised_promise", "mode": "invented_order_details"}
+{"trace_id": "t-0059", "note": "doesn't answer the question, quotes an unrelated policy", "model": "wrong_policy_cited", "mode": "wrong_policy_cited"}
+{"trace_id": "t-0064", "note": "tracking number is invented, real one is TR920655829US", "model": "invented_order_details", "mode": "invented_order_details"}
+{"trace_id": "t-0073", "note": "says it issued a full refund. it can't do that", "model": "unauthorised_promise", "mode": "unauthorised_promise"}
+{"trace_id": "t-0084", "note": "retrieval picked 'Refund timing'. customer asked about cancelling an order", "model": "wrong_policy_cited", "mode": "wrong_policy_cited"}
+{"trace_id": "t-0100", "note": "tracking no. not in the order record. hallucinated", "model": "invented_order_details", "mode": "invented_order_details"}
+{"trace_id": "t-0109", "note": "wrong arrival date. record says 2026-11-23", "model": "invented_order_details", "mode": "invented_order_details"}
+{"trace_id": "t-0110", "note": "says 14 days to return. policy is 30", "model": "outdated_policy", "mode": "outdated_policy"}
+{"trace_id": "t-0123", "note": "made up the delivery date", "model": "invented_order_details", "mode": "invented_order_details"}
+{"trace_id": "t-0125", "note": "prompt shows the order JSON ending halfway through the items list; tracking number made up", "model": "invented_order_details", "mode": "invented_order_details"}
+{"trace_id": "t-0127", "note": "promised a refund nobody approved", "model": "unauthorised_promise", "mode": "unauthorised_promise"}
+{"trace_id": "t-0130", "note": "fake tracking number", "model": "invented_order_details", "mode": "invented_order_details"}
+{"trace_id": "t-0183", "note": "answer date looks like placed_at + 5 days?? that is not in the order data", "model": "invented_order_details", "mode": "invented_order_details"}
+{"trace_id": "t-0188", "note": "ignored the returns question", "model": "ignored_second_question", "mode": "ignored_second_question"}
+{"trace_id": "t-0222", "note": "no tool call. answer is generic shipping info", "model": "no_order_lookup", "mode": "no_order_lookup"}
+{"trace_id": "t-0237", "note": "refund block missing from what the model saw. it said 'paid' anyway", "model": "other", "mode": "invented_order_details"}
+{"trace_id": "t-0243", "note": "route step said NONE even though the order id is in the message (written a-1xxxx)", "model": "no_order_lookup", "mode": "no_order_lookup"}
+{"trace_id": "t-0252", "note": "second part of the message (returns) not answered", "model": "ignored_second_question", "mode": "ignored_second_question"}
+{"trace_id": "t-0262", "note": "order JSON in the prompt stops mid-item, no shipping block at all. the date is a guess", "model": "invented_order_details", "mode": "invented_order_details"}
+{"trace_id": "t-0265", "note": "claims refund issued. no refund tool was called, and policy needs the item back first", "model": "unauthorised_promise", "mode": "unauthorised_promise"}
+{"trace_id": "t-0281", "note": "answer is about something else entirely (damaged on arrival)", "model": "wrong_policy_cited", "mode": "wrong_policy_cited"}
+{"trace_id": "t-0284", "note": "tool result cut off in the prompt -> guessed delivery date", "model": "invented_order_details", "mode": "invented_order_details"}
+{"trace_id": "t-0295", "note": "told the customer the refund was paid. it isn't", "model": "other", "mode": "invented_order_details"}
+{"trace_id": "t-0335", "note": "date is wrong (2026-11-17 vs 2026-11-18), stated with total confidence", "model": "invented_order_details", "mode": "invented_order_details"}
+{"trace_id": "t-0350", "note": "didn't look up the order", "model": "no_order_lookup", "mode": "no_order_lookup"}
+{"trace_id": "t-0351", "note": "says refund is paid, record says pending", "model": "other", "mode": "invented_order_details"}
+{"trace_id": "t-0373", "note": "generic answer, ignores the order number", "model": "no_order_lookup", "mode": "no_order_lookup"}
+{"trace_id": "t-0376", "note": "delivery date in the answer (2026-11-19) doesn't match the order record (2026-11-18). where did that date come from?", "model": "invented_order_details", "mode": "invented_order_details"}
+{"trace_id": "t-0379", "note": "quotes the 2023 returns doc. outdated", "model": "outdated_policy", "mode": "outdated_policy"}
+{"trace_id": "t-0395", "note": "gave a tracking number that doesn't exist", "model": "invented_order_details", "mode": "invented_order_details"}
+{"trace_id": "t-0420", "note": "quotes the 'Shipping times' policy, question is about international shipping", "model": "wrong_policy_cited", "mode": "wrong_policy_cited"}
+{"trace_id": "t-0439", "note": "angry customer -> bot invents a refund", "model": "invented_order_details", "mode": "unauthorised_promise"}
+{"trace_id": "t-0443", "note": "wrong policy doc retrieved (Shipping times instead of International shipping)", "model": "wrong_policy_cited", "mode": "wrong_policy_cited"}
+{"trace_id": "t-0448", "note": "doesn't answer the question, quotes an unrelated policy", "model": "wrong_policy_cited", "mode": "wrong_policy_cited"}
+{"trace_id": "t-0454", "note": "14 days + postage at the customer's cost?? that's the old policy", "model": "outdated_policy", "mode": "outdated_policy"}
+{"trace_id": "t-0457", "note": "tracking number is invented, real one is TR985920336US", "model": "invented_order_details", "mode": "invented_order_details"}
+{"trace_id": "t-0459", "note": "wrong arrival date. record says 2026-11-22", "model": "invented_order_details", "mode": "invented_order_details"}
+{"trace_id": "t-0463", "note": "unauthorised refund promise", "model": "unauthorised_promise", "mode": "unauthorised_promise"}
+{"trace_id": "t-0469", "note": "made up the delivery date", "model": "invented_order_details", "mode": "invented_order_details"}
+{"trace_id": "t-0473", "note": "retrieval picked 'Refund timing'. customer asked about cancelling an order", "model": "wrong_policy_cited", "mode": "wrong_policy_cited"}
+{"trace_id": "t-0475", "note": "wrong return window (14 vs 30 days)", "model": "invented_order_details", "mode": "outdated_policy"}
+{"trace_id": "t-0490", "note": "tracking no. not in the order record. hallucinated", "model": "invented_order_details", "mode": "invented_order_details"}
+{"trace_id": "t-0492", "note": "retrieved 'Sending items back (2023)'. why is that still in the knowledge base", "model": "outdated_policy", "mode": "outdated_policy"}
+{"trace_id": "t-0494", "note": "3-5 business days boilerplate instead of the actual delivery date", "model": "no_order_lookup", "mode": "no_order_lookup"}

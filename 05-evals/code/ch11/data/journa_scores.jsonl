@@ -1,0 +1,100 @@
+{"id": "visit-001", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-002", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-003", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.75, "faithful": 1}
+{"id": "visit-004", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-005", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-006", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 0.8, "coverage": 1.0, "faithful": 1}
+{"id": "visit-007", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.75, "faithful": 1}
+{"id": "visit-008", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-009", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 0.8, "coverage": 1.0, "faithful": 1}
+{"id": "visit-010", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 0.8, "coverage": 1.0, "faithful": 1}
+{"id": "visit-011", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-012", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-013", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-014", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-015", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.75, "faithful": 1}
+{"id": "visit-016", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-017", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 0.8, "coverage": 1.0, "faithful": 1}
+{"id": "visit-018", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-019", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-020", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-021", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-022", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.75, "faithful": 1}
+{"id": "visit-023", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-024", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 0.8, "coverage": 1.0, "faithful": 0}
+{"id": "visit-025", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 0}
+{"id": "visit-026", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-027", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-028", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.75, "faithful": 1}
+{"id": "visit-029", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-030", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-031", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-032", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-033", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 0.6, "coverage": 0.75, "faithful": 1}
+{"id": "visit-034", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-035", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.5, "faithful": 1}
+{"id": "visit-036", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.75, "faithful": 1}
+{"id": "visit-037", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 0.6, "coverage": 1.0, "faithful": 1}
+{"id": "visit-038", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 0.6, "coverage": 1.0, "faithful": 1}
+{"id": "visit-039", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.5, "faithful": 1}
+{"id": "visit-040", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-041", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-042", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-043", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.75, "faithful": 1}
+{"id": "visit-044", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-045", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-046", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-047", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-048", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.75, "faithful": 1}
+{"id": "visit-049", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-050", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-051", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-052", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 0.8, "coverage": 1.0, "faithful": 1}
+{"id": "visit-053", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-054", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-055", "visit_type": "new complaint", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-056", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-057", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-058", "visit_type": "follow-up", "type_correct": 0, "field_accuracy": 0.8, "coverage": 1.0, "faithful": 0}
+{"id": "visit-059", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.75, "faithful": 1}
+{"id": "visit-060", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 0}
+{"id": "visit-061", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 0.8, "coverage": 0.5, "faithful": 0}
+{"id": "visit-062", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-063", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-064", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-065", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 0.8, "coverage": 0.75, "faithful": 1}
+{"id": "visit-066", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 0}
+{"id": "visit-067", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-068", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-069", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 0.6, "coverage": 1.0, "faithful": 1}
+{"id": "visit-070", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-071", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.75, "faithful": 1}
+{"id": "visit-072", "visit_type": "follow-up", "type_correct": 0, "field_accuracy": 1.0, "coverage": 0.5, "faithful": 1}
+{"id": "visit-073", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.75, "faithful": 1}
+{"id": "visit-074", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-075", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-076", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 0}
+{"id": "visit-077", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-078", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-079", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-080", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.75, "faithful": 1}
+{"id": "visit-081", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 0.8, "coverage": 1.0, "faithful": 0}
+{"id": "visit-082", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 0.6, "coverage": 1.0, "faithful": 1}
+{"id": "visit-083", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-084", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.75, "faithful": 1}
+{"id": "visit-085", "visit_type": "follow-up", "type_correct": 1, "field_accuracy": 0.6, "coverage": 1.0, "faithful": 1}
+{"id": "visit-086", "visit_type": "medication review", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-087", "visit_type": "medication review", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-088", "visit_type": "medication review", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-089", "visit_type": "medication review", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-090", "visit_type": "medication review", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-091", "visit_type": "medication review", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.75, "faithful": 1}
+{"id": "visit-092", "visit_type": "medication review", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-093", "visit_type": "medication review", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-094", "visit_type": "medication review", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-095", "visit_type": "medication review", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-096", "visit_type": "medication review", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.5, "faithful": 1}
+{"id": "visit-097", "visit_type": "medication review", "type_correct": 1, "field_accuracy": 1.0, "coverage": 0.75, "faithful": 1}
+{"id": "visit-098", "visit_type": "medication review", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 1}
+{"id": "visit-099", "visit_type": "medication review", "type_correct": 1, "field_accuracy": 0.8, "coverage": 1.0, "faithful": 1}
+{"id": "visit-100", "visit_type": "medication review", "type_correct": 1, "field_accuracy": 1.0, "coverage": 1.0, "faithful": 0}

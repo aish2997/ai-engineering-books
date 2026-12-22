@@ -1,0 +1,5 @@
+# Only for the Hugging Face walkthrough (ch01/hf_next_token.py).
+# The rest of the chapter runs on the standard library.
+transformers>=5.0
+tokenizers>=0.23
+torch>=2.0

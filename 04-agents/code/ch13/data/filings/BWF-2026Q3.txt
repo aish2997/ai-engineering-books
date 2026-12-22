@@ -1,0 +1,22 @@
+## header
+Brightwater Foods Corporation
+Form 10-Q for the quarterly period ended September 30, 2026 (Q3 2026)
+(in thousands of US dollars, except per-share amounts)
+
+## income_statement
+                                       Q3 2026     Q3 2025
+Net sales                            1,284,300   1,190,200
+Cost of goods sold                     911,900     856,900
+Gross profit                           372,400     333,300
+Marketing and distribution             201,700     188,400
+General and administrative              74,400      70,100
+Operating income                        96,300      74,800
+Net income                              61,900      47,300
+Diluted earnings per share                0.48        0.37
+
+## highlights
+Volume growth of 4.1% in chilled ready meals offset a decline in frozen desserts.
+Input-cost inflation eased, with wheat and dairy costs down 6% from the prior-year quarter.
+
+## outlook
+The company raised its full-year net sales growth guidance to a range of 6% to 7%.

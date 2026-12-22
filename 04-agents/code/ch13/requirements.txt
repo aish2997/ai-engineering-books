@@ -1,0 +1,4 @@
+# Only the tool walkthrough (webhook_app.py, webhook_demo.py, test_webhook.py) needs these.
+# Versions are the ones the chapter was run with.
+fastapi==0.165.0
+httpx==0.29.0

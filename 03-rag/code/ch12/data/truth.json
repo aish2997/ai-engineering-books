@@ -1,0 +1,590 @@
+{
+ "entities": [
+  {
+   "id": "NORD",
+   "type": "Company",
+   "name": "Nordholm Industrier",
+   "names": [
+    "Nordholm Industrier",
+    "Nordholm Industrier AB",
+    "Nordholm Industrier AB (publ)",
+    "NORD",
+    "Nordholm"
+   ],
+   "listed": true
+  },
+  {
+   "id": "VNTR",
+   "type": "Company",
+   "name": "Vintra Software",
+   "names": [
+    "Vintra Software",
+    "Vintra Software AB",
+    "VNTR",
+    "Vintra"
+   ],
+   "listed": true
+  },
+  {
+   "id": "SOLV",
+   "type": "Company",
+   "name": "Solvik Energi",
+   "names": [
+    "Solvik Energi",
+    "Solvik Energi ASA",
+    "SOLV",
+    "Solvik"
+   ],
+   "listed": true
+  },
+  {
+   "id": "BREN",
+   "type": "Company",
+   "name": "Brenna Retail",
+   "names": [
+    "Brenna Retail",
+    "Brenna Retail A/S",
+    "BREN",
+    "Brenna"
+   ],
+   "listed": true
+  },
+  {
+   "id": "KALD",
+   "type": "Company",
+   "name": "Kaldera Pharma",
+   "names": [
+    "Kaldera Pharma",
+    "Kaldera Pharma Oyj",
+    "KALD",
+    "Kaldera"
+   ],
+   "listed": true
+  },
+  {
+   "id": "tessmar",
+   "type": "Company",
+   "name": "Tessmar Pumpen",
+   "names": [
+    "Tessmar Pumpen",
+    "Tessmar Pumpen GmbH",
+    "Tessmar"
+   ],
+   "listed": false
+  },
+  {
+   "id": "fakturo",
+   "type": "Company",
+   "name": "Fakturo",
+   "names": [
+    "Fakturo",
+    "Fakturo AS"
+   ],
+   "listed": false
+  },
+  {
+   "id": "fjellvind",
+   "type": "Company",
+   "name": "Fjellvind Kraft",
+   "names": [
+    "Fjellvind Kraft",
+    "Fjellvind Kraft AS"
+   ],
+   "listed": false
+  },
+  {
+   "id": "koge",
+   "type": "Company",
+   "name": "Køge Logistik",
+   "names": [
+    "Køge Logistik",
+    "Køge Logistik A/S",
+    "Koge Logistik"
+   ],
+   "listed": false
+  },
+  {
+   "id": "renavix",
+   "type": "Company",
+   "name": "Renavix Biologics",
+   "names": [
+    "Renavix Biologics",
+    "Renavix Biologics Oy"
+   ],
+   "listed": false
+  },
+  {
+   "id": "polarstal",
+   "type": "Company",
+   "name": "Polarstål",
+   "names": [
+    "Polarstål",
+    "Polarstål AS",
+    "Polarstal AS"
+   ],
+   "listed": false
+  },
+  {
+   "id": "hallsta",
+   "type": "Company",
+   "name": "Hallsta Gjuteri",
+   "names": [
+    "Hallsta Gjuteri",
+    "Hallsta Gjuteri AB"
+   ],
+   "listed": false
+  },
+  {
+   "id": "lumen",
+   "type": "Company",
+   "name": "Lumen Datacenter",
+   "names": [
+    "Lumen Datacenter",
+    "Lumen Datacenter AB"
+   ],
+   "listed": false
+  },
+  {
+   "id": "frysvik",
+   "type": "Company",
+   "name": "Frysvik Transport",
+   "names": [
+    "Frysvik Transport",
+    "Frysvik Transport A/S"
+   ],
+   "listed": false
+  },
+  {
+   "id": "arctic",
+   "type": "Company",
+   "name": "Arctic Compute",
+   "names": [
+    "Arctic Compute",
+    "Arctic Compute AS"
+   ],
+   "listed": false
+  },
+  {
+   "id": "orlen",
+   "type": "Company",
+   "name": "Orlen Therapeutics",
+   "names": [
+    "Orlen Therapeutics",
+    "Orlen Therapeutics Inc"
+   ],
+   "listed": false
+  },
+  {
+   "id": "marine",
+   "type": "Company",
+   "name": "Nordholm Marine",
+   "names": [
+    "Nordholm Marine",
+    "Nordholm Marine AS"
+   ],
+   "listed": false
+  },
+  {
+   "id": "ahlberg",
+   "type": "Person",
+   "name": "Karin Ahlberg",
+   "names": [
+    "Karin Ahlberg"
+   ]
+  },
+  {
+   "id": "mats",
+   "type": "Person",
+   "name": "Mats Lindqvist",
+   "names": [
+    "Mats Lindqvist"
+   ]
+  },
+  {
+   "id": "bergstrom",
+   "type": "Person",
+   "name": "Jonas Bergström",
+   "names": [
+    "Jonas Bergström",
+    "Jonas Bergstrom"
+   ]
+  },
+  {
+   "id": "sandberg",
+   "type": "Person",
+   "name": "Elin Sandberg",
+   "names": [
+    "Elin Sandberg",
+    "E. Sandberg"
+   ]
+  },
+  {
+   "id": "hassan",
+   "type": "Person",
+   "name": "Amira Hassan",
+   "names": [
+    "Amira Hassan"
+   ]
+  },
+  {
+   "id": "haugen",
+   "type": "Person",
+   "name": "Ingrid Haugen",
+   "names": [
+    "Ingrid Haugen"
+   ]
+  },
+  {
+   "id": "dahl",
+   "type": "Person",
+   "name": "Per Dahl",
+   "names": [
+    "Per Dahl"
+   ]
+  },
+  {
+   "id": "thomsen",
+   "type": "Person",
+   "name": "Mikkel Thomsen",
+   "names": [
+    "Mikkel Thomsen"
+   ]
+  },
+  {
+   "id": "kragh",
+   "type": "Person",
+   "name": "Sofie Kragh",
+   "names": [
+    "Sofie Kragh"
+   ]
+  },
+  {
+   "id": "virtanen",
+   "type": "Person",
+   "name": "Helena Virtanen",
+   "names": [
+    "Helena Virtanen",
+    "H. Virtanen"
+   ]
+  },
+  {
+   "id": "koskinen",
+   "type": "Person",
+   "name": "Antti Koskinen",
+   "names": [
+    "Antti Koskinen"
+   ]
+  },
+  {
+   "id": "nystrom",
+   "type": "Person",
+   "name": "Birgitta Nyström",
+   "names": [
+    "Birgitta Nyström",
+    "Birgitta Nystrom",
+    "B. Nyström"
+   ]
+  },
+  {
+   "id": "aalto",
+   "type": "Person",
+   "name": "Henrik Aalto",
+   "names": [
+    "Henrik Aalto",
+    "H. Aalto"
+   ]
+  },
+  {
+   "id": "ekdahl",
+   "type": "Person",
+   "name": "Lars Ekdahl",
+   "names": [
+    "Lars Ekdahl",
+    "L. Ekdahl"
+   ]
+  },
+  {
+   "id": "maria",
+   "type": "Person",
+   "name": "Maria Lindqvist",
+   "names": [
+    "Maria Lindqvist",
+    "M. Lindqvist"
+   ]
+  },
+  {
+   "id": "solheim",
+   "type": "Person",
+   "name": "Greta Solheim",
+   "names": [
+    "Greta Solheim"
+   ]
+  },
+  {
+   "id": "brandt",
+   "type": "Person",
+   "name": "Oskar Brandt",
+   "names": [
+    "Oskar Brandt"
+   ]
+  },
+  {
+   "id": "rask",
+   "type": "Person",
+   "name": "Camilla Rask",
+   "names": [
+    "Camilla Rask",
+    "C. Rask"
+   ]
+  },
+  {
+   "id": "tangen",
+   "type": "Person",
+   "name": "Liv Tangen",
+   "names": [
+    "Liv Tangen"
+   ]
+  },
+  {
+   "id": "sjoberg",
+   "type": "Person",
+   "name": "Erik Sjöberg",
+   "names": [
+    "Erik Sjöberg",
+    "Erik Sjoberg"
+   ]
+  }
+ ],
+ "edges": [
+  [
+   "Amira Hassan",
+   "EXECUTIVE_OF",
+   "Vintra Software"
+  ],
+  [
+   "Antti Koskinen",
+   "EXECUTIVE_OF",
+   "Kaldera Pharma"
+  ],
+  [
+   "Birgitta Nyström",
+   "BOARD_MEMBER_OF",
+   "Nordholm Industrier"
+  ],
+  [
+   "Birgitta Nyström",
+   "BOARD_MEMBER_OF",
+   "Solvik Energi"
+  ],
+  [
+   "Camilla Rask",
+   "BOARD_MEMBER_OF",
+   "Brenna Retail"
+  ],
+  [
+   "Camilla Rask",
+   "EXECUTIVE_OF",
+   "Frysvik Transport"
+  ],
+  [
+   "Elin Sandberg",
+   "EXECUTIVE_OF",
+   "Vintra Software"
+  ],
+  [
+   "Erik Sjöberg",
+   "BOARD_MEMBER_OF",
+   "Vintra Software"
+  ],
+  [
+   "Fakturo",
+   "SUBSIDIARY_OF",
+   "Vintra Software"
+  ],
+  [
+   "Fakturo",
+   "SUPPLIES",
+   "Brenna Retail"
+  ],
+  [
+   "Fjellvind Kraft",
+   "SUBSIDIARY_OF",
+   "Solvik Energi"
+  ],
+  [
+   "Frysvik Transport",
+   "SUPPLIES",
+   "Brenna Retail"
+  ],
+  [
+   "Frysvik Transport",
+   "SUPPLIES",
+   "Kaldera Pharma"
+  ],
+  [
+   "Greta Solheim",
+   "BOARD_MEMBER_OF",
+   "Kaldera Pharma"
+  ],
+  [
+   "Greta Solheim",
+   "BOARD_MEMBER_OF",
+   "Nordholm Marine"
+  ],
+  [
+   "Hallsta Gjuteri",
+   "SUPPLIES",
+   "Nordholm Industrier"
+  ],
+  [
+   "Helena Virtanen",
+   "EXECUTIVE_OF",
+   "Kaldera Pharma"
+  ],
+  [
+   "Henrik Aalto",
+   "BOARD_MEMBER_OF",
+   "Kaldera Pharma"
+  ],
+  [
+   "Henrik Aalto",
+   "BOARD_MEMBER_OF",
+   "Vintra Software"
+  ],
+  [
+   "Ingrid Haugen",
+   "EXECUTIVE_OF",
+   "Solvik Energi"
+  ],
+  [
+   "Jonas Bergström",
+   "EXECUTIVE_OF",
+   "Vintra Software"
+  ],
+  [
+   "Kaldera Pharma",
+   "SUPPLIES",
+   "Orlen Therapeutics"
+  ],
+  [
+   "Karin Ahlberg",
+   "EXECUTIVE_OF",
+   "Nordholm Industrier"
+  ],
+  [
+   "Køge Logistik",
+   "SUBSIDIARY_OF",
+   "Brenna Retail"
+  ],
+  [
+   "Lars Ekdahl",
+   "BOARD_MEMBER_OF",
+   "Nordholm Industrier"
+  ],
+  [
+   "Lars Ekdahl",
+   "EXECUTIVE_OF",
+   "Polarstål"
+  ],
+  [
+   "Liv Tangen",
+   "BOARD_MEMBER_OF",
+   "Solvik Energi"
+  ],
+  [
+   "Lumen Datacenter",
+   "SUPPLIES",
+   "Brenna Retail"
+  ],
+  [
+   "Lumen Datacenter",
+   "SUPPLIES",
+   "Vintra Software"
+  ],
+  [
+   "Maria Lindqvist",
+   "BOARD_MEMBER_OF",
+   "Kaldera Pharma"
+  ],
+  [
+   "Maria Lindqvist",
+   "BOARD_MEMBER_OF",
+   "Renavix Biologics"
+  ],
+  [
+   "Mats Lindqvist",
+   "BOARD_MEMBER_OF",
+   "Tessmar Pumpen"
+  ],
+  [
+   "Mats Lindqvist",
+   "EXECUTIVE_OF",
+   "Nordholm Industrier"
+  ],
+  [
+   "Mikkel Thomsen",
+   "EXECUTIVE_OF",
+   "Brenna Retail"
+  ],
+  [
+   "Nordholm Industrier",
+   "SUPPLIES",
+   "Kaldera Pharma"
+  ],
+  [
+   "Oskar Brandt",
+   "BOARD_MEMBER_OF",
+   "Brenna Retail"
+  ],
+  [
+   "Per Dahl",
+   "EXECUTIVE_OF",
+   "Solvik Energi"
+  ],
+  [
+   "Polarstål",
+   "SUPPLIES",
+   "Nordholm Industrier"
+  ],
+  [
+   "Polarstål",
+   "SUPPLIES",
+   "Solvik Energi"
+  ],
+  [
+   "Renavix Biologics",
+   "SUBSIDIARY_OF",
+   "Kaldera Pharma"
+  ],
+  [
+   "Sofie Kragh",
+   "EXECUTIVE_OF",
+   "Brenna Retail"
+  ],
+  [
+   "Solvik Energi",
+   "SUPPLIES",
+   "Arctic Compute"
+  ],
+  [
+   "Solvik Energi",
+   "SUPPLIES",
+   "Brenna Retail"
+  ],
+  [
+   "Solvik Energi",
+   "SUPPLIES",
+   "Nordholm Marine"
+  ],
+  [
+   "Tessmar Pumpen",
+   "SUBSIDIARY_OF",
+   "Nordholm Industrier"
+  ],
+  [
+   "Tessmar Pumpen",
+   "SUPPLIES",
+   "Kaldera Pharma"
+  ]
+ ]
+}

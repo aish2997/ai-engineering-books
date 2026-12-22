@@ -1,0 +1,4 @@
+# Core: everything in the book runs offline with only these two.
+pytest>=8
+# Needed only for live mode (EVALBOOK_LIVE=1), which calls a real model.
+anthropic>=1.0

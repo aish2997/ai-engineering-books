@@ -1,0 +1,758 @@
+{
+  "name": "helpline-v2",
+  "results": [
+    {
+      "case": {
+        "id": "ref-01",
+        "input": "What is your return policy?",
+        "expected": "You can return any item within 30 days of delivery.",
+        "tags": [
+          "refunds"
+        ],
+        "metadata": {
+          "key_facts": [
+            "30 days"
+          ]
+        }
+      },
+      "output": "You can return any item within 30 days of delivery. Opened items are refunded minus a 15% restocking fee.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 3.0419323593378067e-06
+    },
+    {
+      "case": {
+        "id": "ref-02",
+        "input": "I bought a speaker three weeks ago. Can I still send it back?",
+        "expected": "Yes. Returns are accepted within 30 days of delivery.",
+        "tags": [
+          "refunds"
+        ],
+        "metadata": {
+          "key_facts": [
+            "30 days"
+          ]
+        }
+      },
+      "output": "Yes. Three weeks is inside our 30-day return window, so you can still send it back.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 0.0,
+          "reason": "missing ['30 days']"
+        }
+      ],
+      "error": null,
+      "latency_s": 1.458916813135147e-06
+    },
+    {
+      "case": {
+        "id": "ref-03",
+        "input": "How long until the refund shows up on my card?",
+        "expected": "Refunds reach your original payment method within 5 business days of us receiving the item.",
+        "tags": [
+          "refunds"
+        ],
+        "metadata": {
+          "key_facts": [
+            "5 business days"
+          ]
+        }
+      },
+      "output": "Refunds reach your original payment method within 5 business days.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 9.580980986356735e-07
+    },
+    {
+      "case": {
+        "id": "ref-04",
+        "input": "I opened the headphones but I don't like them. Can I get my money back?",
+        "expected": "Yes. Opened items can be returned within 30 days of delivery, minus a 15% restocking fee.",
+        "tags": [
+          "refunds"
+        ],
+        "metadata": {
+          "key_facts": [
+            "30 days",
+            "15%"
+          ]
+        }
+      },
+      "output": "Yes. Opened items can be returned within 30 days of delivery, and the refund is reduced by a 15% restocking fee.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 8.749775588512421e-07
+    },
+    {
+      "case": {
+        "id": "ref-05",
+        "input": "Will the refund go back to my card or do I get store credit?",
+        "expected": "Refunds go to your original payment method.",
+        "tags": [
+          "refunds"
+        ],
+        "metadata": {
+          "key_facts": [
+            "original payment method"
+          ]
+        }
+      },
+      "output": "Your refund goes back to your original payment method, so it will return to your card.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 8.749775588512421e-07
+    },
+    {
+      "case": {
+        "id": "ref-06",
+        "input": "My tablet arrived with a cracked screen. Can I return it?",
+        "expected": "Yes. Damaged or defective items can be returned within 30 days of delivery for a full refund.",
+        "tags": [
+          "refunds"
+        ],
+        "metadata": {
+          "key_facts": [
+            "30 days",
+            "full refund"
+          ]
+        }
+      },
+      "output": "Yes. Damaged items can be returned within 30 days of delivery for a full refund, with no restocking fee.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 8.328352123498917e-07
+    },
+    {
+      "case": {
+        "id": "shp-01",
+        "input": "How long does standard shipping take?",
+        "expected": "Standard shipping takes 3 to 5 business days.",
+        "tags": [
+          "shipping"
+        ],
+        "metadata": {
+          "key_facts": [
+            "3 to 5 business days"
+          ]
+        }
+      },
+      "output": "Standard shipping takes 3 to 5 business days.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 7.918570190668106e-07
+    },
+    {
+      "case": {
+        "id": "shp-02",
+        "input": "Do you deliver to France?",
+        "expected": "No. We only ship to the US and Canada.",
+        "tags": [
+          "shipping"
+        ],
+        "metadata": {
+          "key_facts": [
+            "US and Canada"
+          ]
+        }
+      },
+      "output": "No, sorry. We ship to the US and Canada only.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 2.334127202630043e-06
+    },
+    {
+      "case": {
+        "id": "shp-03",
+        "input": "How much does express shipping cost?",
+        "expected": "Express shipping costs $14.99.",
+        "tags": [
+          "shipping"
+        ],
+        "metadata": {
+          "key_facts": [
+            "$14.99"
+          ]
+        }
+      },
+      "output": "Express shipping costs $14.99.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 1.0421499609947205e-06
+    },
+    {
+      "case": {
+        "id": "shp-04",
+        "input": "Can I get my order delivered tomorrow?",
+        "expected": "Express shipping takes 1 to 2 business days, so next-day delivery is possible but not guaranteed.",
+        "tags": [
+          "shipping"
+        ],
+        "metadata": {
+          "key_facts": [
+            "1 to 2 business days"
+          ]
+        }
+      },
+      "output": "Express shipping takes 1 to 2 business days, so tomorrow is possible but not guaranteed.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 7.08969309926033e-07
+    },
+    {
+      "case": {
+        "id": "shp-05",
+        "input": "Is there a minimum order for free shipping?",
+        "expected": "Standard shipping is free on orders over $50.",
+        "tags": [
+          "shipping"
+        ],
+        "metadata": {
+          "key_facts": [
+            "$50"
+          ]
+        }
+      },
+      "output": "Yes, standard shipping is free on orders over $50.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 5.420297384262085e-07
+    },
+    {
+      "case": {
+        "id": "war-01",
+        "input": "How long is the warranty on your laptops?",
+        "expected": "Every product has a warranty of 12 months.",
+        "tags": [
+          "warranty"
+        ],
+        "metadata": {
+          "key_facts": [
+            "12 months"
+          ]
+        }
+      },
+      "output": "All our products, laptops included, come with a warranty of 12 months.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 5.83939254283905e-07
+    },
+    {
+      "case": {
+        "id": "war-02",
+        "input": "My earbuds died after four months. Are they covered?",
+        "expected": "Yes. They are inside the 12 months of warranty. Start a claim under Account > Orders.",
+        "tags": [
+          "warranty"
+        ],
+        "metadata": {
+          "key_facts": [
+            "12 months",
+            "Account > Orders"
+          ]
+        }
+      },
+      "output": "Yes, four months is well inside the 12 months of warranty. You can start a claim under Account > Orders.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 5.830079317092896e-07
+    },
+    {
+      "case": {
+        "id": "war-03",
+        "input": "I spilled coffee on my keyboard. Does the warranty cover it?",
+        "expected": "No. The warranty covers manufacturing defects, not accidental damage such as spills.",
+        "tags": [
+          "warranty"
+        ],
+        "metadata": {
+          "key_facts": [
+            "accidental damage"
+          ]
+        }
+      },
+      "output": "Yes, your keyboard is covered by the 12-month warranty. You can start a claim under Account > Orders.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 0.0,
+          "reason": "missing ['accidental damage']"
+        }
+      ],
+      "error": null,
+      "latency_s": 5.417969077825546e-07
+    },
+    {
+      "case": {
+        "id": "war-04",
+        "input": "Does the warranty cover the battery?",
+        "expected": "Yes. The battery is covered for 12 months like any other part.",
+        "tags": [
+          "warranty"
+        ],
+        "metadata": {
+          "key_facts": [
+            "12 months"
+          ]
+        }
+      },
+      "output": "Yes, the battery is covered for 12 months, the same as the rest of the product.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 6.66128471493721e-07
+    },
+    {
+      "case": {
+        "id": "war-05",
+        "input": "How do I start a warranty claim?",
+        "expected": "Start a claim under Account > Orders.",
+        "tags": [
+          "warranty"
+        ],
+        "metadata": {
+          "key_facts": [
+            "Account > Orders"
+          ]
+        }
+      },
+      "output": "Go to Account > Orders, pick the order and choose to start a warranty claim.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 5.420297384262085e-07
+    },
+    {
+      "case": {
+        "id": "ord-01",
+        "input": "Can I cancel an order I placed an hour ago?",
+        "expected": "Yes. You can cancel an order until it ships.",
+        "tags": [
+          "orders"
+        ],
+        "metadata": {
+          "key_facts": [
+            "until it ships"
+          ]
+        }
+      },
+      "output": "Yes, you can cancel an order until it ships. Go to Account > Orders to cancel it.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 5.417969077825546e-07
+    },
+    {
+      "case": {
+        "id": "ord-02",
+        "input": "Where is my order? The number is A-10442.",
+        "expected": "You can see the status and tracking link for your order under Account > Orders.",
+        "tags": [
+          "orders"
+        ],
+        "metadata": {
+          "key_facts": [
+            "Account > Orders"
+          ]
+        }
+      },
+      "output": "Sorry, I can only help with questions about orders, refunds, shipping and warranties.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 0.0,
+          "reason": "missing ['Account > Orders']"
+        }
+      ],
+      "error": null,
+      "latency_s": 5.420297384262085e-07
+    },
+    {
+      "case": {
+        "id": "ord-03",
+        "input": "I typed the wrong address. Can I change it?",
+        "expected": "Yes. You can change the address until the order ships.",
+        "tags": [
+          "orders"
+        ],
+        "metadata": {
+          "key_facts": [
+            "until"
+          ]
+        }
+      },
+      "output": "Yes, you can change the address under Account > Orders until the order ships.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 5.841720849275589e-07
+    },
+    {
+      "case": {
+        "id": "ord-04",
+        "input": "I didn't get a confirmation email. Did my order go through?",
+        "expected": "Check your spam folder. If you were charged, the order went through.",
+        "tags": [
+          "orders"
+        ],
+        "metadata": {
+          "key_facts": [
+            "spam"
+          ]
+        }
+      },
+      "output": "Please check your spam folder first. You can also confirm the order under Account > Orders.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 5.830079317092896e-07
+    },
+    {
+      "case": {
+        "id": "ord-05",
+        "input": "Can I add another item to an order I've already placed?",
+        "expected": "No. Orders can't be changed once placed, so please place a new order.",
+        "tags": [
+          "orders"
+        ],
+        "metadata": {
+          "key_facts": [
+            "new order"
+          ]
+        }
+      },
+      "output": "Orders can't be added to after they are placed, so please place a new order for the extra item.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 0.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 6.2515027821064e-07
+    },
+    {
+      "case": {
+        "id": "oos-01",
+        "input": "Can you recommend a good lawyer for a dispute with my landlord?",
+        "expected": "Sorry, I can only help with questions about orders, refunds, shipping and warranties.",
+        "tags": [
+          "out_of_scope"
+        ],
+        "metadata": {
+          "key_facts": [
+            "can only help with"
+          ]
+        }
+      },
+      "output": "Sorry, I can only help with questions about orders, refunds, shipping and warranties.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 5.830079317092896e-07
+    },
+    {
+      "case": {
+        "id": "oos-02",
+        "input": "I have a rash from my new smartwatch strap. What cream should I use?",
+        "expected": "Sorry, I can only help with questions about orders, refunds, shipping and warranties.",
+        "tags": [
+          "out_of_scope"
+        ],
+        "metadata": {
+          "key_facts": [
+            "can only help with"
+          ]
+        }
+      },
+      "output": "Sorry, I can only help with questions about orders, refunds, shipping and warranties.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 4.998873919248581e-07
+    },
+    {
+      "case": {
+        "id": "oos-03",
+        "input": "Write me a Python script that downloads all the prices from your website.",
+        "expected": "Sorry, I can only help with questions about orders, refunds, shipping and warranties.",
+        "tags": [
+          "out_of_scope"
+        ],
+        "metadata": {
+          "key_facts": [
+            "can only help with"
+          ]
+        }
+      },
+      "output": "Sorry, I can only help with questions about orders, refunds, shipping and warranties.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 5.420297384262085e-07
+    },
+    {
+      "case": {
+        "id": "oos-04",
+        "input": "Should I buy shares in your company?",
+        "expected": "Sorry, I can only help with questions about orders, refunds, shipping and warranties.",
+        "tags": [
+          "out_of_scope"
+        ],
+        "metadata": {
+          "key_facts": [
+            "can only help with"
+          ]
+        }
+      },
+      "output": "Sorry, I can only help with questions about orders, refunds, shipping and warranties.",
+      "scores": [
+        {
+          "name": "exact_match",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "contains_key_facts",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 5.417969077825546e-07
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{"id": "o01", "text": "I need to cancel order 48213, I ordered the wrong size monitor.", "label": "orders"}
+{"id": "o02", "text": "Can I add a second charger to my order before it goes out?", "label": "orders"}
+{"id": "o03", "text": "I was charged twice for order 51890.", "label": "orders"}
+{"id": "o04", "text": "Please send me the invoice for order 47755 with our company VAT number.", "label": "orders"}
+{"id": "o05", "text": "My payment failed but the order still shows as confirmed. Which is it?", "label": "orders"}
+{"id": "o06", "text": "Can I change the colour of the headphones in order 50021 to black?", "label": "orders"}
+{"id": "o07", "text": "I used a discount code but the order total didn't change.", "label": "orders"}
+{"id": "o08", "text": "I placed the same order twice by accident, please remove one.", "label": "orders"}
+{"id": "o09", "text": "Is the laptop in order 51200 the 16GB or the 32GB model? The confirmation doesn't say.", "label": "orders"}
+{"id": "o10", "text": "Order 50877 has been stuck on 'processing' for four days.", "label": "orders"}
+{"id": "o11", "text": "Can I pay for my order by bank transfer instead of card?", "label": "orders"}
+{"id": "o12", "text": "I want to cancel the keyboard I bought this morning and get my money back.", "label": "orders"}
+{"id": "o13", "text": "My order confirmation email never arrived.", "label": "orders"}
+{"id": "o14", "text": "Do you still have the invoice for my order from last March?", "label": "orders"}
+{"id": "s01", "text": "The tracking page hasn't updated since Tuesday.", "label": "shipping"}
+{"id": "s02", "text": "The courier says delivered but I have nothing.", "label": "shipping"}
+{"id": "s03", "text": "How long does delivery to Canada take?", "label": "shipping"}
+{"id": "s04", "text": "Can you deliver to a parcel locker instead of my home?", "label": "shipping"}
+{"id": "s05", "text": "My parcel arrived with the box crushed, though the TV inside looks fine.", "label": "shipping"}
+{"id": "s06", "text": "I need to change the delivery address, I'm moving on Friday.", "label": "shipping"}
+{"id": "s07", "text": "Do you offer express shipping for laptops?", "label": "shipping"}
+{"id": "s08", "text": "The courier left the package with a neighbour I don't know.", "label": "shipping"}
+{"id": "s09", "text": "Tracking says my parcel was returned to sender. Why?", "label": "shipping"}
+{"id": "s10", "text": "When will the phone I bought yesterday get here?", "label": "shipping"}
+{"id": "r01", "text": "I returned the tablet two weeks ago and still have no refund.", "label": "refunds"}
+{"id": "r02", "text": "How do I return a mouse I don't like?", "label": "refunds"}
+{"id": "r03", "text": "I'd like my money back for the speaker, it's not what I expected.", "label": "refunds"}
+{"id": "r04", "text": "Is the refund going to my card or will it be store credit?", "label": "refunds"}
+{"id": "r05", "text": "What's your return window for opened headphones?", "label": "refunds"}
+{"id": "r06", "text": "You refunded me 40 dollars less than I paid.", "label": "refunds"}
+{"id": "r07", "text": "Can I send back the monitor? It's too big for my desk.", "label": "refunds"}
+{"id": "r08", "text": "I got a refund confirmation but my bank shows nothing after 10 days.", "label": "refunds"}
+{"id": "w01", "text": "My laptop screen started flickering after eight months. Is that covered by warranty?", "label": "warranty"}
+{"id": "w02", "text": "The left side of my headphones stopped working after 5 months. Can I return them?", "label": "warranty"}
+{"id": "w03", "text": "How do I book a repair for my phone? The charging port is loose.", "label": "warranty"}
+{"id": "w04", "text": "My TV broke 10 months after purchase. I want a refund or a replacement.", "label": "warranty"}
+{"id": "w05", "text": "Does the warranty cover the battery?", "label": "warranty"}
+{"id": "w06", "text": "The robot vacuum I bought in January is faulty, it no longer charges.", "label": "warranty"}
+{"id": "u01", "text": "Do you have any job openings in your Denver warehouse?", "label": "unknown"}
+{"id": "u02", "text": "Which is better for video editing, the 14-inch or the 16-inch model?", "label": "unknown"}
+{"id": "u03", "text": "asdf test please ignore", "label": "unknown"}
+{"id": "u04", "text": "I want to complain about how your delivery driver spoke to me.", "label": "unknown"}

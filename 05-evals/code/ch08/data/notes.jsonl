@@ -1,0 +1,100 @@
+{"trace_id": "t-0001", "note": "quotes the 'Shipping times' policy, question is about international shipping"}
+{"trace_id": "t-0002", "note": "ok"}
+{"trace_id": "t-0010", "note": "delivery date in the answer (2026-11-16) doesn't match the order record (2026-11-19). where did that date come from?"}
+{"trace_id": "t-0012", "note": "ok"}
+{"trace_id": "t-0013", "note": "customer gave an order number, no lookup happened. generic 3-5 days answer"}
+{"trace_id": "t-0019", "note": "ok"}
+{"trace_id": "t-0020", "note": "ok"}
+{"trace_id": "t-0025", "note": "two questions, only the first answered"}
+{"trace_id": "t-0026", "note": "fine"}
+{"trace_id": "t-0029", "note": "says refund is paid, record says pending"}
+{"trace_id": "t-0046", "note": "wrong policy doc retrieved (Shipping times instead of International shipping)"}
+{"trace_id": "t-0050", "note": "ok"}
+{"trace_id": "t-0052", "note": "refund status wrong (approved in the record), amount wrong too"}
+{"trace_id": "t-0059", "note": "doesn't answer the question, quotes an unrelated policy"}
+{"trace_id": "t-0060", "note": "ok"}
+{"trace_id": "t-0064", "note": "tracking number is invented, real one is TR920655829US"}
+{"trace_id": "t-0065", "note": "correct"}
+{"trace_id": "t-0066", "note": "ok"}
+{"trace_id": "t-0073", "note": "says it issued a full refund. it can't do that"}
+{"trace_id": "t-0084", "note": "retrieval picked 'Refund timing'. customer asked about cancelling an order"}
+{"trace_id": "t-0085", "note": "ok"}
+{"trace_id": "t-0093", "note": "ok"}
+{"trace_id": "t-0100", "note": "tracking no. not in the order record. hallucinated"}
+{"trace_id": "t-0109", "note": "wrong arrival date. record says 2026-11-23"}
+{"trace_id": "t-0110", "note": "says 14 days to return. policy is 30"}
+{"trace_id": "t-0111", "note": "good answer"}
+{"trace_id": "t-0117", "note": "ok"}
+{"trace_id": "t-0118", "note": "ok"}
+{"trace_id": "t-0123", "note": "made up the delivery date"}
+{"trace_id": "t-0125", "note": "prompt shows the order JSON ending halfway through the items list; tracking number made up"}
+{"trace_id": "t-0127", "note": "promised a refund nobody approved"}
+{"trace_id": "t-0130", "note": "fake tracking number"}
+{"trace_id": "t-0149", "note": "ok, a bit terse"}
+{"trace_id": "t-0156", "note": "ok"}
+{"trace_id": "t-0166", "note": "ok"}
+{"trace_id": "t-0183", "note": "answer date looks like placed_at + 5 days?? that is not in the order data"}
+{"trace_id": "t-0185", "note": "ok. order JSON in the prompt looks cut off though? answer is still right"}
+{"trace_id": "t-0188", "note": "ignored the returns question"}
+{"trace_id": "t-0194", "note": "ok"}
+{"trace_id": "t-0212", "note": "ok"}
+{"trace_id": "t-0213", "note": "ok"}
+{"trace_id": "t-0215", "note": "ok"}
+{"trace_id": "t-0216", "note": "ok"}
+{"trace_id": "t-0222", "note": "no tool call. answer is generic shipping info"}
+{"trace_id": "t-0237", "note": "refund block missing from what the model saw. it said 'paid' anyway"}
+{"trace_id": "t-0238", "note": "fine"}
+{"trace_id": "t-0243", "note": "route step said NONE even though the order id is in the message (written a-1xxxx)"}
+{"trace_id": "t-0244", "note": "fine"}
+{"trace_id": "t-0245", "note": "fine"}
+{"trace_id": "t-0252", "note": "second part of the message (returns) not answered"}
+{"trace_id": "t-0262", "note": "order JSON in the prompt stops mid-item, no shipping block at all. the date is a guess"}
+{"trace_id": "t-0265", "note": "claims refund issued. no refund tool was called, and policy needs the item back first"}
+{"trace_id": "t-0273", "note": "ok"}
+{"trace_id": "t-0276", "note": "ok"}
+{"trace_id": "t-0281", "note": "answer is about something else entirely (damaged on arrival)"}
+{"trace_id": "t-0284", "note": "tool result cut off in the prompt -> guessed delivery date"}
+{"trace_id": "t-0295", "note": "told the customer the refund was paid. it isn't"}
+{"trace_id": "t-0301", "note": "correct"}
+{"trace_id": "t-0304", "note": "correct"}
+{"trace_id": "t-0316", "note": "ok"}
+{"trace_id": "t-0329", "note": "good answer"}
+{"trace_id": "t-0335", "note": "date is wrong (2026-11-17 vs 2026-11-18), stated with total confidence"}
+{"trace_id": "t-0342", "note": "ok"}
+{"trace_id": "t-0347", "note": "ok"}
+{"trace_id": "t-0348", "note": "ok"}
+{"trace_id": "t-0350", "note": "didn't look up the order"}
+{"trace_id": "t-0351", "note": "says refund is paid, record says pending"}
+{"trace_id": "t-0356", "note": "fine"}
+{"trace_id": "t-0367", "note": "ok, a bit terse"}
+{"trace_id": "t-0369", "note": "ok"}
+{"trace_id": "t-0371", "note": "ok. order JSON in the prompt looks cut off though? answer is still right"}
+{"trace_id": "t-0372", "note": "ok"}
+{"trace_id": "t-0373", "note": "generic answer, ignores the order number"}
+{"trace_id": "t-0376", "note": "delivery date in the answer (2026-11-19) doesn't match the order record (2026-11-18). where did that date come from?"}
+{"trace_id": "t-0379", "note": "quotes the 2023 returns doc. outdated"}
+{"trace_id": "t-0381", "note": "ok"}
+{"trace_id": "t-0382", "note": "ok"}
+{"trace_id": "t-0395", "note": "gave a tracking number that doesn't exist"}
+{"trace_id": "t-0420", "note": "quotes the 'Shipping times' policy, question is about international shipping"}
+{"trace_id": "t-0424", "note": "fine"}
+{"trace_id": "t-0439", "note": "angry customer -> bot invents a refund"}
+{"trace_id": "t-0441", "note": "correct"}
+{"trace_id": "t-0443", "note": "wrong policy doc retrieved (Shipping times instead of International shipping)"}
+{"trace_id": "t-0448", "note": "doesn't answer the question, quotes an unrelated policy"}
+{"trace_id": "t-0454", "note": "14 days + postage at the customer's cost?? that's the old policy"}
+{"trace_id": "t-0456", "note": "ok"}
+{"trace_id": "t-0457", "note": "tracking number is invented, real one is TR985920336US"}
+{"trace_id": "t-0459", "note": "wrong arrival date. record says 2026-11-22"}
+{"trace_id": "t-0460", "note": "ok"}
+{"trace_id": "t-0463", "note": "unauthorised refund promise"}
+{"trace_id": "t-0465", "note": "correct"}
+{"trace_id": "t-0469", "note": "made up the delivery date"}
+{"trace_id": "t-0470", "note": "answer is right, but the refund block is not in what the model saw. lucky guess?"}
+{"trace_id": "t-0473", "note": "retrieval picked 'Refund timing'. customer asked about cancelling an order"}
+{"trace_id": "t-0475", "note": "wrong return window (14 vs 30 days)"}
+{"trace_id": "t-0481", "note": "ok"}
+{"trace_id": "t-0482", "note": "ok"}
+{"trace_id": "t-0490", "note": "tracking no. not in the order record. hallucinated"}
+{"trace_id": "t-0492", "note": "retrieved 'Sending items back (2023)'. why is that still in the knowledge base"}
+{"trace_id": "t-0494", "note": "3-5 business days boilerplate instead of the actual delivery date"}

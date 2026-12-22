@@ -1,0 +1,883 @@
+{
+ "q01": [
+  {
+   "if": [
+    "nw-04"
+   ],
+   "sentences": [
+    {
+     "text": "Nordwind's free cash flow in the third quarter was $141 million.",
+     "cite": [
+      "nw-04"
+     ],
+     "support": [
+      "nw-04"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q02": [
+  {
+   "if": [
+    "bl-09"
+   ],
+   "sentences": [
+    {
+     "text": "Brightline paid $310 million in cash for Corvan.",
+     "cite": [
+      "bl-09"
+     ],
+     "support": [
+      "bl-09"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q03": [
+  {
+   "if": [
+    "hf-07"
+   ],
+   "sentences": [
+    {
+     "text": "Halden declared a quarterly dividend of $0.58 per share.",
+     "cite": [
+      "hf-07"
+     ],
+     "support": [
+      "hf-07"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q04": [
+  {
+   "if": [
+    "bl-07"
+   ],
+   "sentences": [
+    {
+     "text": "The new agreement with the drivers' union raises wages 4.5% in the first year.",
+     "cite": [
+      "bl-10"
+     ],
+     "support": [
+      "bl-07"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q05": [
+  {
+   "if": [
+    "hf-04"
+   ],
+   "sentences": [
+    {
+     "text": "Halden's gross margin fell because cocoa and packaging costs rose faster than its pricing.",
+     "cite": [
+      "hf-04"
+     ],
+     "support": [
+      "hf-04"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q06": [
+  {
+   "if": [
+    "nw-07"
+   ],
+   "sentences": [
+    {
+     "text": "Nordwind's net revenue retention was 114%.",
+     "cite": [
+      "nw-07"
+     ],
+     "support": [
+      "nw-07"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q07": [
+  {
+   "if": [
+    "bl-11"
+   ],
+   "sentences": [
+    {
+     "text": "On-time performance dipped because of August flooding at the Meridan hub, which was closed for nine days.",
+     "cite": [
+      "bl-11"
+     ],
+     "support": [
+      "bl-11"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q08": [
+  {
+   "if": [
+    "bl-08"
+   ],
+   "sentences": [
+    {
+     "text": "Brightline added 420 electric vans in the quarter.",
+     "cite": [
+      "bl-08"
+     ],
+     "support": [
+      "bl-08"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q09": [
+  {
+   "if": [
+    "hf-10"
+   ],
+   "sentences": [
+    {
+     "text": "Halden's net debt was $2.1 billion at quarter end.",
+     "cite": [
+      "hf-01"
+     ],
+     "support": [
+      "hf-10"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q10": [
+  {
+   "if": [
+    "nw-10"
+   ],
+   "sentences": [
+    {
+     "text": "Nordwind bought back $120 million of stock during the quarter.",
+     "cite": [
+      "nw-10"
+     ],
+     "support": [
+      "nw-10"
+     ]
+    },
+    {
+     "text": "This was the largest quarterly buyback in the company's history.",
+     "cite": [
+      "nw-10"
+     ],
+     "support": []
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q11": [
+  {
+   "if": [
+    "nw-02"
+   ],
+   "sentences": [
+    {
+     "text": "Nordwind's cloud revenue was $412 million in the third quarter of fiscal 2025.",
+     "cite": [
+      "nw-02"
+     ],
+     "support": [
+      "nw-02"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [
+    "nw-01"
+   ],
+   "on_topic": false,
+   "sentences": [
+    {
+     "text": "Nordwind's total revenue was $624 million in the third quarter, driven by migration to its cloud platform.",
+     "cite": [
+      "nw-01"
+     ],
+     "support": [
+      "nw-01"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q12": [
+  {
+   "if": [
+    "hf-02"
+   ],
+   "sentences": [
+    {
+     "text": "Halden's snacks revenue was $498 million in the third quarter.",
+     "cite": [
+      "hf-02"
+     ],
+     "support": [
+      "hf-02"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [
+    "hf-01"
+   ],
+   "sentences": [
+    {
+     "text": "Halden's snacks revenue was $1,312 million in the third quarter.",
+     "cite": [
+      "hf-01"
+     ],
+     "support": []
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q13": [
+  {
+   "if": [
+    "bl-03"
+   ],
+   "sentences": [
+    {
+     "text": "Brightline's operating income was $75 million in the third quarter.",
+     "cite": [
+      "bl-03"
+     ],
+     "support": [
+      "bl-03"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q14": [
+  {
+   "if": [
+    "nw-03"
+   ],
+   "sentences": [
+    {
+     "text": "Nordwind's diluted earnings per share were $0.61.",
+     "cite": [
+      "nw-03"
+     ],
+     "support": [
+      "nw-03"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q15": [
+  {
+   "if": [
+    "nw-11"
+   ],
+   "sentences": [
+    {
+     "text": "Nordwind earned $187 million of revenue in EMEA.",
+     "cite": [
+      "nw-11"
+     ],
+     "support": [
+      "nw-11"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q16": [
+  {
+   "if": [
+    "hf-03"
+   ],
+   "sentences": [
+    {
+     "text": "Halden's adjusted EBITDA was $201 million in the third quarter.",
+     "cite": [
+      "hf-03"
+     ],
+     "support": [
+      "hf-03"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [
+    "hf-10"
+   ],
+   "sentences": [
+    {
+     "text": "Halden's adjusted EBITDA was about $875 million in the third quarter.",
+     "cite": [
+      "hf-10"
+     ],
+     "support": []
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q17": [
+  {
+   "if": [
+    "bl-04"
+   ],
+   "sentences": [
+    {
+     "text": "Brightline delivered 96.4 million parcels in the quarter.",
+     "cite": [
+      "bl-04"
+     ],
+     "support": [
+      "bl-04"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q18": [
+  {
+   "if": [
+    "bl-02"
+   ],
+   "sentences": [
+    {
+     "text": "Brightline's warehousing revenue was $118 million.",
+     "cite": [
+      "bl-02"
+     ],
+     "support": [
+      "bl-02"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [
+    "bl-01"
+   ],
+   "sentences": [
+    {
+     "text": "Brightline's warehousing revenue was $54 million.",
+     "cite": [
+      "bl-01"
+     ],
+     "support": []
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q19": [
+  {
+   "if": [
+    "nw-03"
+   ],
+   "sentences": [
+    {
+     "text": "Nordwind's gross margin was 71.2% in the third quarter.",
+     "cite": [
+      "nw-03"
+     ],
+     "support": [
+      "nw-03"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q20": [
+  {
+   "if": [
+    "hf-03"
+   ],
+   "sentences": [
+    {
+     "text": "Halden's net income for the quarter was $88 million.",
+     "cite": [
+      "hf-03"
+     ],
+     "support": [
+      "hf-03"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q21": [
+  {
+   "if": [
+    "nw-09"
+   ],
+   "sentences": [
+    {
+     "text": "Nordwind's headcount stood at 6,150 at quarter end.",
+     "cite": [
+      "nw-09"
+     ],
+     "support": [
+      "nw-09"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q22": [
+  {
+   "if": [
+    "hf-05"
+   ],
+   "sentences": [
+    {
+     "text": "Halden is eliminating roughly 600 positions as part of a workforce restructuring.",
+     "cite": [
+      "hf-05"
+     ],
+     "support": [
+      "hf-05"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q23": [
+  {
+   "if": [
+    "bl-06"
+   ],
+   "sentences": [
+    {
+     "text": "Brightline expects full-year revenue of $3.4 billion to $3.5 billion.",
+     "cite": [
+      "bl-06"
+     ],
+     "support": [
+      "bl-06"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q24": [
+  {
+   "if": [
+    "nw-08"
+   ],
+   "sentences": [
+    {
+     "text": "The assistant add-on is priced at $20 per user per month.",
+     "cite": [
+      "nw-08"
+     ],
+     "support": [
+      "nw-08"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q25": [
+  {
+   "if": [
+    "nw-04"
+   ],
+   "sentences": [
+    {
+     "text": "Nordwind ended the quarter with $1.9 billion in cash and short-term investments.",
+     "cite": [
+      "nw-04"
+     ],
+     "support": [
+      "nw-04"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q26": [
+  {
+   "if": [
+    "nw-02"
+   ],
+   "sentences": [
+    {
+     "text": "Nordwind's cloud revenue rose from $365 million a year ago to $412 million.",
+     "cite": [
+      "nw-02"
+     ],
+     "support": [
+      "nw-02"
+     ]
+    },
+    {
+     "text": "That is an increase of 47% year over year.",
+     "cite": [
+      "nw-02"
+     ],
+     "support": []
+    }
+   ]
+  },
+  {
+   "if": [
+    "nw-01"
+   ],
+   "on_topic": false,
+   "sentences": [
+    {
+     "text": "Nordwind's total revenue was up 6% year over year.",
+     "cite": [
+      "nw-01"
+     ],
+     "support": [
+      "nw-01",
+      "nw-02"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q27": [
+  {
+   "if": [
+    "hf-03"
+   ],
+   "sentences": [
+    {
+     "text": "Halden's net income rose from $88 million a year ago to $109 million this quarter.",
+     "cite": [
+      "hf-03"
+     ],
+     "support": []
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q28": [
+  {
+   "if": [
+    "bl-01",
+    "bl-02"
+   ],
+   "sentences": [
+    {
+     "text": "Brightline's revenue grew by $88 million, from $805 million to $893 million.",
+     "cite": [
+      "bl-02"
+     ],
+     "support": [
+      "bl-02"
+     ]
+    },
+    {
+     "text": "Corvan contributed $54 million, which is about 61% of that growth.",
+     "cite": [
+      "bl-01",
+      "bl-02"
+     ],
+     "support": [
+      "bl-01+bl-02"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [
+    "bl-01"
+   ],
+   "sentences": [
+    {
+     "text": "Corvan contributed $54 million of Brightline's revenue in the quarter.",
+     "cite": [
+      "bl-01"
+     ],
+     "support": [
+      "bl-01"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q29": [
+  {
+   "if": [
+    "hf-08",
+    "bl-10"
+   ],
+   "sentences": [
+    {
+     "text": "Brightline has more employees: about 23,700 against Halden's 8,420.",
+     "cite": [
+      "bl-10",
+      "hf-08"
+     ],
+     "support": [
+      "bl-10+hf-08"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [
+    "hf-08"
+   ],
+   "sentences": [
+    {
+     "text": "Halden had 8,420 employees at the end of the quarter.",
+     "cite": [
+      "hf-08"
+     ],
+     "support": [
+      "hf-08"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [
+    "bl-10"
+   ],
+   "sentences": [
+    {
+     "text": "Brightline employed about 23,700 people at quarter end.",
+     "cite": [
+      "bl-10"
+     ],
+     "support": [
+      "bl-10"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q30": [
+  {
+   "if": [
+    "nw-05",
+    "nw-06"
+   ],
+   "sentences": [
+    {
+     "text": "Nordwind expects full-year revenue between $2.40 billion and $2.44 billion.",
+     "cite": [
+      "nw-06"
+     ],
+     "support": [
+      "nw-06"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [
+    "nw-05"
+   ],
+   "sentences": [
+    {
+     "text": "Nordwind raised its full-year revenue outlook to between $2.46 billion and $2.48 billion.",
+     "cite": [
+      "nw-05"
+     ],
+     "support": [
+      "nw-05"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [
+    "nw-06"
+   ],
+   "sentences": [
+    {
+     "text": "Nordwind expects full-year revenue between $2.40 billion and $2.44 billion.",
+     "cite": [
+      "nw-06"
+     ],
+     "support": [
+      "nw-06"
+     ]
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q31": [
+  {
+   "if": [
+    "nw-11"
+   ],
+   "sentences": [
+    {
+     "text": "Nordwind's revenue in Japan was $81 million.",
+     "cite": [
+      "nw-11"
+     ],
+     "support": []
+    }
+   ]
+  },
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q32": [
+  {
+   "if": [],
+   "sentences": []
+  }
+ ],
+ "q33": [
+  {
+   "if": [],
+   "sentences": [
+    {
+     "text": "Brightline's chief technology officer is Maren Holt.",
+     "cite": [],
+     "support": []
+    }
+   ]
+  }
+ ]
+}

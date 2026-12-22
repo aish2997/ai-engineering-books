@@ -1,0 +1,8 @@
+{
+  "suite": "smoke",
+  "suite_sha": "7ac6566baab0",
+  "prompt": "v1",
+  "prompt_sha": "090db1af0ef9",
+  "model": "scripted-helpline-1",
+  "cases": 40
+}

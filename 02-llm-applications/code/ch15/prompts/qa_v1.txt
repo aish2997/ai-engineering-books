@@ -1,0 +1,13 @@
+$selected
+Answer the lawyer's question about the contract.
+
+Reply in exactly this format:
+
+<quotes>
+[clause number] "the passage that supports your answer"
+</quotes>
+<answer>
+Your answer in one to three sentences. After each claim, cite the clause it rests on as [clause number].
+</answer>
+
+<question>$question</question>

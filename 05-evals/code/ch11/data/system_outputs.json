@@ -1,0 +1,104 @@
+{
+  "v1": {
+    "visit_type": "new complaint",
+    "record": {
+      "chief_complaint": "Right knee pain, 3 weeks",
+      "symptoms": [
+        "Knee pain",
+        "swelling"
+      ],
+      "medications": [
+        "Ibuprofen 400mg three times daily"
+      ],
+      "allergies": [],
+      "follow_up_days": 14
+    },
+    "summary": "You came in with pain in your right knee. Take ibuprofen 400 mg three times a day with food for one week, and avoid running. If your knee is not better in two weeks, come back and we will arrange an X-ray."
+  },
+  "v2": {
+    "visit_type": "follow-up",
+    "record": {
+      "chief_complaint": "Follow-up for high blood pressure",
+      "symptoms": [
+        "morning headaches"
+      ],
+      "medications": [
+        "amlodipine 5 mg once daily"
+      ],
+      "allergies": [
+        "penicillin"
+      ],
+      "follow_up_days": 28
+    },
+    "summary": "Your blood pressure is still higher than we want. Keep taking amlodipine 5 mg every morning, keep measuring your blood pressure at home and cut down on salt. Come back in four weeks."
+  },
+  "v3": {
+    "visit_type": "medication review",
+    "record": {
+      "chief_complaint": "Medication review for type 2 diabetes",
+      "symptoms": [
+        "stomach upset"
+      ],
+      "medications": [
+        "metformin 500 mg twice daily",
+        "atorvastatin 20 mg at night"
+      ],
+      "allergies": [],
+      "follow_up_days": 90
+    },
+    "summary": "Your diabetes control has improved: your HbA1c went from 8.1 to 7.2. Continue metformin 500 mg twice a day. Have a blood test in three months and then come to see us."
+  },
+  "v4": {
+    "visit_type": "new complaint",
+    "record": {
+      "chief_complaint": "Dry cough for ten days",
+      "symptoms": [
+        "dry cough",
+        "sore throat",
+        "fever"
+      ],
+      "medications": [
+        "paracetamol 500 mg up to four times daily"
+      ],
+      "allergies": [
+        "aspirin"
+      ],
+      "follow_up_days": null
+    },
+    "summary": "Your cough is most likely caused by a virus, so you do not need antibiotics. You can take paracetamol 500 mg up to four times a day if your throat hurts. Come back if you develop a fever or if the cough lasts more than three weeks."
+  },
+  "v5": {
+    "visit_type": "follow-up",
+    "record": {
+      "chief_complaint": "Asthma follow-up",
+      "symptoms": [
+        "night-time cough"
+      ],
+      "medications": [
+        "beclometasone 100 micrograms two puffs twice daily"
+      ],
+      "allergies": [],
+      "follow_up_days": 42
+    },
+    "summary": "We are adding a preventer inhaler: beclometasone 100 micrograms, two puffs twice a day. Rinse your mouth after using it. Keep your salbutamol inhaler for when you need it. The new inhaler will cure your asthma within six weeks, when we will see you again."
+  },
+  "v6": {
+    "visit_type": "follow-up",
+    "record": {
+      "chief_complaint": "Dizziness",
+      "symptoms": [
+        "dizziness on standing"
+      ],
+      "medications": [
+        "ramipril 5 mg once daily",
+        "aspirin 75 mg once daily",
+        "bendroflumethiazide 2.5 mg once daily"
+      ],
+      "allergies": [
+        "None"
+      ],
+      "follow_up_days": 14
+    },
+    "summary": "Your dizziness is probably because your blood pressure is low. Stop taking bendroflumethiazide. Continue ramipril 5 mg and aspirin 75 mg once a day. Stand up slowly, and come back in two weeks so we can check your blood pressure."
+  }
+}

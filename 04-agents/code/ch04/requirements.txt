@@ -1,0 +1,2 @@
+# Chapter 4: the official Model Context Protocol SDK. The chapter was run with mcp 2.3.0.
+mcp>=2.3,<3

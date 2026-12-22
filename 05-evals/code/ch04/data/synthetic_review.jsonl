@@ -1,0 +1,13 @@
+{"id": "syn-009", "decision": "reject", "reason": "ambiguous", "note": "could be a cancel or a return question; no single correct answer"}
+{"id": "syn-014", "decision": "reject", "reason": "preamble", "note": "model added 'Sure! Here is a customer message' before the message"}
+{"id": "syn-015", "decision": "reject", "reason": "ambiguous", "note": "could be a cancel or a return question; no single correct answer"}
+{"id": "syn-022", "decision": "reject", "reason": "repeat", "note": "same question as the previous variant with a different greeting"}
+{"id": "syn-028", "decision": "reject", "reason": "repeat", "note": "same question as the previous variant with a different greeting"}
+{"id": "syn-032", "decision": "reject", "reason": "preamble", "note": "model added 'Sure! Here is a customer message' before the message"}
+{"id": "syn-034", "decision": "reject", "reason": "repeat", "note": "same question as the previous variant with a different greeting"}
+{"id": "syn-040", "decision": "reject", "reason": "repeat", "note": "same question as the previous variant with a different greeting"}
+{"id": "syn-050", "decision": "reject", "reason": "preamble", "note": "model added 'Sure! Here is a customer message' before the message"}
+{"id": "syn-058", "decision": "reject", "reason": "off_policy", "note": "asks about a trade-in discount; there is no policy on that, so the expected answer attached to the case is wrong"}
+{"id": "syn-064", "decision": "reject", "reason": "off_policy", "note": "asks about a trade-in discount; there is no policy on that, so the expected answer attached to the case is wrong"}
+{"id": "syn-068", "decision": "reject", "reason": "preamble", "note": "model added 'Sure! Here is a customer message' before the message"}
+{"id": "syn-070", "decision": "reject", "reason": "off_policy", "note": "asks about a trade-in discount; there is no policy on that, so the expected answer attached to the case is wrong"}

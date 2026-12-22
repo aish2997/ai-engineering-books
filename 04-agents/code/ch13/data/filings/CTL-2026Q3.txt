@@ -1,0 +1,29 @@
+## header
+Castellan Logistics plc
+Interim report for the quarter ended September 30, 2026 (Q3 2026)
+(in millions of US dollars, except per-share amounts)
+
+## income_statement
+The group reports by operating segment. Segment results are set out in the three segment tables.
+Consolidated totals, after central costs and eliminations, are given in Note 4 of the printed report.
+
+## segment_freight
+                                       Q3 2026     Q3 2025
+Segment revenue                          301.2       288.4
+Segment operating income                  21.4        19.9
+
+## segment_warehousing
+                                       Q3 2026     Q3 2025
+Segment revenue                          144.8       131.0
+Segment operating income                  17.7        15.2
+
+## segment_last_mile
+                                       Q3 2026     Q3 2025
+Segment revenue                           96.5       102.3
+Segment operating income                 (3.8)         1.1
+
+## highlights
+Freight volumes held up despite lower spot rates. Last-mile margins fell after the loss of a large retail contract.
+
+## outlook
+The board expects full-year operating income in line with market expectations.

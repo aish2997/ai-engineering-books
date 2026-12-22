@@ -1,0 +1,5 @@
+# Only for the scripts that run a real embedding model (real_model, limits_real,
+# shorten, and solutions ex3 and ex4). Everything else in this folder needs
+# only the standard library.
+sentence-transformers>=5
+numpy>=2

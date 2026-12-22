@@ -1,0 +1,79 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement (the "Agreement") is made on 1 March 2025 (the "Effective Date") between Tessel Data Systems, Inc., a Delaware corporation ("Supplier"), and Harbourline Freight Ltd, a company registered in England and Wales ("Customer").
+
+1. DEFINITIONS
+1.1 "Affiliate" means any entity that controls, is controlled by, or is under common control with a party.
+1.2 "Business Day" means a day other than a Saturday, Sunday or public holiday in England.
+1.3 "Customer Data" means all data that Customer or its users submit to the Services.
+1.4 "Fees" means the charges set out in clause 4.
+1.5 "Initial Term" means the period set out in clause 3.1.
+1.6 "Services" means the hosted shipment-tracking platform and support described in Schedule 1.
+
+2. SERVICES AND SERVICE LEVELS
+2.1 Supplier shall provide the Services to Customer with reasonable skill and care from the Effective Date.
+2.2 Supplier shall make the Services available at least 99.9% of the time in each calendar month, excluding scheduled maintenance notified at least 5 Business Days in advance.
+2.3 If availability in a calendar month falls below the level in clause 2.2, Customer is entitled to a service credit of 5% of the monthly Fees for each full 0.5% of shortfall, up to a maximum of 25% of the monthly Fees.
+2.4 Service credits are Customer's sole remedy for a failure to meet the level in clause 2.2, except where availability falls below 95% in two consecutive months, in which case Customer may terminate under clause 5.1.
+
+3. TERM AND RENEWAL
+3.1 This Agreement starts on the Effective Date and continues for an initial term of 36 months.
+3.2 After the Initial Term, this Agreement renews automatically for successive periods of 12 months unless either party gives written notice of non-renewal at least 90 days before the end of the then-current term.
+
+4. FEES AND PAYMENT
+4.1 Customer shall pay Supplier annual Fees of USD 240,000, invoiced quarterly in advance.
+4.2 Customer shall pay each undisputed invoice within 45 days of receipt.
+4.3 Supplier may charge interest on overdue amounts at 1.5% per month.
+4.4 Supplier may increase the Fees once in any 12-month period by no more than 4%, by giving at least 60 days' written notice.
+4.5 All Fees are exclusive of value added tax and similar taxes.
+
+5. TERMINATION
+5.1 Either party may terminate this Agreement by written notice if the other party commits a material breach and fails to remedy it within 30 days of written notice of the breach.
+5.2 Subject to clause 5.3, Customer may terminate this Agreement for convenience at any time after the first 12 months by giving 120 days' written notice.
+5.3 If Customer terminates under clause 5.2 during the Initial Term, Customer shall pay an early termination fee equal to 50% of the Fees that would have been payable for the remainder of the Initial Term.
+5.4 Either party may terminate this Agreement immediately by written notice if the other party becomes insolvent or enters administration.
+5.5 On termination, Supplier shall make Customer Data available for export for 30 days and shall then delete it.
+
+6. CONFIDENTIALITY
+6.1 Each party shall keep the other party's confidential information secret and use it only to perform this Agreement.
+6.2 The obligations in this clause 6 continue for 5 years after termination or expiry of this Agreement.
+
+7. DATA PROTECTION
+7.1 Supplier shall process personal data in Customer Data only on Customer's documented instructions.
+7.2 Supplier shall notify Customer of any personal data breach without undue delay and in any event within 48 hours of becoming aware of it.
+7.3 Supplier shall store Customer Data only in data centres located in the United Kingdom or the European Economic Area.
+7.4 Supplier shall not engage a sub-processor without giving Customer 30 days' prior notice and an opportunity to object.
+
+8. INTELLECTUAL PROPERTY
+8.1 Customer owns all rights in Customer Data.
+8.2 Supplier owns all rights in the Services and grants Customer a non-exclusive, non-transferable licence to use them during the term.
+
+9. LIABILITY
+9.1 Subject to clauses 9.2 and 9.3, each party's total liability arising under or in connection with this Agreement in any 12-month period is limited to 100% of the Fees paid or payable in that period.
+9.2 Nothing in this Agreement limits liability for death or personal injury caused by negligence, for fraud, or for any liability that cannot be limited by law.
+9.3 Supplier's total liability for breach of clause 7 is limited to USD 1,000,000 in any 12-month period.
+9.4 Neither party is liable for loss of profits or for any indirect or consequential loss.
+
+10. INSURANCE
+10.1 Supplier shall maintain professional indemnity insurance of at least USD 2,000,000 per claim during the term and for 2 years afterwards.
+
+11. FORCE MAJEURE
+11.1 Neither party is liable for delay or failure caused by events beyond its reasonable control.
+11.2 If such an event continues for more than 60 days, either party may terminate this Agreement by written notice.
+
+12. ASSIGNMENT
+12.1 Neither party may assign this Agreement without the other party's prior written consent, which shall not be unreasonably withheld.
+12.2 Supplier may assign this Agreement to an Affiliate by giving Customer written notice.
+
+13. NOTICES
+13.1 Notices under this Agreement must be in writing and delivered by hand or recorded post to the address of the recipient set out in Schedule 2.
+13.2 Notices may also be sent by email, except notices under clause 3.2 or clause 5.2, which are valid only if delivered by hand or recorded post.
+
+14. GOVERNING LAW AND DISPUTES
+14.1 This Agreement is governed by the laws of England and Wales.
+14.2 The parties shall first refer any dispute to their senior executives, who shall meet within 20 Business Days of a written request.
+14.3 Subject to clause 14.2, the courts of England have exclusive jurisdiction.
+
+15. GENERAL
+15.1 This Agreement is the entire agreement between the parties and replaces all earlier agreements on its subject matter.
+15.2 A variation of this Agreement is valid only if it is in writing and signed by both parties.

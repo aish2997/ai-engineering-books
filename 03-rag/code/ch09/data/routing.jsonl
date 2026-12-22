@@ -1,0 +1,12 @@
+{"question": "What was Kaldera's gross margin in the third quarter of 2025?", "route": "reports"}
+{"question": "How much did Brenna sell in Q4 2025?", "route": "reports"}
+{"question": "Who takes over as the boss of Vintra in 2026?", "route": "reports"}
+{"question": "Which company had the highest average operating margin in 2025?", "route": "sql"}
+{"question": "Rank the five companies by headcount at the end of 2025.", "route": "sql"}
+{"question": "What was the total capex across all companies in Q2 2025?", "route": "sql"}
+{"question": "What does gross margin mean?", "route": "none"}
+{"question": "Thanks, that's all for now.", "route": "none"}
+{"question": "Can you put that in a table?", "route": "none"}
+{"question": "What was Nordholm's average selling price increase in the summer?", "route": "reports"}
+{"question": "How many employees did Solvik have at the end of 2025?", "route": "reports"}
+{"question": "What is the difference between operating profit and operating margin?", "route": "none"}

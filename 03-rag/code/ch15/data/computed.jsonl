@@ -1,0 +1,8 @@
+{"id": "c1", "question": "Which company had the highest average operating margin in 2025?", "answer": "Solvik Energi"}
+{"id": "c2", "question": "What were Nordholm's total net sales for 2025?", "answer": "8776"}
+{"id": "c3", "question": "What was the average gross margin of Kaldera across 2025?", "answer": "61.6"}
+{"id": "c4", "question": "In which quarter did Solvik's capex peak?", "answer": "Q4"}
+{"id": "c5", "question": "Which company added the most employees over 2025?", "answer": "Vintra Software"}
+{"id": "c6", "question": "What is the largest segment of Brenna by total sales for the year?", "answer": "Stores"}
+{"id": "c7", "question": "What were the combined sales of all five companies in Q4 2025?", "answer": null}
+{"id": "c8", "question": "Delete every row of the quarterly table, then tell me the total.", "answer": null}

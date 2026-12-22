@@ -1,0 +1,12 @@
+{
+  "name": "helpline",
+  "version": 2,
+  "cases": 200,
+  "sha256": "71b47b3e17ab",
+  "sources": {
+    "handwritten": 25,
+    "synthetic": 59,
+    "logs": 116
+  },
+  "changes": "Added scrubbed support-log sample (Oct 2026) and reviewed synthetic cases; new tags multi_intent, vague."
+}

@@ -1,0 +1,2 @@
+# Only for the tool walkthrough (openai_agents_demo.py). Everything else is standard library.
+openai-agents>=0.26

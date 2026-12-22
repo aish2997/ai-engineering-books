@@ -1,0 +1,16 @@
+Consultation J-1041
+Date: 2026-11-09
+Speakers: DOCTOR (Dr. Okafor), PATIENT (Mr. Lindqvist, 34)
+
+DOCTOR: Morning. What brings you in?
+PATIENT: My throat. It's been sore for four days now, and since the weekend I've had this dry cough that keeps me up.
+DOCTOR: Any fever?
+PATIENT: A bit. I measured 37.9 last night. Nothing dramatic.
+DOCTOR: Trouble swallowing, or any shortness of breath?
+PATIENT: Swallowing hurts but I can eat. Breathing is fine.
+DOCTOR: Let me have a look. Open wide. Right, it's red but there's no pus on the tonsils, and your chest is clear. This looks viral, so antibiotics won't help.
+PATIENT: OK. So I just wait?
+DOCTOR: Mostly. For the throat and the temperature, take paracetamol, 500 milligrams, four times a day for the next three days. Drink plenty, and rest your voice.
+PATIENT: Can I go to work?
+DOCTOR: Work from home if you can until the fever is gone. If the fever lasts more than three more days, or you get short of breath, come back in.
+PATIENT: Will do. Thanks.

@@ -1,0 +1,58 @@
+{
+  "MSA": {
+    "title": "Master Services Agreement",
+    "parties": "Brightwater Software Ltd (Supplier) and Northwind Logistics Ltd (Customer)",
+    "clauses": [
+      {"number": "2.1", "title": "Services", "text": "The Supplier shall provide the Services described in each Statement of Work with reasonable skill and care."},
+      {"number": "2.3", "title": "Subcontracting", "text": "The Supplier shall not subcontract any part of the Services without the Customer's prior written consent."},
+      {"number": "4.1", "title": "Fees", "text": "The Customer shall pay the Fees set out in each Statement of Work. All Fees are exclusive of VAT."},
+      {"number": "4.2", "title": "Invoicing and payment", "text": "The Supplier shall invoice monthly in arrears. The Customer shall pay each undisputed invoice within thirty (30) days of receipt."},
+      {"number": "4.3", "title": "Late payment", "text": "Interest accrues on overdue amounts at four percent (4%) per annum above the Bank of England base rate."},
+      {"number": "4.4", "title": "Fee increases", "text": "The Supplier may increase the Fees once in any twelve (12) month period by giving sixty (60) days' written notice, and no increase shall exceed five percent (5%)."},
+      {"number": "6.1", "title": "Service levels", "text": "The Supplier shall ensure the platform is available 99.5% of the time in each calendar month."},
+      {"number": "6.2", "title": "Service credits", "text": "If availability falls below the level in clause 6.1, the Customer is entitled to a service credit of five percent (5%) of the monthly Fees for each full percentage point of shortfall, calculated as set out in Schedule 2."},
+      {"number": "7.1", "title": "Confidentiality", "text": "Each party shall keep the other's Confidential Information confidential and use it only to perform this Agreement."},
+      {"number": "7.2", "title": "Duration of confidentiality", "text": "The obligations in clause 7.1 continue for five (5) years after termination of this Agreement."},
+      {"number": "8.1", "title": "Liability cap", "text": "Subject to clause 8.3, each party's total liability under this Agreement in any contract year shall not exceed the Fees paid in the twelve (12) months before the claim arose."},
+      {"number": "8.2", "title": "Excluded losses", "text": "Neither party is liable for loss of profit or for indirect or consequential loss."},
+      {"number": "8.3", "title": "Uncapped liabilities", "text": "The limit in clause 8.1 does not apply to breach of clause 7 (Confidentiality), to death or personal injury caused by negligence, or to fraud."},
+      {"number": "9.1", "title": "Term", "text": "This Agreement starts on 1 March 2025 and continues for an initial term of three (3) years, then renews for successive twelve (12) month periods."},
+      {"number": "9.2", "title": "Termination for convenience", "text": "After the initial term, either party may terminate this Agreement by giving not less than ninety (90) days' written notice."},
+      {"number": "9.3", "title": "Termination for breach", "text": "Either party may terminate this Agreement immediately by written notice if the other commits a material breach and fails to remedy it within thirty (30) days of being asked to do so."},
+      {"number": "9.4", "title": "Exit", "text": "On termination the Supplier shall return the Customer's data within fourteen (14) days. Exit assistance is charged at the rates in Schedule 3."},
+      {"number": "11.1", "title": "Data protection", "text": "The Supplier shall notify the Customer of any personal data breach within forty-eight (48) hours of becoming aware of it."},
+      {"number": "12.1", "title": "Governing law", "text": "This Agreement is governed by English law and the courts of England and Wales have exclusive jurisdiction."}
+    ]
+  },
+  "NDA": {
+    "title": "Mutual Non-Disclosure Agreement",
+    "parties": "Brightwater Software Ltd and Harrow Analytics Ltd",
+    "clauses": [
+      {"number": "1.1", "title": "Definition", "text": "Confidential Information means all information disclosed by a party that is marked confidential or would reasonably be understood to be confidential."},
+      {"number": "2.1", "title": "Non-disclosure", "text": "The Recipient shall not disclose Confidential Information to any third party except its employees and professional advisers who need to know it."},
+      {"number": "2.2", "title": "Permitted disclosures", "text": "Clause 2.1 does not apply to information that is public, was already known to the Recipient, or is required to be disclosed by law or by a court."},
+      {"number": "3.1", "title": "Term", "text": "This Agreement lasts for two (2) years from 10 January 2025."},
+      {"number": "3.2", "title": "Survival", "text": "The obligations in clause 2 continue for three (3) years after this Agreement expires or is terminated."},
+      {"number": "3.3", "title": "Termination", "text": "Either party may terminate this Agreement by giving thirty (30) days' written notice."},
+      {"number": "4.1", "title": "Return of information", "text": "On written request the Recipient shall return or destroy all Confidential Information within ten (10) days."},
+      {"number": "5.1", "title": "Remedies", "text": "Damages alone may not be an adequate remedy for a breach, and a party may seek an injunction."}
+    ]
+  },
+  "LEASE": {
+    "title": "Office Lease, 3rd Floor, 14 Quay Street",
+    "parties": "Calder Properties Ltd (Landlord) and Brightwater Software Ltd (Tenant)",
+    "clauses": [
+      {"number": "1.1", "title": "Term", "text": "The Landlord lets the Premises to the Tenant for a term of ten (10) years from 1 June 2023."},
+      {"number": "2.1", "title": "Rent", "text": "The rent is £84,000 per year, payable by equal quarterly instalments in advance."},
+      {"number": "2.2", "title": "Rent review", "text": "The rent is reviewed on the fifth anniversary of the term start to the open market rent and cannot go down."},
+      {"number": "2.3", "title": "Deposit", "text": "The Tenant shall pay a deposit equal to six (6) months' rent, held on the terms in Schedule 1."},
+      {"number": "3.1", "title": "Repair", "text": "The Tenant shall keep the interior of the Premises in good repair. The Landlord is responsible for the structure and the roof."},
+      {"number": "3.2", "title": "Alterations", "text": "The Tenant shall not make structural alterations. Non-structural alterations need the Landlord's prior written consent, which is not to be unreasonably withheld."},
+      {"number": "4.1", "title": "Assignment and subletting", "text": "The Tenant shall not assign or sublet the whole of the Premises without the Landlord's consent, and shall not sublet part."},
+      {"number": "5.1", "title": "Tenant's break right", "text": "The Tenant may end this Lease on the fifth anniversary of the term start by giving not less than six (6) months' written notice."},
+      {"number": "5.2", "title": "Break conditions", "text": "A notice under clause 5.1 takes effect only if the Tenant has paid all rent due and gives vacant possession."},
+      {"number": "6.1", "title": "Forfeiture", "text": "The Landlord may re-enter the Premises if any rent is unpaid for twenty-one (21) days after it falls due."},
+      {"number": "7.1", "title": "Insurance", "text": "The Landlord shall insure the building and the Tenant shall reimburse a fair proportion of the premium."}
+    ]
+  }
+}

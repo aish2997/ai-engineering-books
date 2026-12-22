@@ -1,0 +1,43 @@
+[00:04] DOCTOR: Good morning, come in and have a seat. How have you been since we last met?
+[00:10] PATIENT: Mostly fine, thanks. The main thing is this rash. It's been really itchy for about a week.
+[00:19] DOCTOR: Where is it?
+[00:21] PATIENT: Both four arms, and a bit on my chest. It's worse at night, I keep scratching in my sleep.
+[00:30] DOCTOR: Any new soap, washing powder or food before it started?
+[00:35] PATIENT: We changed washing powder about two weeks ago, now that you mention it.
+[00:41] DOCTOR: That could well be it. Any swelling of the lips or tongue, or trouble breathing?
+[00:47] PATIENT: No, nothing like that.
+[00:50] DOCTOR: Good. Let's go through your medicines first. Are you still taking the met forming, five hundred milligrams twice a day?
+[01:00] PATIENT: Yes, with breakfast and with dinner.
+[01:04] DOCTOR: And the lisinopril, ten milligrams once a day?
+[01:08] PATIENT: Every morning, yes.
+[01:11] DOCTOR: Anything else, including things you buy yourself?
+[01:15] PATIENT: My knee has been bad, so I've been taking naproxen. Two tablets every morning for about a month.
+[01:25] DOCTOR: Okay, we'll come back to that. Any allergies to medicines?
+[01:30] PATIENT: Penicillin. I came out in a rash with it as a child.
+[01:36] DOCTOR: Right. Let me check your blood pressure and have a look at your arms.
+[03:58] DOCTOR: Your blood pressure is one fifty-two over ninety-four. That's higher than I'd like.
+[04:06] PATIENT: It's been around one forty-five at home.
+[04:10] DOCTOR: The rash looks like a contact reaction. There is no sign of infection.
+[04:17] PATIENT: So it's the washing powder?
+[04:20] DOCTOR: Most likely. Go back to the old one and see if it settles over the next fort night.
+[04:27] PATIENT: I can do that.
+[04:30] DOCTOR: For the itching I'm gonna prescribe hydroxy zeen, twenty-five milligrams.
+[04:37] DOCTOR: One tablet at night. And a second one if the itching is really bad.
+[04:43] DOCTOR: Let's see how you get on with one first. It can make you drowsy, so don't drive after taking it. Okay.
+[04:53] DOCTOR: Now the blood pressure. I'd like to increase the lisinopril from ten to twenty milligrams once a day.
+[05:02] PATIENT: Same time, in the morning?
+[05:05] DOCTOR: Same time. And I'd like you to stop the naproxen for now.
+[05:10] PATIENT: What do I take for the knee then?
+[05:13] DOCTOR: Paracetamol when you need it, and we can talk about physio therapy next time.
+[05:20] PATIENT: All right.
+[07:42] DOCTOR: I'm also gonna send you for a blood test to check your kidney function and your sugar control.
+[07:50] PATIENT: Do I need to fast for that?
+[07:53] DOCTOR: No, you can eat as normal. Keep taking the metformin as you are.
+[07:59] PATIENT: And should I keep checking my blood pressure at home?
+[08:03] DOCTOR: Yes, twice a week, and write the numbers down. Bring them with you next time.
+[08:10] PATIENT: When do you want to see me again?
+[08:13] DOCTOR: In four weeks. Sooner if the rash spreads or you feel dizzy on the higher dose.
+[08:21] PATIENT: Okay. I'll book it on the way out.
+[11:38] DOCTOR: So to recap: old washing powder, the tablet at night for the itching, the higher dose for your blood pressure, know naproxen, a blood test, and back here in four weeks.
+[11:52] PATIENT: Got it. Thank you, doctor.
+[11:55] DOCTOR: Take care.

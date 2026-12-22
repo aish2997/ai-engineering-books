@@ -1,0 +1,31 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement (the "Agreement") is made on 14 September 2026 between Kestrel Biolabs GmbH ("Kestrel") and Orrin Analytics LLC ("Orrin").
+
+1. PURPOSE
+1.1 The parties wish to exchange confidential information to evaluate a possible data-analysis partnership (the "Purpose").
+
+2. CONFIDENTIAL INFORMATION
+2.1 "Confidential Information" means any non-public information disclosed by one party to the other in connection with the Purpose, in any form.
+2.2 Confidential Information does not include information that is public other than through breach of this Agreement, was already known to the recipient, or is independently developed by the recipient.
+
+3. OBLIGATIONS
+3.1 The recipient shall use Confidential Information only for the Purpose and shall not disclose it to anyone except its employees and advisers who need to know it.
+3.2 The recipient shall notify the discloser within 72 hours of becoming aware of any unauthorised disclosure of Confidential Information.
+3.3 The recipient may disclose Confidential Information where required by law, after giving the discloser prompt notice where lawful.
+
+4. TERM
+4.1 This Agreement starts on the date above and continues for two (2) years.
+4.2 Either party may terminate this Agreement at any time by giving thirty (30) days' written notice.
+4.3 The obligations in clause 3 continue for three (3) years after termination or expiry.
+
+5. RETURN OF INFORMATION
+5.1 On request, the recipient shall return or destroy all Confidential Information within 14 days.
+
+6. NO LICENCE
+6.1 Nothing in this Agreement grants either party any licence or other right in the other's intellectual property.
+
+7. GENERAL
+7.1 This Agreement is governed by the laws of the State of New York.
+7.2 Neither party may assign this Agreement without the other's prior written consent.
+7.3 This Agreement is the entire agreement between the parties on its subject matter.

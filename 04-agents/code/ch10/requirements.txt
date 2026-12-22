@@ -1,0 +1,2 @@
+# Only for the Temporal walkthrough (temporal_*.py and solutions/ex4). Everything else is standard library.
+temporalio>=1.37

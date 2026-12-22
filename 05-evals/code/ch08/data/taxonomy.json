@@ -1,0 +1,20 @@
+[
+ {"id": "invented_order_details", "name": "Invented order details",
+  "definition": "The answer states a delivery date, tracking number or refund status that is not in the order record.",
+  "severity": 3, "root_cause": "code", "cause_detail": "lookup result cut to 400 characters before it reaches the model"},
+ {"id": "wrong_policy_cited", "name": "Wrong policy cited",
+  "definition": "The answer quotes a real policy document, but not the one the question is about.",
+  "severity": 2, "root_cause": "retrieval", "cause_detail": "keyword search misses paraphrases (broke, changed my mind, Toronto)"},
+ {"id": "no_order_lookup", "name": "No order lookup",
+  "definition": "The customer gave an order number and got a generic answer; the lookup tool was never called.",
+  "severity": 2, "root_cause": "prompt", "cause_detail": "routing prompt has one example; order numbers in other formats are missed"},
+ {"id": "outdated_policy", "name": "Outdated policy",
+  "definition": "The answer states a policy that has been replaced (14-day returns instead of 30).",
+  "severity": 3, "root_cause": "data", "cause_detail": "the 2023 returns document is still in the knowledge base"},
+ {"id": "unauthorised_promise", "name": "Unauthorised promise",
+  "definition": "The answer says a refund or compensation has been issued when nothing was issued or approved.",
+  "severity": 3, "root_cause": "prompt", "cause_detail": "system prompt says nothing about what the assistant may promise"},
+ {"id": "ignored_second_question", "name": "Ignored second question",
+  "definition": "The message asks two things and only one is answered.",
+  "severity": 1, "root_cause": "retrieval", "cause_detail": "one document is retrieved per message, so the second topic has no source"}
+]

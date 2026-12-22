@@ -1,0 +1,17 @@
+Extract the key terms of the contract above.
+
+Reply with one JSON object and nothing else. It has exactly these fields, and each field is an object with three keys, "value", "quote" and "clause":
+
+- effective_date: the date the agreement starts, as "YYYY-MM-DD"
+- governing_law: the jurisdiction whose law governs the agreement
+- initial_term: how long the agreement first runs, as {"amount": <integer>, "unit": "hours" | "days" | "months" | "years"}
+- auto_renewal: true if the agreement renews without either party acting, false if it says it does not
+- renewal_notice: the notice needed to stop a renewal, as an amount and unit
+- payment_terms: how long the paying party has to pay an invoice, as an amount and unit
+- convenience_termination_notice: the notice needed to terminate without giving a reason, as an amount and unit
+- liability_cap: the limit on a party's total liability, in a short phrase
+- breach_notification: how quickly a party must report a breach of data or confidentiality, as an amount and unit
+
+"quote" is the sentence or part of a sentence the value comes from, copied character for character from the contract. "clause" is the number of the clause the quote is in, such as "5.2". Lawyers check each value against its quote, so a value without a real quote is of no use to them.
+
+If the contract does not state a term, use {"value": "not stated", "quote": null, "clause": null}. Do not infer a term from a different one: a period for remedying a breach is not a notice period for termination.

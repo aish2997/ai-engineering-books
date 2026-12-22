@@ -1,0 +1,6 @@
+# The chapter's own code needs nothing beyond the book's core requirements.
+# The files in ch02/sdk/ are the tool walkthrough; each needs its provider's
+# SDK and an API key, and none of them was executed for this book.
+anthropic>=1.0
+openai
+google-genai

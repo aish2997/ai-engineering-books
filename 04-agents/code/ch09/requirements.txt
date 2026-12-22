@@ -1,0 +1,6 @@
+# Chapter 9 runs four frameworks side by side. Versions are the ones the chapter was run with.
+langgraph==1.2.25
+langchain-core==1.8.5
+pydantic-ai-slim==2.77.0
+google-adk==2.15.1
+agent-framework-core==1.26.0

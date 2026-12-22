@@ -1,0 +1,30 @@
+DOCTOR: Good morning. What brings you in today?
+PATIENT: This cough. It has been about two weeks now and it will not shift.
+DOCTOR: Is it a dry cough, or are you bringing anything up?
+PATIENT: Dry. It is worse at night, it keeps waking me around three in the morning.
+DOCTOR: Any fever, chest pain, or coughing up blood?
+PATIENT: No fever, no pain. I do get a bit wheezy when I climb the stairs.
+DOCTOR: You have asthma on your record. What are you using for it at the moment?
+PATIENT: Just the blue inhaler, the salbutamol. Two puffs when I need it.
+DOCTOR: How often is that, these days?
+PATIENT: Four or five times a day this past week. It used to be once or twice a week.
+DOCTOR: That is a lot more than usual. Any other regular medicines?
+PATIENT: Lisinopril for my blood pressure, ten milligrams every morning. I started it about two months ago.
+DOCTOR: Anything you buy over the counter?
+PATIENT: Ibuprofen when my knee plays up. Not every day.
+DOCTOR: Do you know what strength the ibuprofen is?
+PATIENT: No idea, sorry. Whatever the supermarket sells.
+DOCTOR: All right. Let me listen to your chest. Deep breaths in and out. There is a slight wheeze on both sides, nothing else. Your oxygen level is 97 percent and your peak flow is 380, a little under your usual 450.
+PATIENT: Is that bad?
+DOCTOR: It tells me the asthma is not as well controlled as it was. There are two things going on, I think. Lisinopril causes a dry cough in some people, and yours began after you started it. And needing the blue inhaler several times a day means you need a preventer.
+PATIENT: So what do we do?
+DOCTOR: First, stop the lisinopril and take losartan instead, 50 milligrams once a day. It does the same job for your blood pressure and rarely causes a cough.
+PATIENT: Fine.
+DOCTOR: Second, a preventer inhaler: beclometasone, 100 micrograms, two puffs twice a day, every day, whether or not you feel wheezy. Rinse your mouth after using it.
+PATIENT: And I keep the blue one?
+DOCTOR: Yes, two puffs when you need it. I would also go easy on the ibuprofen. It can make asthma worse in some people; paracetamol is the safer choice for the knee.
+PATIENT: Understood.
+DOCTOR: Please keep a peak flow diary, morning and evening, for two weeks, and come back to see me in two weeks with it. We will check your blood pressure on the losartan at the same visit.
+PATIENT: What if it gets worse before then?
+DOCTOR: If you are breathless at rest, or the blue inhaler is not helping, or you need it more often than every four hours, get seen the same day. Do not wait for the appointment.
+PATIENT: Thank you, doctor.

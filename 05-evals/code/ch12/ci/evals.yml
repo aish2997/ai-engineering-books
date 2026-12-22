@@ -1,0 +1,88 @@
+# Copy to .github/workflows/evals.yml in the repository root.
+# Written from the GitHub Actions documentation (checked November 2026); not executed for this book.
+name: evals
+
+on:
+  pull_request:
+    paths:
+      - "code/ch12/prompts/**"
+      - "code/ch12/helpline.py"
+      - "code/ch12/data/**"
+      - "code/ch12/baselines/**"
+  schedule:
+    - cron: "0 2 * * *" # 02:00 UTC every night
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  smoke:
+    if: ${{ github.event_name == 'pull_request' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      HELPLINE_PROMPT: v2 # in a real repository there is one prompt file and no switch
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r code/requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: code/ch12/.cache
+          key: eval-outputs-${{ hashFiles('code/ch12/prompts/**') }}
+          restore-keys: eval-outputs-
+      - name: Run the smoke suite and the gate
+        id: gate
+        run: cd code && python -m ch12.gate smoke --prompt "$HELPLINE_PROMPT"
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          EVALBOOK_LIVE: "1"
+      - name: Comment on the pull request
+        if: ${{ always() }}
+        run: gh pr comment "$PR_NUMBER" --body-file "code/ch12/runs/smoke-$HELPLINE_PROMPT.md" --edit-last --create-if-none
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+      - name: Upload the full report
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: smoke-eval-report
+          path: code/ch12/runs/
+          retention-days: 14
+
+  nightly:
+    if: ${{ github.event_name != 'pull_request' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r code/requirements.txt
+      - name: Run the full suite and the gate
+        run: cd code && python -m ch12.gate nightly --prompt v1
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          EVALBOOK_LIVE: "1"
+      - name: Add the report to the run summary
+        if: ${{ always() }}
+        run: cat code/ch12/runs/nightly-v1.md >> $GITHUB_STEP_SUMMARY
+      - name: Upload the full report
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: nightly-eval-report
+          path: code/ch12/runs/
+          retention-days: 30

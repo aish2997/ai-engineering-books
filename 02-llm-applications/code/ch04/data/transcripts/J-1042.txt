@@ -1,0 +1,16 @@
+Consultation J-1042
+Date: 2026-11-10
+Speakers: DOCTOR (Dr. Haddad), PATIENT (Mrs. Adeyemi, 61)
+
+DOCTOR: Good to see you again. How have the last few weeks been?
+PATIENT: Not great, honestly. I wake up with a headache most mornings, and by the evening my ankles are swollen.
+DOCTOR: Have you been keeping the blood pressure diary?
+PATIENT: Yes. It's mostly around 150 over 95. A couple of times higher.
+DOCTOR: That's above where we want you. In the clinic just now it was 152 over 94, so the diary matches. Are you taking the amlodipine every day?
+PATIENT: Every morning, the 5 milligram one.
+DOCTOR: Good. I'd like to increase the amlodipine from 5 to 10 milligrams, still once a day. And I'm adding a second tablet, hydrochlorothiazide, 12.5 milligrams, once a day in the morning. That one makes you pass more water, which is why it's a morning tablet.
+PATIENT: Will the ankles get worse with more amlodipine?
+DOCTOR: They can. That's partly why I'm adding the second one. Tell me if the swelling gets worse.
+PATIENT: All right.
+DOCTOR: Keep the diary going, morning and evening. I'm ordering a blood test for your kidney function and potassium, please have it done next week. Then I'll see you again in two weeks.
+PATIENT: Two weeks. Fine.

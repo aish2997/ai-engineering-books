@@ -1,0 +1,7 @@
+{
+  "metformin": {"action": "confirm"},
+  "lisinopril": {"action": "confirm"},
+  "naproxen": {"action": "confirm"},
+  "hydroxyzine": {"action": "edit", "changes": {"frequency": "one tablet at night"}},
+  "paracetamol": {"action": "confirm"}
+}

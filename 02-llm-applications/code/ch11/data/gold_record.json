@@ -1,0 +1,10 @@
+{
+  "allergies": ["penicillin"],
+  "medications": [
+    {"name": "metformin", "dose": "500 mg", "frequency": "twice a day", "status": "continue"},
+    {"name": "lisinopril", "dose": "20 mg", "frequency": "once a day", "status": "changed"},
+    {"name": "naproxen", "dose": "not stated", "frequency": "not stated", "status": "stop"},
+    {"name": "hydroxyzine", "dose": "25 mg", "frequency": "one tablet at night", "status": "new"},
+    {"name": "paracetamol", "dose": "not stated", "frequency": "when needed", "status": "new"}
+  ]
+}

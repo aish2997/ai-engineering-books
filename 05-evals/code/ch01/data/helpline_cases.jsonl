@@ -1,0 +1,30 @@
+{"id": "o1", "topic": "orders", "demo": true, "question": "Where can I see the status of my order?", "must_contain": "Account > Orders"}
+{"id": "o2", "topic": "orders", "demo": true, "question": "Can I cancel an order I placed this morning?", "must_contain": "until it ships"}
+{"id": "o3", "topic": "orders", "demo": true, "question": "How do I change the delivery address on my order?", "must_contain": "before the order ships"}
+{"id": "o4", "topic": "orders", "demo": false, "question": "I never got an order confirmation email. What should I do?", "must_contain": "spam"}
+{"id": "o5", "topic": "orders", "demo": true, "question": "How do I track my package?", "must_contain": "tracking link"}
+{"id": "o6", "topic": "orders", "demo": false, "question": "Can I add an item to an order I already placed?", "must_contain": "new order"}
+{"id": "o7", "topic": "orders", "demo": false, "question": "Do you accept PayPal?", "must_contain": "yes"}
+{"id": "s1", "topic": "shipping", "demo": true, "question": "How long does standard shipping take?", "must_contain": "3 to 5 business days"}
+{"id": "s2", "topic": "shipping", "demo": true, "question": "How much is express shipping?", "must_contain": "$14.99"}
+{"id": "s3", "topic": "shipping", "demo": true, "question": "Is shipping free?", "must_contain": "over $50"}
+{"id": "s4", "topic": "shipping", "demo": true, "question": "Do you ship to Canada?", "must_contain": "yes"}
+{"id": "s5", "topic": "shipping", "demo": false, "question": "Do you ship to Germany?", "must_contain": "US and Canada"}
+{"id": "s6", "topic": "shipping", "demo": false, "question": "My package says delivered but I can't find it. What now?", "must_contain": "48 hours"}
+{"id": "s7", "topic": "shipping", "demo": false, "question": "Can I get express shipping to Canada?", "must_contain": "US only"}
+{"id": "r1", "topic": "refunds", "demo": true, "question": "What is your return policy?", "must_contain": "30 days"}
+{"id": "r2", "topic": "refunds", "demo": false, "question": "How long does a refund take to reach my card?", "must_contain": "5 business days"}
+{"id": "r3", "topic": "refunds", "demo": false, "question": "I opened the box. Can I still return my headphones?", "must_contain": "15%"}
+{"id": "r4", "topic": "refunds", "demo": false, "question": "I returned my unopened keyboard. Will I get the full amount back?", "must_contain": "full refund"}
+{"id": "r5", "topic": "refunds", "demo": false, "question": "My new monitor arrived with dead pixels. Do I pay a restocking fee to return it?", "must_contain": "no restocking fee"}
+{"id": "r6", "topic": "refunds", "demo": false, "question": "Who pays for return shipping?", "must_contain": "defective"}
+{"id": "r7", "topic": "refunds", "demo": false, "question": "Can I return a gift card?", "must_contain": "not refundable"}
+{"id": "r8", "topic": "refunds", "demo": false, "question": "Can I return something I bought 6 weeks ago?", "must_contain": "30 days"}
+{"id": "w1", "topic": "warranty", "demo": true, "question": "How long is the warranty on a laptop?", "must_contain": "12 months"}
+{"id": "w2", "topic": "warranty", "demo": false, "question": "My headphones stopped working after 3 months. What can I do?", "must_contain": "warranty claim"}
+{"id": "w3", "topic": "warranty", "demo": false, "question": "I dropped my phone and the screen cracked. Is that covered?", "must_contain": "not covered"}
+{"id": "w4", "topic": "warranty", "demo": false, "question": "Does the warranty start on the day I ordered or the day it arrived?", "must_contain": "delivery"}
+{"id": "w5", "topic": "warranty", "demo": false, "question": "Can I buy extra warranty cover?", "must_contain": "Protection Plan"}
+{"id": "w6", "topic": "warranty", "demo": false, "question": "Is the warranty still valid if I give the laptop to my sister?", "must_contain": "proof of purchase"}
+{"id": "w7", "topic": "warranty", "demo": false, "question": "Does the warranty cover the battery?", "must_contain": "12 months"}
+{"id": "w8", "topic": "warranty", "demo": false, "question": "How do I make a warranty claim?", "must_contain": "Account > Orders"}

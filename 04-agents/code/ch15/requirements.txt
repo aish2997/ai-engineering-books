@@ -1,0 +1,2 @@
+# Only for the tool walkthrough (ch15/agent_sdk_permissions.py). Everything else in the chapter needs nothing extra.
+claude-agent-sdk>=0.2.177

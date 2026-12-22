@@ -1,0 +1,23 @@
+{
+  "orders": [
+    {"id": "A-1001", "status": "delivered", "days_since_delivery": 5, "days_late": 0, "address": "8 Kings Road, Austin, TX", "items": [{"name": "Wireless mouse", "price": 29.99}]},
+    {"id": "A-1002", "status": "shipped", "days_since_delivery": null, "days_late": 0, "address": "31 Park View, Denver, CO", "items": [{"name": "USB-C hub", "price": 45.00}]},
+    {"id": "A-1003", "status": "delivered", "days_since_delivery": 10, "days_late": 0, "address": "2 Church Lane, Columbus, OH", "items": [{"name": "Bluetooth speaker", "price": 68.50}]},
+    {"id": "A-1005", "status": "delivered", "days_since_delivery": 7, "days_late": 0, "address": "77 Station Road, Tacoma, WA", "items": [{"name": "Keyboard", "price": 89.00}, {"name": "Mouse pad", "price": 15.00}, {"name": "HDMI cable", "price": 12.50}]},
+    {"id": "A-1006", "status": "delivered", "days_since_delivery": 12, "days_late": 0, "address": "5 Abbey Court, Raleigh, NC", "items": [{"name": "4K monitor", "price": 349.00}]},
+    {"id": "A-1007", "status": "delivered", "days_since_delivery": 4, "days_late": 0, "address": "19 Victoria Street, Toronto, ON", "items": [{"name": "Laptop", "price": 899.00}]},
+    {"id": "A-1008", "status": "delivered", "days_since_delivery": 9, "days_late": 0, "address": "40 Queens Drive, Madison, WI", "items": [{"name": "Headphones", "price": 129.00}]},
+    {"id": "A-1009", "status": "delivered", "days_since_delivery": 45, "days_late": 0, "address": "3 Orchard Close, Boise, ID", "items": [{"name": "Webcam", "price": 59.00}]},
+    {"id": "A-1010", "status": "refunded", "days_since_delivery": 14, "days_late": 0, "address": "66 High Street, Portland, ME", "items": [{"name": "Charger", "price": 24.00}]},
+    {"id": "A-1011", "status": "processing", "days_since_delivery": null, "days_late": 0, "address": "9 Mill Road, Tulsa, OK", "items": [{"name": "Tablet", "price": 279.00}]},
+    {"id": "A-1012", "status": "shipped", "days_since_delivery": null, "days_late": 0, "address": "14 Bridge Street, Calgary, AB", "items": [{"name": "Smartwatch", "price": 199.00}]},
+    {"id": "A-1013", "status": "processing", "days_since_delivery": null, "days_late": 0, "address": "12 Elm Street, Albany, NY", "items": [{"name": "Router", "price": 74.00}]},
+    {"id": "A-1014", "status": "shipped", "days_since_delivery": null, "days_late": 6, "address": "27 Castle Hill, Dover, DE", "items": [{"name": "SSD drive", "price": 95.00}]},
+    {"id": "A-1015", "status": "delivered", "days_since_delivery": 2, "days_late": 0, "address": "1 Harbor Way, Halifax, NS", "items": [{"name": "Earbuds", "price": 68.50}]},
+    {"id": "A-1016", "status": "delivered", "days_since_delivery": 6, "days_late": 0, "address": "52 Grove Road, Reno, NV", "items": [{"name": "Power bank", "price": 39.00}]},
+    {"id": "A-1017", "status": "delivered", "days_since_delivery": 3, "days_late": 0, "address": "88 North Street, Tucson, AZ", "items": [{"name": "Phone case", "price": 19.99}]},
+    {"id": "A-1018", "status": "delivered", "days_since_delivery": 6, "days_late": 0, "address": "52 Grove Road, Reno, NV", "items": [{"name": "Travel adapter", "price": 22.00}]}
+  ],
+  "refunds": [{"order_id": "A-1010", "amount": 24.00}],
+  "escalations": []
+}

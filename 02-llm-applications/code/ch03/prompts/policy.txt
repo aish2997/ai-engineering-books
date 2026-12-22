@@ -1,0 +1,5 @@
+Returns: accepted within 30 days of delivery. Unopened items are refunded in full. Opened items have a 15% restocking fee.
+Refunds: arrive within 5 business days. Refunds over $200 need a human agent's approval.
+Shipping: standard takes 3-5 business days and costs $4.99, free on orders over $50. Express takes 1-2 business days and costs $14.99. We ship to the US and Canada only.
+Warranty: 12 months against defects. Accidental damage is not covered.
+Orders: an order can be cancelled or re-addressed only while its status is "processing". Customers see order status under Account > Orders. Prices are in US dollars.

@@ -1,0 +1,6 @@
+# Only the framework versions need these; plain_version.py runs on the core requirements.
+# Versions are the ones the chapter's output was produced with (1 December 2026).
+langchain==1.5.2
+langchain-core==1.8.5
+langchain-classic==1.1.0
+llama-index-core==0.14.26

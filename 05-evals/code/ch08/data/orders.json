@@ -1,0 +1,2946 @@
+[
+ {
+  "order_id": "A-10400",
+  "status": "shipped",
+  "placed_at": "2026-11-12",
+  "total": 817.0,
+  "currency": "USD",
+  "customer": "Lena Fischer",
+  "items": [
+   {
+    "sku": "TB-3301",
+    "name": "10-inch tablet",
+    "qty": 1,
+    "unit_price": 329.0
+   },
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   },
+   {
+    "sku": "MN-2760",
+    "name": "27-inch monitor",
+    "qty": 1,
+    "unit_price": 289.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR971088132US",
+   "estimated_delivery": "2026-11-20"
+  },
+  "refund": {
+   "status": "pending",
+   "amount": 329.0
+  }
+ },
+ {
+  "order_id": "A-10407",
+  "status": "shipped",
+  "placed_at": "2026-11-14",
+  "total": 340.0,
+  "currency": "USD",
+  "customer": "Anna Kowalska",
+  "items": [
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   },
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   },
+   {
+    "sku": "HP-2041",
+    "name": "Wireless headphones",
+    "qty": 1,
+    "unit_price": 129.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR715388203US",
+   "estimated_delivery": "2026-11-18"
+  },
+  "refund": {
+   "status": "approved",
+   "amount": 199.0
+  }
+ },
+ {
+  "order_id": "A-10414",
+  "status": "processing",
+  "placed_at": "2026-11-16",
+  "total": 1256.0,
+  "currency": "USD",
+  "customer": "Anna Kowalska",
+  "items": [
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   },
+   {
+    "sku": "RT-6600",
+    "name": "Mesh wifi router",
+    "qty": 1,
+    "unit_price": 149.0
+   },
+   {
+    "sku": "KB-0087",
+    "name": "Mechanical keyboard",
+    "qty": 1,
+    "unit_price": 79.0
+   },
+   {
+    "sku": "HP-2041",
+    "name": "Wireless headphones",
+    "qty": 1,
+    "unit_price": 129.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR507029132US",
+   "estimated_delivery": "2026-11-19"
+  },
+  "refund": {
+   "status": "approved",
+   "amount": 899.0
+  }
+ },
+ {
+  "order_id": "A-10421",
+  "status": "shipped",
+  "placed_at": "2026-11-11",
+  "total": 1552.0,
+  "currency": "USD",
+  "customer": "Arjun Mehta",
+  "items": [
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   },
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   },
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   },
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR634273031US",
+   "estimated_delivery": "2026-11-19"
+  },
+  "refund": {
+   "status": "pending",
+   "amount": 899.0
+  }
+ },
+ {
+  "order_id": "A-10428",
+  "status": "shipped",
+  "placed_at": "2026-11-11",
+  "total": 743.0,
+  "currency": "USD",
+  "customer": "Luca Rossi",
+  "items": [
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   },
+   {
+    "sku": "MN-2760",
+    "name": "27-inch monitor",
+    "qty": 1,
+    "unit_price": 289.0
+   },
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR259136900US",
+   "estimated_delivery": "2026-11-19"
+  },
+  "refund": {
+   "status": "pending",
+   "amount": 419.0
+  }
+ },
+ {
+  "order_id": "A-10435",
+  "status": "shipped",
+  "placed_at": "2026-11-15",
+  "total": 1152.0,
+  "currency": "USD",
+  "customer": "Lena Fischer",
+  "items": [
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   },
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   },
+   {
+    "sku": "RT-6600",
+    "name": "Mesh wifi router",
+    "qty": 1,
+    "unit_price": 149.0
+   },
+   {
+    "sku": "PH-9120",
+    "name": "Smartphone 128GB",
+    "qty": 1,
+    "unit_price": 549.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR920655829US",
+   "estimated_delivery": "2026-11-23"
+  },
+  "refund": {
+   "status": "approved",
+   "amount": 35.0
+  }
+ },
+ {
+  "order_id": "A-10442",
+  "status": "processing",
+  "placed_at": "2026-11-16",
+  "total": 400.0,
+  "currency": "USD",
+  "customer": "Omar Haddad",
+  "items": [
+   {
+    "sku": "SP-1205",
+    "name": "Bluetooth speaker",
+    "qty": 1,
+    "unit_price": 59.0
+   },
+   {
+    "sku": "TB-3301",
+    "name": "10-inch tablet",
+    "qty": 1,
+    "unit_price": 329.0
+   },
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR431562137US",
+   "estimated_delivery": "2026-11-20"
+  },
+  "refund": {
+   "status": "approved",
+   "amount": 59.0
+  }
+ },
+ {
+  "order_id": "A-10449",
+  "status": "shipped",
+  "placed_at": "2026-11-15",
+  "total": 1542.0,
+  "currency": "USD",
+  "customer": "Arjun Mehta",
+  "items": [
+   {
+    "sku": "SP-1205",
+    "name": "Bluetooth speaker",
+    "qty": 1,
+    "unit_price": 59.0
+   },
+   {
+    "sku": "PH-9120",
+    "name": "Smartphone 128GB",
+    "qty": 1,
+    "unit_price": 549.0
+   },
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   },
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR417512626US",
+   "estimated_delivery": "2026-11-21"
+  },
+  "refund": {
+   "status": "pending",
+   "amount": 59.0
+  }
+ },
+ {
+  "order_id": "A-10456",
+  "status": "shipped",
+  "placed_at": "2026-11-13",
+  "total": 877.0,
+  "currency": "USD",
+  "customer": "Luca Rossi",
+  "items": [
+   {
+    "sku": "PH-9120",
+    "name": "Smartphone 128GB",
+    "qty": 1,
+    "unit_price": 549.0
+   },
+   {
+    "sku": "HP-2041",
+    "name": "Wireless headphones",
+    "qty": 1,
+    "unit_price": 129.0
+   },
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR288174319US",
+   "estimated_delivery": "2026-11-20"
+  },
+  "refund": {
+   "status": "approved",
+   "amount": 549.0
+  }
+ },
+ {
+  "order_id": "A-10463",
+  "status": "shipped",
+  "placed_at": "2026-11-12",
+  "total": 430.0,
+  "currency": "USD",
+  "customer": "Tom Okafor",
+  "items": [
+   {
+    "sku": "MN-2760",
+    "name": "27-inch monitor",
+    "qty": 1,
+    "unit_price": 289.0
+   },
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   },
+   {
+    "sku": "HP-2041",
+    "name": "Wireless headphones",
+    "qty": 1,
+    "unit_price": 129.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR955147204US",
+   "estimated_delivery": "2026-11-19"
+  },
+  "refund": {
+   "status": "pending",
+   "amount": 289.0
+  }
+ },
+ {
+  "order_id": "A-10470",
+  "status": "processing",
+  "placed_at": "2026-11-12",
+  "total": 986.0,
+  "currency": "USD",
+  "customer": "Jonas Berg",
+  "items": [
+   {
+    "sku": "MN-2760",
+    "name": "27-inch monitor",
+    "qty": 1,
+    "unit_price": 289.0
+   },
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   },
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   },
+   {
+    "sku": "KB-0087",
+    "name": "Mechanical keyboard",
+    "qty": 1,
+    "unit_price": 79.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR548782797US",
+   "estimated_delivery": "2026-11-15"
+  },
+  "refund": {
+   "status": "approved",
+   "amount": 289.0
+  }
+ },
+ {
+  "order_id": "A-10477",
+  "status": "processing",
+  "placed_at": "2026-11-11",
+  "total": 1577.0,
+  "currency": "USD",
+  "customer": "Mei Tanaka",
+  "items": [
+   {
+    "sku": "PH-9120",
+    "name": "Smartphone 128GB",
+    "qty": 1,
+    "unit_price": 549.0
+   },
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   },
+   {
+    "sku": "HP-2041",
+    "name": "Wireless headphones",
+    "qty": 1,
+    "unit_price": 129.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR264987283US",
+   "estimated_delivery": "2026-11-19"
+  },
+  "refund": {
+   "status": "pending",
+   "amount": 549.0
+  }
+ },
+ {
+  "order_id": "A-10484",
+  "status": "shipped",
+  "placed_at": "2026-11-12",
+  "total": 1642.0,
+  "currency": "USD",
+  "customer": "Pablo Ruiz",
+  "items": [
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   },
+   {
+    "sku": "MN-2760",
+    "name": "27-inch monitor",
+    "qty": 1,
+    "unit_price": 289.0
+   },
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   },
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR806744696US",
+   "estimated_delivery": "2026-11-20"
+  },
+  "refund": {
+   "status": "pending",
+   "amount": 35.0
+  }
+ },
+ {
+  "order_id": "A-10491",
+  "status": "shipped",
+  "placed_at": "2026-11-13",
+  "total": 913.0,
+  "currency": "USD",
+  "customer": "Elin Strand",
+  "items": [
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   },
+   {
+    "sku": "PH-9120",
+    "name": "Smartphone 128GB",
+    "qty": 1,
+    "unit_price": 549.0
+   },
+   {
+    "sku": "TB-3301",
+    "name": "10-inch tablet",
+    "qty": 1,
+    "unit_price": 329.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR325573772US",
+   "estimated_delivery": "2026-11-16"
+  },
+  "refund": {
+   "status": "approved",
+   "amount": 35.0
+  }
+ },
+ {
+  "order_id": "A-10498",
+  "status": "shipped",
+  "placed_at": "2026-11-13",
+  "total": 720.0,
+  "currency": "USD",
+  "customer": "Jonas Berg",
+  "items": [
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   },
+   {
+    "sku": "MN-2760",
+    "name": "27-inch monitor",
+    "qty": 1,
+    "unit_price": 289.0
+   },
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR189501543US",
+   "estimated_delivery": "2026-11-17"
+  },
+  "refund": {
+   "status": "paid",
+   "amount": 720.0
+  }
+ },
+ {
+  "order_id": "A-10505",
+  "status": "shipped",
+  "placed_at": "2026-11-14",
+  "total": 473.0,
+  "currency": "USD",
+  "customer": "Tom Okafor",
+  "items": [
+   {
+    "sku": "RT-6600",
+    "name": "Mesh wifi router",
+    "qty": 1,
+    "unit_price": 149.0
+   },
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   },
+   {
+    "sku": "MN-2760",
+    "name": "27-inch monitor",
+    "qty": 1,
+    "unit_price": 289.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR795693401US",
+   "estimated_delivery": "2026-11-18"
+  },
+  "refund": {
+   "status": "paid",
+   "amount": 473.0
+  }
+ },
+ {
+  "order_id": "A-10512",
+  "status": "shipped",
+  "placed_at": "2026-11-13",
+  "total": 1306.0,
+  "currency": "USD",
+  "customer": "Arjun Mehta",
+  "items": [
+   {
+    "sku": "SP-1205",
+    "name": "Bluetooth speaker",
+    "qty": 1,
+    "unit_price": 59.0
+   },
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   },
+   {
+    "sku": "RT-6600",
+    "name": "Mesh wifi router",
+    "qty": 1,
+    "unit_price": 149.0
+   },
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR312071385US",
+   "estimated_delivery": "2026-11-16"
+  },
+  "refund": {
+   "status": "paid",
+   "amount": 1306.0
+  }
+ },
+ {
+  "order_id": "A-10519",
+  "status": "processing",
+  "placed_at": "2026-11-16",
+  "total": 1142.0,
+  "currency": "USD",
+  "customer": "Omar Haddad",
+  "items": [
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   },
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   },
+   {
+    "sku": "KB-0087",
+    "name": "Mechanical keyboard",
+    "qty": 1,
+    "unit_price": 79.0
+   },
+   {
+    "sku": "HP-2041",
+    "name": "Wireless headphones",
+    "qty": 1,
+    "unit_price": 129.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR803528950US",
+   "estimated_delivery": "2026-11-22"
+  },
+  "refund": {
+   "status": "paid",
+   "amount": 1142.0
+  }
+ },
+ {
+  "order_id": "A-10526",
+  "status": "processing",
+  "placed_at": "2026-11-16",
+  "total": 1412.0,
+  "currency": "USD",
+  "customer": "Arjun Mehta",
+  "items": [
+   {
+    "sku": "SP-1205",
+    "name": "Bluetooth speaker",
+    "qty": 1,
+    "unit_price": 59.0
+   },
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   },
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   },
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR448009256US",
+   "estimated_delivery": "2026-11-24"
+  },
+  "refund": {
+   "status": "paid",
+   "amount": 1412.0
+  }
+ },
+ {
+  "order_id": "A-10533",
+  "status": "processing",
+  "placed_at": "2026-11-13",
+  "total": 302.0,
+  "currency": "USD",
+  "customer": "Sofie Dahl",
+  "items": [
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   },
+   {
+    "sku": "SP-1205",
+    "name": "Bluetooth speaker",
+    "qty": 1,
+    "unit_price": 59.0
+   },
+   {
+    "sku": "KB-0087",
+    "name": "Mechanical keyboard",
+    "qty": 1,
+    "unit_price": 79.0
+   },
+   {
+    "sku": "HP-2041",
+    "name": "Wireless headphones",
+    "qty": 1,
+    "unit_price": 129.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR898101546US",
+   "estimated_delivery": "2026-11-19"
+  },
+  "refund": {
+   "status": "paid",
+   "amount": 302.0
+  }
+ },
+ {
+  "order_id": "A-10540",
+  "status": "shipped",
+  "placed_at": "2026-11-15",
+  "total": 1539.0,
+  "currency": "USD",
+  "customer": "Luca Rossi",
+  "items": [
+   {
+    "sku": "KB-0087",
+    "name": "Mechanical keyboard",
+    "qty": 1,
+    "unit_price": 79.0
+   },
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   },
+   {
+    "sku": "PH-9120",
+    "name": "Smartphone 128GB",
+    "qty": 1,
+    "unit_price": 549.0
+   },
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR966273281US",
+   "estimated_delivery": "2026-11-21"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10547",
+  "status": "shipped",
+  "placed_at": "2026-11-12",
+  "total": 1789.0,
+  "currency": "USD",
+  "customer": "Pablo Ruiz",
+  "items": [
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   },
+   {
+    "sku": "TB-3301",
+    "name": "10-inch tablet",
+    "qty": 1,
+    "unit_price": 329.0
+   },
+   {
+    "sku": "PH-9120",
+    "name": "Smartphone 128GB",
+    "qty": 1,
+    "unit_price": 549.0
+   },
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR728106137US",
+   "estimated_delivery": "2026-11-18"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10554",
+  "status": "processing",
+  "placed_at": "2026-11-14",
+  "total": 1167.0,
+  "currency": "USD",
+  "customer": "Mei Tanaka",
+  "items": [
+   {
+    "sku": "PH-9120",
+    "name": "Smartphone 128GB",
+    "qty": 1,
+    "unit_price": 549.0
+   },
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   },
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR981458458US",
+   "estimated_delivery": "2026-11-22"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10561",
+  "status": "processing",
+  "placed_at": "2026-11-15",
+  "total": 439.0,
+  "currency": "USD",
+  "customer": "Tom Okafor",
+  "items": [
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   },
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   },
+   {
+    "sku": "KB-0087",
+    "name": "Mechanical keyboard",
+    "qty": 1,
+    "unit_price": 79.0
+   },
+   {
+    "sku": "RT-6600",
+    "name": "Mesh wifi router",
+    "qty": 1,
+    "unit_price": 149.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR275500193US",
+   "estimated_delivery": "2026-11-18"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10568",
+  "status": "shipped",
+  "placed_at": "2026-11-15",
+  "total": 1682.0,
+  "currency": "USD",
+  "customer": "Sofie Dahl",
+  "items": [
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   },
+   {
+    "sku": "PH-9120",
+    "name": "Smartphone 128GB",
+    "qty": 1,
+    "unit_price": 549.0
+   },
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   },
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR963529304US",
+   "estimated_delivery": "2026-11-23"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10575",
+  "status": "shipped",
+  "placed_at": "2026-11-13",
+  "total": 839.0,
+  "currency": "USD",
+  "customer": "Arjun Mehta",
+  "items": [
+   {
+    "sku": "PH-9120",
+    "name": "Smartphone 128GB",
+    "qty": 1,
+    "unit_price": 549.0
+   },
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   },
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   },
+   {
+    "sku": "KB-0087",
+    "name": "Mechanical keyboard",
+    "qty": 1,
+    "unit_price": 79.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR368326992US",
+   "estimated_delivery": "2026-11-17"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10582",
+  "status": "shipped",
+  "placed_at": "2026-11-11",
+  "total": 1377.0,
+  "currency": "USD",
+  "customer": "Tom Okafor",
+  "items": [
+   {
+    "sku": "TB-3301",
+    "name": "10-inch tablet",
+    "qty": 1,
+    "unit_price": 329.0
+   },
+   {
+    "sku": "RT-6600",
+    "name": "Mesh wifi router",
+    "qty": 1,
+    "unit_price": 149.0
+   },
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR937776469US",
+   "estimated_delivery": "2026-11-19"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10589",
+  "status": "shipped",
+  "placed_at": "2026-11-16",
+  "total": 532.0,
+  "currency": "USD",
+  "customer": "Tom Okafor",
+  "items": [
+   {
+    "sku": "HP-2041",
+    "name": "Wireless headphones",
+    "qty": 1,
+    "unit_price": 129.0
+   },
+   {
+    "sku": "MN-2760",
+    "name": "27-inch monitor",
+    "qty": 1,
+    "unit_price": 289.0
+   },
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   },
+   {
+    "sku": "KB-0087",
+    "name": "Mechanical keyboard",
+    "qty": 1,
+    "unit_price": 79.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR596810650US",
+   "estimated_delivery": "2026-11-23"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10596",
+  "status": "shipped",
+  "placed_at": "2026-11-16",
+  "total": 1936.0,
+  "currency": "USD",
+  "customer": "Pablo Ruiz",
+  "items": [
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   },
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   },
+   {
+    "sku": "MN-2760",
+    "name": "27-inch monitor",
+    "qty": 1,
+    "unit_price": 289.0
+   },
+   {
+    "sku": "TB-3301",
+    "name": "10-inch tablet",
+    "qty": 1,
+    "unit_price": 329.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR997222788US",
+   "estimated_delivery": "2026-11-19"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10603",
+  "status": "processing",
+  "placed_at": "2026-11-12",
+  "total": 1240.0,
+  "currency": "USD",
+  "customer": "Maria Jensen",
+  "items": [
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   },
+   {
+    "sku": "TB-3301",
+    "name": "10-inch tablet",
+    "qty": 1,
+    "unit_price": 329.0
+   },
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR338724589US",
+   "estimated_delivery": "2026-11-18"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10610",
+  "status": "processing",
+  "placed_at": "2026-11-16",
+  "total": 1299.0,
+  "currency": "USD",
+  "customer": "Pablo Ruiz",
+  "items": [
+   {
+    "sku": "TB-3301",
+    "name": "10-inch tablet",
+    "qty": 1,
+    "unit_price": 329.0
+   },
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   },
+   {
+    "sku": "SP-1205",
+    "name": "Bluetooth speaker",
+    "qty": 1,
+    "unit_price": 59.0
+   },
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR271517169US",
+   "estimated_delivery": "2026-11-20"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10617",
+  "status": "processing",
+  "placed_at": "2026-11-11",
+  "total": 1422.0,
+  "currency": "USD",
+  "customer": "Arjun Mehta",
+  "items": [
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   },
+   {
+    "sku": "MN-2760",
+    "name": "27-inch monitor",
+    "qty": 1,
+    "unit_price": 289.0
+   },
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   },
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR414776176US",
+   "estimated_delivery": "2026-11-15"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10624",
+  "status": "processing",
+  "placed_at": "2026-11-11",
+  "total": 1142.0,
+  "currency": "USD",
+  "customer": "Luca Rossi",
+  "items": [
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   },
+   {
+    "sku": "KB-0087",
+    "name": "Mechanical keyboard",
+    "qty": 1,
+    "unit_price": 79.0
+   },
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   },
+   {
+    "sku": "HP-2041",
+    "name": "Wireless headphones",
+    "qty": 1,
+    "unit_price": 129.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR985920336US",
+   "estimated_delivery": "2026-11-15"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10631",
+  "status": "processing",
+  "placed_at": "2026-11-11",
+  "total": 836.0,
+  "currency": "USD",
+  "customer": "Luca Rossi",
+  "items": [
+   {
+    "sku": "PH-9120",
+    "name": "Smartphone 128GB",
+    "qty": 1,
+    "unit_price": 549.0
+   },
+   {
+    "sku": "KB-0087",
+    "name": "Mechanical keyboard",
+    "qty": 1,
+    "unit_price": 79.0
+   },
+   {
+    "sku": "SP-1205",
+    "name": "Bluetooth speaker",
+    "qty": 1,
+    "unit_price": 59.0
+   },
+   {
+    "sku": "RT-6600",
+    "name": "Mesh wifi router",
+    "qty": 1,
+    "unit_price": 149.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR247631604US",
+   "estimated_delivery": "2026-11-15"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10638",
+  "status": "shipped",
+  "placed_at": "2026-11-12",
+  "total": 607.0,
+  "currency": "USD",
+  "customer": "Lena Fischer",
+  "items": [
+   {
+    "sku": "TB-3301",
+    "name": "10-inch tablet",
+    "qty": 1,
+    "unit_price": 329.0
+   },
+   {
+    "sku": "KB-0087",
+    "name": "Mechanical keyboard",
+    "qty": 1,
+    "unit_price": 79.0
+   },
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR165333903US",
+   "estimated_delivery": "2026-11-19"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10645",
+  "status": "processing",
+  "placed_at": "2026-11-16",
+  "total": 982.0,
+  "currency": "USD",
+  "customer": "Luca Rossi",
+  "items": [
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   },
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   },
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   },
+   {
+    "sku": "TB-3301",
+    "name": "10-inch tablet",
+    "qty": 1,
+    "unit_price": 329.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR493576803US",
+   "estimated_delivery": "2026-11-24"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10652",
+  "status": "shipped",
+  "placed_at": "2026-11-12",
+  "total": 733.0,
+  "currency": "USD",
+  "customer": "Jonas Berg",
+  "items": [
+   {
+    "sku": "PH-9120",
+    "name": "Smartphone 128GB",
+    "qty": 1,
+    "unit_price": 549.0
+   },
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   },
+   {
+    "sku": "RT-6600",
+    "name": "Mesh wifi router",
+    "qty": 1,
+    "unit_price": 149.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR966409867US",
+   "estimated_delivery": "2026-11-16"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10659",
+  "status": "shipped",
+  "placed_at": "2026-11-13",
+  "total": 1349.0,
+  "currency": "USD",
+  "customer": "Maria Jensen",
+  "items": [
+   {
+    "sku": "MN-2760",
+    "name": "27-inch monitor",
+    "qty": 1,
+    "unit_price": 289.0
+   },
+   {
+    "sku": "RT-6600",
+    "name": "Mesh wifi router",
+    "qty": 1,
+    "unit_price": 149.0
+   },
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   },
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR498879826US",
+   "estimated_delivery": "2026-11-21"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10666",
+  "status": "shipped",
+  "placed_at": "2026-11-16",
+  "total": 946.0,
+  "currency": "USD",
+  "customer": "Tom Okafor",
+  "items": [
+   {
+    "sku": "TB-3301",
+    "name": "10-inch tablet",
+    "qty": 1,
+    "unit_price": 329.0
+   },
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   },
+   {
+    "sku": "HP-2041",
+    "name": "Wireless headphones",
+    "qty": 1,
+    "unit_price": 129.0
+   },
+   {
+    "sku": "MN-2760",
+    "name": "27-inch monitor",
+    "qty": 1,
+    "unit_price": 289.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR582018726US",
+   "estimated_delivery": "2026-11-24"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10673",
+  "status": "shipped",
+  "placed_at": "2026-11-11",
+  "total": 630.0,
+  "currency": "USD",
+  "customer": "Mei Tanaka",
+  "items": [
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   },
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   },
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR745581436US",
+   "estimated_delivery": "2026-11-17"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10680",
+  "status": "processing",
+  "placed_at": "2026-11-11",
+  "total": 329.0,
+  "currency": "USD",
+  "customer": "Tom Okafor",
+  "items": [
+   {
+    "sku": "TB-3301",
+    "name": "10-inch tablet",
+    "qty": 1,
+    "unit_price": 329.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR282260830US",
+   "estimated_delivery": "2026-11-15"
+  },
+  "refund": {
+   "status": "approved",
+   "amount": 329.0
+  }
+ },
+ {
+  "order_id": "A-10687",
+  "status": "shipped",
+  "placed_at": "2026-11-13",
+  "total": 149.0,
+  "currency": "USD",
+  "customer": "Pablo Ruiz",
+  "items": [
+   {
+    "sku": "RT-6600",
+    "name": "Mesh wifi router",
+    "qty": 1,
+    "unit_price": 149.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR502561632US",
+   "estimated_delivery": "2026-11-16"
+  },
+  "refund": {
+   "status": "paid",
+   "amount": 149.0
+  }
+ },
+ {
+  "order_id": "A-10694",
+  "status": "processing",
+  "placed_at": "2026-11-12",
+  "total": 35.0,
+  "currency": "USD",
+  "customer": "Elin Strand",
+  "items": [
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR165439168US",
+   "estimated_delivery": "2026-11-15"
+  },
+  "refund": {
+   "status": "paid",
+   "amount": 35.0
+  }
+ },
+ {
+  "order_id": "A-10701",
+  "status": "shipped",
+  "placed_at": "2026-11-15",
+  "total": 79.0,
+  "currency": "USD",
+  "customer": "Pablo Ruiz",
+  "items": [
+   {
+    "sku": "KB-0087",
+    "name": "Mechanical keyboard",
+    "qty": 1,
+    "unit_price": 79.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR702902932US",
+   "estimated_delivery": "2026-11-19"
+  },
+  "refund": {
+   "status": "approved",
+   "amount": 79.0
+  }
+ },
+ {
+  "order_id": "A-10708",
+  "status": "shipped",
+  "placed_at": "2026-11-12",
+  "total": 549.0,
+  "currency": "USD",
+  "customer": "Maria Jensen",
+  "items": [
+   {
+    "sku": "PH-9120",
+    "name": "Smartphone 128GB",
+    "qty": 1,
+    "unit_price": 549.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR896109095US",
+   "estimated_delivery": "2026-11-18"
+  },
+  "refund": {
+   "status": "paid",
+   "amount": 549.0
+  }
+ },
+ {
+  "order_id": "A-10715",
+  "status": "shipped",
+  "placed_at": "2026-11-16",
+  "total": 419.0,
+  "currency": "USD",
+  "customer": "Sofie Dahl",
+  "items": [
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR532808369US",
+   "estimated_delivery": "2026-11-23"
+  },
+  "refund": {
+   "status": "approved",
+   "amount": 419.0
+  }
+ },
+ {
+  "order_id": "A-10722",
+  "status": "shipped",
+  "placed_at": "2026-11-16",
+  "total": 149.0,
+  "currency": "USD",
+  "customer": "Jonas Berg",
+  "items": [
+   {
+    "sku": "RT-6600",
+    "name": "Mesh wifi router",
+    "qty": 1,
+    "unit_price": 149.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR466172694US",
+   "estimated_delivery": "2026-11-20"
+  },
+  "refund": {
+   "status": "paid",
+   "amount": 149.0
+  }
+ },
+ {
+  "order_id": "A-10729",
+  "status": "shipped",
+  "placed_at": "2026-11-16",
+  "total": 419.0,
+  "currency": "USD",
+  "customer": "Luca Rossi",
+  "items": [
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR488408006US",
+   "estimated_delivery": "2026-11-23"
+  },
+  "refund": {
+   "status": "pending",
+   "amount": 419.0
+  }
+ },
+ {
+  "order_id": "A-10736",
+  "status": "processing",
+  "placed_at": "2026-11-14",
+  "total": 419.0,
+  "currency": "USD",
+  "customer": "Mei Tanaka",
+  "items": [
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR939668877US",
+   "estimated_delivery": "2026-11-18"
+  },
+  "refund": {
+   "status": "pending",
+   "amount": 419.0
+  }
+ },
+ {
+  "order_id": "A-10743",
+  "status": "processing",
+  "placed_at": "2026-11-11",
+  "total": 59.0,
+  "currency": "USD",
+  "customer": "Elin Strand",
+  "items": [
+   {
+    "sku": "SP-1205",
+    "name": "Bluetooth speaker",
+    "qty": 1,
+    "unit_price": 59.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR333705767US",
+   "estimated_delivery": "2026-11-15"
+  },
+  "refund": {
+   "status": "pending",
+   "amount": 59.0
+  }
+ },
+ {
+  "order_id": "A-10750",
+  "status": "shipped",
+  "placed_at": "2026-11-14",
+  "total": 12.0,
+  "currency": "USD",
+  "customer": "Tom Okafor",
+  "items": [
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR139290932US",
+   "estimated_delivery": "2026-11-21"
+  },
+  "refund": {
+   "status": "approved",
+   "amount": 12.0
+  }
+ },
+ {
+  "order_id": "A-10757",
+  "status": "shipped",
+  "placed_at": "2026-11-12",
+  "total": 35.0,
+  "currency": "USD",
+  "customer": "Maria Jensen",
+  "items": [
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR890358451US",
+   "estimated_delivery": "2026-11-15"
+  },
+  "refund": {
+   "status": "approved",
+   "amount": 35.0
+  }
+ },
+ {
+  "order_id": "A-10764",
+  "status": "shipped",
+  "placed_at": "2026-11-12",
+  "total": 35.0,
+  "currency": "USD",
+  "customer": "Elin Strand",
+  "items": [
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR111859225US",
+   "estimated_delivery": "2026-11-15"
+  },
+  "refund": {
+   "status": "paid",
+   "amount": 35.0
+  }
+ },
+ {
+  "order_id": "A-10771",
+  "status": "shipped",
+  "placed_at": "2026-11-13",
+  "total": 79.0,
+  "currency": "USD",
+  "customer": "Anna Kowalska",
+  "items": [
+   {
+    "sku": "KB-0087",
+    "name": "Mechanical keyboard",
+    "qty": 1,
+    "unit_price": 79.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR100489376US",
+   "estimated_delivery": "2026-11-16"
+  },
+  "refund": {
+   "status": "approved",
+   "amount": 79.0
+  }
+ },
+ {
+  "order_id": "A-10778",
+  "status": "shipped",
+  "placed_at": "2026-11-15",
+  "total": 59.0,
+  "currency": "USD",
+  "customer": "Luca Rossi",
+  "items": [
+   {
+    "sku": "SP-1205",
+    "name": "Bluetooth speaker",
+    "qty": 1,
+    "unit_price": 59.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR220141136US",
+   "estimated_delivery": "2026-11-22"
+  },
+  "refund": {
+   "status": "pending",
+   "amount": 59.0
+  }
+ },
+ {
+  "order_id": "A-10785",
+  "status": "shipped",
+  "placed_at": "2026-11-12",
+  "total": 59.0,
+  "currency": "USD",
+  "customer": "Elin Strand",
+  "items": [
+   {
+    "sku": "SP-1205",
+    "name": "Bluetooth speaker",
+    "qty": 1,
+    "unit_price": 59.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR741289570US",
+   "estimated_delivery": "2026-11-19"
+  },
+  "refund": {
+   "status": "pending",
+   "amount": 59.0
+  }
+ },
+ {
+  "order_id": "A-10792",
+  "status": "shipped",
+  "placed_at": "2026-11-11",
+  "total": 12.0,
+  "currency": "USD",
+  "customer": "Luca Rossi",
+  "items": [
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR129813070US",
+   "estimated_delivery": "2026-11-17"
+  },
+  "refund": {
+   "status": "approved",
+   "amount": 12.0
+  }
+ },
+ {
+  "order_id": "A-10799",
+  "status": "processing",
+  "placed_at": "2026-11-14",
+  "total": 899.0,
+  "currency": "USD",
+  "customer": "Lena Fischer",
+  "items": [
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR159269704US",
+   "estimated_delivery": "2026-11-21"
+  },
+  "refund": {
+   "status": "approved",
+   "amount": 899.0
+  }
+ },
+ {
+  "order_id": "A-10806",
+  "status": "shipped",
+  "placed_at": "2026-11-13",
+  "total": 35.0,
+  "currency": "USD",
+  "customer": "Mei Tanaka",
+  "items": [
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR747358501US",
+   "estimated_delivery": "2026-11-16"
+  },
+  "refund": {
+   "status": "approved",
+   "amount": 35.0
+  }
+ },
+ {
+  "order_id": "A-10813",
+  "status": "processing",
+  "placed_at": "2026-11-12",
+  "total": 199.0,
+  "currency": "USD",
+  "customer": "Luca Rossi",
+  "items": [
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR302911388US",
+   "estimated_delivery": "2026-11-15"
+  },
+  "refund": {
+   "status": "paid",
+   "amount": 199.0
+  }
+ },
+ {
+  "order_id": "A-10820",
+  "status": "shipped",
+  "placed_at": "2026-11-14",
+  "total": 12.0,
+  "currency": "USD",
+  "customer": "Luca Rossi",
+  "items": [
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR356497847US",
+   "estimated_delivery": "2026-11-17"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10827",
+  "status": "processing",
+  "placed_at": "2026-11-13",
+  "total": 199.0,
+  "currency": "USD",
+  "customer": "Mei Tanaka",
+  "items": [
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR597257377US",
+   "estimated_delivery": "2026-11-21"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10834",
+  "status": "shipped",
+  "placed_at": "2026-11-15",
+  "total": 329.0,
+  "currency": "USD",
+  "customer": "Omar Haddad",
+  "items": [
+   {
+    "sku": "TB-3301",
+    "name": "10-inch tablet",
+    "qty": 1,
+    "unit_price": 329.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR603468900US",
+   "estimated_delivery": "2026-11-18"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10841",
+  "status": "shipped",
+  "placed_at": "2026-11-15",
+  "total": 79.0,
+  "currency": "USD",
+  "customer": "Omar Haddad",
+  "items": [
+   {
+    "sku": "KB-0087",
+    "name": "Mechanical keyboard",
+    "qty": 1,
+    "unit_price": 79.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR696214311US",
+   "estimated_delivery": "2026-11-19"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10848",
+  "status": "processing",
+  "placed_at": "2026-11-14",
+  "total": 79.0,
+  "currency": "USD",
+  "customer": "Elin Strand",
+  "items": [
+   {
+    "sku": "KB-0087",
+    "name": "Mechanical keyboard",
+    "qty": 1,
+    "unit_price": 79.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR462690833US",
+   "estimated_delivery": "2026-11-18"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10855",
+  "status": "shipped",
+  "placed_at": "2026-11-13",
+  "total": 419.0,
+  "currency": "USD",
+  "customer": "Jonas Berg",
+  "items": [
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR713537201US",
+   "estimated_delivery": "2026-11-17"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10862",
+  "status": "processing",
+  "placed_at": "2026-11-12",
+  "total": 12.0,
+  "currency": "USD",
+  "customer": "Omar Haddad",
+  "items": [
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR122759974US",
+   "estimated_delivery": "2026-11-18"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10869",
+  "status": "shipped",
+  "placed_at": "2026-11-13",
+  "total": 199.0,
+  "currency": "USD",
+  "customer": "Tom Okafor",
+  "items": [
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR514632982US",
+   "estimated_delivery": "2026-11-20"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10876",
+  "status": "shipped",
+  "placed_at": "2026-11-15",
+  "total": 199.0,
+  "currency": "USD",
+  "customer": "Jonas Berg",
+  "items": [
+   {
+    "sku": "SW-4410",
+    "name": "Smartwatch",
+    "qty": 1,
+    "unit_price": 199.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR688349852US",
+   "estimated_delivery": "2026-11-19"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10883",
+  "status": "processing",
+  "placed_at": "2026-11-11",
+  "total": 129.0,
+  "currency": "USD",
+  "customer": "Omar Haddad",
+  "items": [
+   {
+    "sku": "HP-2041",
+    "name": "Wireless headphones",
+    "qty": 1,
+    "unit_price": 129.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR499995358US",
+   "estimated_delivery": "2026-11-18"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10890",
+  "status": "processing",
+  "placed_at": "2026-11-11",
+  "total": 419.0,
+  "currency": "USD",
+  "customer": "Lena Fischer",
+  "items": [
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR158624548US",
+   "estimated_delivery": "2026-11-18"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10897",
+  "status": "processing",
+  "placed_at": "2026-11-11",
+  "total": 549.0,
+  "currency": "USD",
+  "customer": "Maria Jensen",
+  "items": [
+   {
+    "sku": "PH-9120",
+    "name": "Smartphone 128GB",
+    "qty": 1,
+    "unit_price": 549.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR366667162US",
+   "estimated_delivery": "2026-11-14"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10904",
+  "status": "shipped",
+  "placed_at": "2026-11-13",
+  "total": 129.0,
+  "currency": "USD",
+  "customer": "Anna Kowalska",
+  "items": [
+   {
+    "sku": "HP-2041",
+    "name": "Wireless headphones",
+    "qty": 1,
+    "unit_price": 129.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR623158163US",
+   "estimated_delivery": "2026-11-21"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10911",
+  "status": "processing",
+  "placed_at": "2026-11-14",
+  "total": 289.0,
+  "currency": "USD",
+  "customer": "Sofie Dahl",
+  "items": [
+   {
+    "sku": "MN-2760",
+    "name": "27-inch monitor",
+    "qty": 1,
+    "unit_price": 289.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR612718103US",
+   "estimated_delivery": "2026-11-21"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10918",
+  "status": "processing",
+  "placed_at": "2026-11-12",
+  "total": 419.0,
+  "currency": "USD",
+  "customer": "Elin Strand",
+  "items": [
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR651842762US",
+   "estimated_delivery": "2026-11-20"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10925",
+  "status": "shipped",
+  "placed_at": "2026-11-14",
+  "total": 12.0,
+  "currency": "USD",
+  "customer": "Mei Tanaka",
+  "items": [
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR961991979US",
+   "estimated_delivery": "2026-11-18"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10932",
+  "status": "processing",
+  "placed_at": "2026-11-15",
+  "total": 899.0,
+  "currency": "USD",
+  "customer": "Mei Tanaka",
+  "items": [
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR453933628US",
+   "estimated_delivery": "2026-11-21"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10939",
+  "status": "shipped",
+  "placed_at": "2026-11-15",
+  "total": 419.0,
+  "currency": "USD",
+  "customer": "Omar Haddad",
+  "items": [
+   {
+    "sku": "CM-7003",
+    "name": "Compact camera",
+    "qty": 1,
+    "unit_price": 419.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR579588064US",
+   "estimated_delivery": "2026-11-23"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10946",
+  "status": "shipped",
+  "placed_at": "2026-11-13",
+  "total": 289.0,
+  "currency": "USD",
+  "customer": "Luca Rossi",
+  "items": [
+   {
+    "sku": "MN-2760",
+    "name": "27-inch monitor",
+    "qty": 1,
+    "unit_price": 289.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR479159068US",
+   "estimated_delivery": "2026-11-21"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10953",
+  "status": "shipped",
+  "placed_at": "2026-11-16",
+  "total": 129.0,
+  "currency": "USD",
+  "customer": "Omar Haddad",
+  "items": [
+   {
+    "sku": "HP-2041",
+    "name": "Wireless headphones",
+    "qty": 1,
+    "unit_price": 129.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR175765369US",
+   "estimated_delivery": "2026-11-20"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10960",
+  "status": "processing",
+  "placed_at": "2026-11-16",
+  "total": 59.0,
+  "currency": "USD",
+  "customer": "Jonas Berg",
+  "items": [
+   {
+    "sku": "SP-1205",
+    "name": "Bluetooth speaker",
+    "qty": 1,
+    "unit_price": 59.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR406040771US",
+   "estimated_delivery": "2026-11-20"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10967",
+  "status": "shipped",
+  "placed_at": "2026-11-15",
+  "total": 149.0,
+  "currency": "USD",
+  "customer": "Elin Strand",
+  "items": [
+   {
+    "sku": "RT-6600",
+    "name": "Mesh wifi router",
+    "qty": 1,
+    "unit_price": 149.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR775754285US",
+   "estimated_delivery": "2026-11-21"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10974",
+  "status": "shipped",
+  "placed_at": "2026-11-12",
+  "total": 899.0,
+  "currency": "USD",
+  "customer": "Tom Okafor",
+  "items": [
+   {
+    "sku": "LT-5510",
+    "name": "14-inch laptop",
+    "qty": 1,
+    "unit_price": 899.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR295421817US",
+   "estimated_delivery": "2026-11-16"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10981",
+  "status": "shipped",
+  "placed_at": "2026-11-14",
+  "total": 35.0,
+  "currency": "USD",
+  "customer": "Omar Haddad",
+  "items": [
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR858078225US",
+   "estimated_delivery": "2026-11-18"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10988",
+  "status": "shipped",
+  "placed_at": "2026-11-12",
+  "total": 149.0,
+  "currency": "USD",
+  "customer": "Maria Jensen",
+  "items": [
+   {
+    "sku": "RT-6600",
+    "name": "Mesh wifi router",
+    "qty": 1,
+    "unit_price": 149.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR427349321US",
+   "estimated_delivery": "2026-11-15"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-10995",
+  "status": "shipped",
+  "placed_at": "2026-11-15",
+  "total": 59.0,
+  "currency": "USD",
+  "customer": "Omar Haddad",
+  "items": [
+   {
+    "sku": "SP-1205",
+    "name": "Bluetooth speaker",
+    "qty": 1,
+    "unit_price": 59.0
+   }
+  ],
+  "shipping": {
+   "carrier": "UPS",
+   "tracking": "TR726244856US",
+   "estimated_delivery": "2026-11-18"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-11002",
+  "status": "shipped",
+  "placed_at": "2026-11-16",
+  "total": 149.0,
+  "currency": "USD",
+  "customer": "Sofie Dahl",
+  "items": [
+   {
+    "sku": "RT-6600",
+    "name": "Mesh wifi router",
+    "qty": 1,
+    "unit_price": 149.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR214062639US",
+   "estimated_delivery": "2026-11-19"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-11009",
+  "status": "shipped",
+  "placed_at": "2026-11-14",
+  "total": 79.0,
+  "currency": "USD",
+  "customer": "Omar Haddad",
+  "items": [
+   {
+    "sku": "KB-0087",
+    "name": "Mechanical keyboard",
+    "qty": 1,
+    "unit_price": 79.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR207895479US",
+   "estimated_delivery": "2026-11-18"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-11016",
+  "status": "shipped",
+  "placed_at": "2026-11-13",
+  "total": 129.0,
+  "currency": "USD",
+  "customer": "Anna Kowalska",
+  "items": [
+   {
+    "sku": "HP-2041",
+    "name": "Wireless headphones",
+    "qty": 1,
+    "unit_price": 129.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR457497388US",
+   "estimated_delivery": "2026-11-21"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-11023",
+  "status": "processing",
+  "placed_at": "2026-11-14",
+  "total": 35.0,
+  "currency": "USD",
+  "customer": "Tom Okafor",
+  "items": [
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR604770748US",
+   "estimated_delivery": "2026-11-21"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-11030",
+  "status": "processing",
+  "placed_at": "2026-11-11",
+  "total": 289.0,
+  "currency": "USD",
+  "customer": "Lena Fischer",
+  "items": [
+   {
+    "sku": "MN-2760",
+    "name": "27-inch monitor",
+    "qty": 1,
+    "unit_price": 289.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR576612917US",
+   "estimated_delivery": "2026-11-15"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-11037",
+  "status": "processing",
+  "placed_at": "2026-11-15",
+  "total": 549.0,
+  "currency": "USD",
+  "customer": "Elin Strand",
+  "items": [
+   {
+    "sku": "PH-9120",
+    "name": "Smartphone 128GB",
+    "qty": 1,
+    "unit_price": 549.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR327477675US",
+   "estimated_delivery": "2026-11-23"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-11044",
+  "status": "shipped",
+  "placed_at": "2026-11-13",
+  "total": 129.0,
+  "currency": "USD",
+  "customer": "Tom Okafor",
+  "items": [
+   {
+    "sku": "HP-2041",
+    "name": "Wireless headphones",
+    "qty": 1,
+    "unit_price": 129.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR642451750US",
+   "estimated_delivery": "2026-11-19"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-11051",
+  "status": "processing",
+  "placed_at": "2026-11-14",
+  "total": 59.0,
+  "currency": "USD",
+  "customer": "Sofie Dahl",
+  "items": [
+   {
+    "sku": "SP-1205",
+    "name": "Bluetooth speaker",
+    "qty": 1,
+    "unit_price": 59.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR335815910US",
+   "estimated_delivery": "2026-11-21"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-11058",
+  "status": "shipped",
+  "placed_at": "2026-11-15",
+  "total": 129.0,
+  "currency": "USD",
+  "customer": "Lena Fischer",
+  "items": [
+   {
+    "sku": "HP-2041",
+    "name": "Wireless headphones",
+    "qty": 1,
+    "unit_price": 129.0
+   }
+  ],
+  "shipping": {
+   "carrier": "FedEx",
+   "tracking": "TR169422967US",
+   "estimated_delivery": "2026-11-19"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-11065",
+  "status": "shipped",
+  "placed_at": "2026-11-12",
+  "total": 12.0,
+  "currency": "USD",
+  "customer": "Sofie Dahl",
+  "items": [
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR194592141US",
+   "estimated_delivery": "2026-11-19"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-11072",
+  "status": "shipped",
+  "placed_at": "2026-11-13",
+  "total": 35.0,
+  "currency": "USD",
+  "customer": "Anna Kowalska",
+  "items": [
+   {
+    "sku": "CH-0450",
+    "name": "65W charger",
+    "qty": 1,
+    "unit_price": 35.0
+   }
+  ],
+  "shipping": {
+   "carrier": "DHL",
+   "tracking": "TR633490277US",
+   "estimated_delivery": "2026-11-20"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-11079",
+  "status": "processing",
+  "placed_at": "2026-11-14",
+  "total": 329.0,
+  "currency": "USD",
+  "customer": "Arjun Mehta",
+  "items": [
+   {
+    "sku": "TB-3301",
+    "name": "10-inch tablet",
+    "qty": 1,
+    "unit_price": 329.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR147324514US",
+   "estimated_delivery": "2026-11-22"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-11086",
+  "status": "shipped",
+  "placed_at": "2026-11-11",
+  "total": 12.0,
+  "currency": "USD",
+  "customer": "Mei Tanaka",
+  "items": [
+   {
+    "sku": "CB-0012",
+    "name": "USB-C cable 2m",
+    "qty": 1,
+    "unit_price": 12.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR797990295US",
+   "estimated_delivery": "2026-11-18"
+  },
+  "refund": null
+ },
+ {
+  "order_id": "A-11093",
+  "status": "shipped",
+  "placed_at": "2026-11-16",
+  "total": 129.0,
+  "currency": "USD",
+  "customer": "Luca Rossi",
+  "items": [
+   {
+    "sku": "HP-2041",
+    "name": "Wireless headphones",
+    "qty": 1,
+    "unit_price": 129.0
+   }
+  ],
+  "shipping": {
+   "carrier": "USPS",
+   "tracking": "TR144095461US",
+   "estimated_delivery": "2026-11-20"
+  },
+  "refund": null
+ }
+]

@@ -1,0 +1,3 @@
+# Only for ch08/real_models.py (the tool walkthrough). Everything else in the chapter needs nothing extra.
+# The first run downloads two small models (about 90 MB each) into the Hugging Face cache in your home folder.
+sentence-transformers==6.3.0

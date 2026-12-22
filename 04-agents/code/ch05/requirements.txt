@@ -1,0 +1,3 @@
+# Needed only for the tool walkthrough (pydantic_ai_walkthrough.py).
+# The chapter's output was produced with version 2.80.0.
+pydantic-ai-slim>=2.80

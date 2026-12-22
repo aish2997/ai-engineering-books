@@ -1,0 +1,17 @@
+# Medicine names Journa's clinic prescribes or hears often. One per line.
+amlodipine
+atorvastatin
+cetirizine
+hydroxychloroquine
+hydroxyzine
+ibuprofen
+lisinopril
+losartan
+metformin
+metoprolol
+naproxen
+omeprazole
+paracetamol
+penicillin
+sertraline
+simvastatin

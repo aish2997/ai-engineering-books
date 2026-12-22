@@ -1,0 +1,15 @@
+{"id": "Q01", "question": "How long is the initial term?", "answerable": true, "must_include": ["36"], "must_not_include": []}
+{"id": "Q02", "question": "How many days does the Customer have to pay an invoice?", "answerable": true, "must_include": ["45"], "must_not_include": ["30"]}
+{"id": "Q03", "question": "What is the cap on each party's liability?", "answerable": true, "must_include": ["100%"], "must_not_include": []}
+{"id": "Q04", "question": "Can the Supplier terminate the agreement for convenience?", "answerable": true, "must_include": ["only the Customer"], "must_not_include": ["Either party may terminate for convenience"]}
+{"id": "Q05", "question": "Which law governs the agreement?", "answerable": true, "must_include": ["England and Wales"], "must_not_include": []}
+{"id": "Q06", "question": "How long do the confidentiality obligations last after the agreement ends?", "answerable": true, "must_include": ["5 years"], "must_not_include": []}
+{"id": "Q07", "question": "What availability level must the Supplier meet?", "answerable": true, "must_include": ["99.5%"], "must_not_include": []}
+{"id": "Q08", "question": "What service credit applies if availability falls short?", "answerable": true, "must_include": ["5%", "25%"], "must_not_include": []}
+{"id": "Q09", "question": "What happens to our data when the agreement ends?", "answerable": true, "must_include": ["30 days", "60 days"], "must_not_include": []}
+{"id": "Q10", "question": "How much notice is needed to stop the automatic renewal?", "answerable": true, "must_include": ["90 days"], "must_not_include": []}
+{"id": "Q11", "question": "Is there a restriction on hiring the Supplier's employees?", "answerable": false, "must_include": [], "must_not_include": []}
+{"id": "Q12", "question": "Within how many hours must the Supplier report a data breach?", "answerable": false, "must_include": [], "must_not_include": []}
+{"id": "Q13", "question": "What insurance must the Supplier carry?", "answerable": false, "must_include": [], "must_not_include": []}
+{"id": "Q14", "question": "By how much can the Supplier increase the Fees each year?", "answerable": false, "must_include": [], "must_not_include": []}
+{"id": "Q15", "question": "Is the source code of the Services held in escrow?", "answerable": false, "must_include": [], "must_not_include": []}

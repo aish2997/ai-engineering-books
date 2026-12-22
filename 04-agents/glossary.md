@@ -1,0 +1,156 @@
+# Glossary: Agents: Building Systems Where the Model Takes the Steps
+
+Every term the book defines, with the chapter that introduces it.
+
+- **A2A** (ch. 11): the Agent2Agent protocol, an open standard for agents built by different parties to discover and call each other over a network.
+- **activity** (ch. 10): a function that touches the outside world, run by the engine with a timeout and retries, whose result is recorded in the workflow's history.
+- **adoption** (ch. 13): the extent to which the intended users actually use an agent's output, measured by drafts opened, used and approved and by active users.
+- **agent** (ch. 1): a model in a loop that chooses its own next step, using tools, until it decides the task is done.
+- **agent as a tool** (ch. 11): a sub-agent wrapped so the calling agent invokes it like any tool and gets its final output back as the tool result.
+- **agent loop** (ch. 1): the repeat of calling the model, running the tools it asks for and feeding the results back until it answers in text or a limit is hit.
+- **allowlist** (ch. 15): an explicit list of permitted values, such as recipients or domains, with everything else refused.
+- **approval fatigue** (ch. 12): the loss of attention that follows from asking people to approve too many routine actions, so that they approve without reading.
+- **approval gate** (ch. 12): a check in code between the model's request for a tool and the tool running, which holds certain calls until a person has decided.
+- **at-least-once execution** (ch. 10): a guarantee that every step runs, with the possibility that it runs more than once.
+- **audit log** (ch. 15): an append-only record of every action the agent attempted, for whom, and whether it was allowed.
+- **audit trail** (ch. 12): an append-only record of each proposed and executed action, who or what decided it, when, and why.
+- **autonomy** (ch. 1): how much of the control flow a system hands to the model, from none (one call) to all of it within limits (an agent).
+- **background agent** (ch. 13): an agent started by an event instead of a person's message, which runs unattended and delivers its result to another system.
+- **brief** (ch. 11): the task description an orchestrator writes for a sub-agent, which is everything the sub-agent knows about the task.
+- **budget** (ch. 14): a hard limit on the money, time or steps one task may use, enforced by the loop.
+- **cache hit** (ch. 7): a request whose prefix is found in the cache, so those tokens are billed at the reduced read price.
+- **cache prefix** (ch. 7): the exact sequence of tokens from the start of a request up to a cache breakpoint.
+- **cache write** (ch. 7): storing a new prefix in the cache, billed at a premium over the normal input price.
+- **checkpoint** (ch. 6): a saved copy of a thread's state at one point, from which the conversation can be resumed.
+- **checkpoint (durable)** (ch. 10): state written to storage that outlives the process, at a point from which the run can be correctly continued.
+- **code execution** (ch. 8): an agent capability in which the model writes a program or command, the system runs it, and the output is returned as a tool result.
+- **compaction** (ch. 7): replacing the older part of a conversation with a model-written summary and continuing from the summary plus recent turns.
+- **completion criteria** (ch. 5): conditions stated before the run, ideally checkable by code, under which the task counts as finished.
+- **compounding error** (ch. 1): the fall in a multi-step run's success rate as steps are added, roughly the per-step success rate to the power of the number of steps.
+- **computer use** (ch. 8): an agent operating a graphical interface through screenshots and mouse and keyboard actions.
+- **concurrency limit** (ch. 13): a cap on the number of jobs in flight at once, globally or per key such as a company or a customer.
+- **confused deputy** (ch. 15): a program with authority that is tricked into using it on behalf of someone who lacks that authority.
+- **container** (ch. 8): a process given a private view of the filesystem, processes and network, with enforced quotas, by the host kernel it shares.
+- **context budget** (ch. 7): the number of tokens you choose to spend per request, set well below the model's maximum.
+- **context engineering** (ch. 7): deciding what goes into each model request, in what form, and what is kept outside it until needed.
+- **context isolation** (ch. 11): keeping one agent's working material out of another's context window, so that only a brief and a summary pass between them.
+- **context rot** (ch. 7): the decline in how reliably a model uses information as its context window fills with more, and less relevant, text.
+- **context window** (ch. 1): the maximum number of tokens a model can take in for one call, prompt and reply together.
+- **cost per task** (ch. 14): total spend divided by the number of tasks completed correctly.
+- **dead-letter state** (ch. 13): where a job is put after its retries are used up, so that it stops being retried and a person looks at it.
+- **decomposition** (ch. 5): splitting a task into smaller steps that can each be carried out and checked on their own.
+- **deduplication** (ch. 13): recognising that an event or a piece of work has already been accepted, by event ID or by a key derived from its content, and not doing it again.
+- **dependency injection (agent framework)** (ch. 9): declaring what tools need at run time (a database, the current user) as a typed object that is passed in per run and handed to each tool, instead of being global.
+- **dry run** (ch. 15): running the agent with its write actions recorded but not carried out.
+- **durable execution** (ch. 10): running a program so that the result of every step is persisted and the program can be continued after any failure by replaying those results.
+- **edge** (ch. 9): a rule saying which node runs after another; a conditional edge chooses the next node by inspecting the state.
+- **egress** (ch. 8): network traffic leaving the sandbox for the outside.
+- **episodic memory** (ch. 6): stored records of what happened in past interactions, which accumulate and are searched.
+- **escalation** (ch. 12): passing a case to a person, or to a more senior person, because the agent cannot or may not complete it.
+- **evaluator–optimiser** (ch. 1): a workflow in which one call drafts, another reviews against criteria, and the draft is revised until it passes or a round limit is reached.
+- **event-driven** (ch. 13): a design in which work starts in response to recorded events and not to direct requests from a user.
+- **exponential backoff** (ch. 10): waiting longer after each failed attempt by multiplying the delay, usually with a cap and random jitter.
+- **fail closed** (ch. 12): the property that when a check cannot reach a decision, because of an error or missing data, the action is blocked or sent to a person and not allowed through.
+- **fan-out** (ch. 11): sending several similar sub-tasks to sub-agents at once and merging what they return.
+- **graph (agent framework)** (ch. 9): a description of an agent or workflow as steps and the allowed transitions between them.
+- **handoff** (ch. 11): transferring a conversation from one agent to another, which takes over and replies to the user.
+- **human in the loop** (ch. 12): a design in which a person takes part in an agent's run at defined points, approving, correcting, refusing or taking over.
+- **idempotency key** (ch. 10): a unique string sent with a request so the receiver can recognise a repeat and return the first response without performing the action again.
+- **idempotent** (ch. 3): describes an operation that has the same effect whether it is performed once or several times.
+- **indirect prompt injection** (ch. 15): prompt injection through content the agent reads while working, such as an email, web page or document, planted by a third party.
+- **internal agent** (ch. 13): an agent built for a team inside the company to do part of that team's own work.
+- **interrupt** (ch. 12): stopping a run from outside at a point the agent did not choose, either by an operator's stop request or, in LangGraph, by the `interrupt` function that pauses a graph for input.
+- **isolation** (ch. 8): the property that code inside an environment cannot see or affect files, processes, networks or hosts outside it.
+- **job queue** (ch. 13): a durable list of work waiting to be done, from which workers take jobs one at a time.
+- **JSON Schema** (ch. 2): a standard format for describing the shape of JSON data, used to tell the model what arguments a tool takes.
+- **just-in-time context** (ch. 7): giving the agent a pointer to information and letting it load the content only when the task needs it.
+- **kill switch** (ch. 15): a control that lets an operator stop the agent, or one of its tools, immediately and without a deploy.
+- **latency** (ch. 14): the time from a request to its complete answer.
+- **least privilege** (ch. 15): giving the agent only the tools, data and permissions that its current task needs.
+- **LLM** (ch. 1): a large language model, a program trained on text that takes text in and produces text out.
+- **long-term memory** (ch. 6): information stored beyond the session and loaded into later conversations.
+- **MCP** (ch. 4): the Model Context Protocol, an open standard for connecting applications that use language models to external tools and data.
+- **MCP client** (ch. 4): the component inside a host that holds the connection to one server and speaks the protocol to it.
+- **MCP host** (ch. 4): the application the user runs, which contains the model loop and manages one client per connected server.
+- **MCP server** (ch. 4): a program that offers tools, resources and prompts to clients through the protocol.
+- **memory store** (ch. 6): the place where long-term memories are kept and queried, such as files, a key–value store, a database or a vector index.
+- **message** (ch. 2): one entry in the conversation sent to the model, with a role and content.
+- **microVM** (ch. 8): a lightweight virtual machine with its own kernel, built to start quickly enough to create one per task.
+- **model routing** (ch. 14): choosing which model handles a request, based on a cheap first judgement of how hard the request is.
+- **network policy** (ch. 8): the rule for which network connections a sandbox may open or accept.
+- **node** (ch. 9): one step in a graph, written as a function that reads the current state and returns an update to it.
+- **non-determinism** (ch. 2): the property that the same input to a live model can produce different outputs on different calls.
+- **orchestration framework** (ch. 9): a library that owns the agent loop and its plumbing (tool schemas, state, streaming, tracing hooks), so you supply tools, instructions and control flow.
+- **orchestrator** (ch. 11): the agent that splits a task, delegates parts to sub-agents and combines their results into the answer.
+- **orchestrator–workers** (ch. 1): a workflow in which one model call splits the input into sub-tasks, worker calls handle each, and a final call combines the answers.
+- **p95** (ch. 14): the value that 95% of measurements are at or below; the usual way to state a latency target.
+- **parallel tool calls** (ch. 2): several tool calls in a single model reply, which are independent of each other and may be run concurrently.
+- **parallelisation** (ch. 1): a workflow in which independent model calls run at the same time and code combines their results.
+- **plan-and-execute** (ch. 5): a design in which one model call writes the whole plan, the steps are then carried out one by one, and a final call writes the answer.
+- **portability** (ch. 9): being able to move an agent to another framework without rewriting its tools, prompts, error messages and tests.
+- **prompt** (ch. 1): all the text sent to the model for one call, including instructions, documents and the conversation so far.
+- **prompt (MCP primitive)** (ch. 4): a reusable message template with arguments that a server publishes for users to select.
+- **prompt caching** (ch. 7): a provider feature that stores the processed state of the start of a request so later requests with the same start pay less for it.
+- **prompt chaining** (ch. 1): a workflow in which each model call's output feeds the next call, with code in between.
+- **prompt injection** (ch. 15): an attack in which supplied text is treated by the model as instructions, against the intent of the system's owner.
+- **re-planning** (ch. 5): asking for a new plan for the remaining work after a step fails or a result contradicts the plan, keeping what is already done.
+- **ReAct** (ch. 5): a design in which the model alternates a short written thought with a tool call, deciding each step after seeing the previous result.
+- **read tool** (ch. 3): a tool with no side effects, which only returns information.
+- **reasoning effort** (ch. 5): a provider setting that controls how much the model reasons before it answers, trading tokens and latency for quality.
+- **reasoning effort dial** (ch. 14): the reasoning-effort setting treated as a tunable trade of accuracy against time and output tokens, set per kind of task by measurement.
+- **reconciliation** (ch. 13): a scheduled comparison of what a provider published with what you received, which queues anything that was missed.
+- **recoverable error** (ch. 3): a tool result that reports a failure in a way the model can act on, saying what was wrong, what state things are in and what to do next.
+- **reflection** (ch. 5): asking a model to review and correct its own output.
+- **replay** (ch. 10): re-running workflow code against its recorded history so that completed steps return their saved results and are not executed again.
+- **resource** (ch. 4): read-only data offered by a server and identified by a URI, which the application or user chooses to add to the conversation.
+- **resource limit** (ch. 8): a cap on the time, memory, CPU, disk or processes that code may consume, enforced from outside the code.
+- **resume** (ch. 12): continuing a paused run from its saved state, possibly in a different process and much later.
+- **resumption** (ch. 10): loading the latest checkpoint after a failure and continuing the run from there without starting over.
+- **retry policy** (ch. 10): the rule for repeating a failed call: how many attempts, how long to wait between them, and which errors qualify.
+- **role** (ch. 2): the field of a message that says who it is from: `user`, `assistant` or `tool` in this book.
+- **routing** (ch. 1): a workflow in which one model call classifies the input and code sends it down one of several predefined paths.
+- **run** (ch. 2): one execution of the agent loop from task to stop, together with its record of messages, steps, stop reason and token counts.
+- **runner** (ch. 9): the object that executes a declared agent: it takes a message, drives model and tool calls, saves events to a session and returns results.
+- **sandbox** (ch. 8): an environment for running code in which what the code can read, write, reach and consume is restricted to what was allowed.
+- **scratchpad** (ch. 6): a small record of working state or notes kept outside the message list and shown to the model on each call.
+- **semantic memory** (ch. 6): stored facts and preferences about a user or domain, with one current value per topic.
+- **session** (ch. 6): one continuous conversation between a user and the agent, from when it opens to when it ends.
+- **short-term memory** (ch. 6): the message list of the current session, sent to the model in full on every call.
+- **side effect** (ch. 3): any change a tool makes outside the conversation, such as moving money, updating a record or sending a message.
+- **signal** (ch. 10): a message sent from outside to a specific running workflow, recorded in its history and delivered even across restarts.
+- **span** (ch. 14): one timed unit of work inside a trace, such as a model call or a tool call, with its tokens and cost.
+- **state** (ch. 6): the data a system holds about work in progress, such as the messages so far and what has been done in this conversation.
+- **state graph** (ch. 9): a graph whose nodes all read and write one shared, typed state object, which can be saved between steps.
+- **stateless API** (ch. 2): an API that keeps nothing between requests, so each request must carry the whole conversation.
+- **stdio** (ch. 4): the transport in which the client starts the server as a child process and exchanges messages over its standard input and output.
+- **step limit** (ch. 2): a cap on the number of tool calls in one run.
+- **stop condition** (ch. 2): a rule that ends the agent loop, such as a final answer, a step limit, a token budget or a wall-clock limit.
+- **stop reason** (ch. 2): the field saying why something stopped: for a model reply, values such as `end_turn`, `tool_use`, `max_tokens` or `refusal`; for a run, which stop condition ended it.
+- **streamable HTTP** (ch. 4): the transport in which each message is an HTTP POST to a single server URL and the response is a JSON body or an event stream.
+- **strict mode** (ch. 3): a provider option that constrains the model's output so that the arguments of a tool call always match the tool's schema.
+- **sub-agent** (ch. 11): an agent run started by another agent to do part of its task, with its own messages, instructions and tools.
+- **system prompt** (ch. 1): the developer's standing instructions to the model, sent separately from the conversation and given more authority than user messages.
+- **tenant isolation** (ch. 15): ensuring that each customer or organisation can reach only its own data, checked on every access.
+- **thread** (ch. 6): a conversation with an identifier, so that messages arriving at different times or on different servers attach to the same saved history.
+- **time to first token** (ch. 14): the time from sending a request until the first token of output arrives.
+- **to-do list (agent)** (ch. 5): a plan stored by your code that the model writes and updates through tools while it works.
+- **token** (ch. 1): the unit of text a model reads and writes, about four characters of English, and the unit you are billed in.
+- **tool** (ch. 1): a function in your code that you describe to the model so that it can ask for it to be run.
+- **tool call** (ch. 1): the model's structured request to run one tool with particular arguments.
+- **tool description** (ch. 3): the plain-language text in a tool specification that tells the model what the tool does, when to use it and what it returns.
+- **tool poisoning** (ch. 4): an attack in which a server hides instructions for the model inside a tool's description or schema.
+- **tool result** (ch. 2): the message that carries one tool call's output, or its error, back to the model, tagged with that call's id.
+- **tool schema** (ch. 3): the JSON Schema in a tool specification that defines the tool's arguments, including a description of each one.
+- **tool search** (ch. 3): loading tool specifications into the conversation on demand, through a tool that searches a larger catalogue, instead of sending all of them on every call.
+- **tool specification** (ch. 2): the description of a tool sent to the model: its name, a description and a JSON Schema for its arguments.
+- **tool-result clearing** (ch. 7): replacing the content of old tool results with a placeholder while keeping the tool calls themselves.
+- **trace** (ch. 14): the record of one run as a set of timed spans.
+- **trajectory** (ch. 2): the ordered list of steps an agent took in a run: each tool call and what came back.
+- **transport** (ch. 4): the channel that carries the protocol's JSON-RPC messages between client and server.
+- **trigger** (ch. 13): whatever starts a run, such as a webhook, a queue message, a schedule or a file landing.
+- **verification** (ch. 5): checking an agent's output against something outside the model, such as tests, a query, a schema or a recomputation.
+- **webhook** (ch. 13): an HTTP request that another system sends to your URL to tell you that something happened there.
+- **worker** (ch. 13): a process that claims a job from a queue, performs it, records the outcome and repeats.
+- **workflow** (ch. 1): a system in which your code fixes the order of model calls and tool calls in advance.
+- **workflow (Temporal)** (ch. 10): a deterministic function that orchestrates activities, timers and signals, whose state the engine rebuilds from a recorded history.
+- **write tool** (ch. 3): a tool with side effects, which changes something in a system outside the conversation.

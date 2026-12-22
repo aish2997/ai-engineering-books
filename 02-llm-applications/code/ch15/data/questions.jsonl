@@ -1,0 +1,25 @@
+{"id": "q01", "contract": "msa-harbourline", "kind": "direct", "question": "Which law governs the agreement?", "answerable": true, "clauses": ["14.1"], "must_contain": ["England and Wales"]}
+{"id": "q02", "contract": "msa-harbourline", "kind": "direct", "question": "How long is the initial term?", "answerable": true, "clauses": ["3.1"], "must_contain": ["36 months"]}
+{"id": "q03", "contract": "msa-harbourline", "kind": "direct", "question": "Within how many days must the Customer pay an invoice?", "answerable": true, "clauses": ["4.2"], "must_contain": ["45 days"]}
+{"id": "q04", "contract": "msa-harbourline", "kind": "direct", "question": "How quickly must the Supplier report a personal data breach?", "answerable": true, "clauses": ["7.2"], "must_contain": ["48 hours"]}
+{"id": "q05", "contract": "msa-harbourline", "kind": "direct", "question": "What interest applies to overdue amounts?", "answerable": true, "clauses": ["4.3"], "must_contain": ["1.5%"]}
+{"id": "q06", "contract": "msa-harbourline", "kind": "direct", "question": "What level of availability must the Supplier meet?", "answerable": true, "clauses": ["2.2"], "must_contain": ["99.9%"]}
+{"id": "q07", "contract": "msa-harbourline", "kind": "direct", "question": "How long do the confidentiality obligations last after termination?", "answerable": true, "clauses": ["6.2"], "must_contain": ["5 years"]}
+{"id": "q08", "contract": "msa-harbourline", "kind": "direct", "question": "How much professional indemnity insurance must the Supplier maintain?", "answerable": true, "clauses": ["10.1"], "must_contain": ["2,000,000"]}
+{"id": "q09", "contract": "msa-harbourline", "kind": "direct", "question": "How much notice is needed to stop the automatic renewal?", "answerable": true, "clauses": ["3.2"], "must_contain": ["90 days"]}
+{"id": "q10", "contract": "msa-harbourline", "kind": "multi_clause", "question": "Can the Customer terminate for convenience, and what does it cost?", "answerable": true, "clauses": ["5.2", "5.3"], "must_contain": ["120 days", "50%"]}
+{"id": "q11", "contract": "msa-harbourline", "kind": "multi_clause", "question": "What is the cap on the Supplier's liability for a breach of the data protection clause?", "answerable": true, "clauses": ["9.3"], "must_contain": ["1,000,000"]}
+{"id": "q12", "contract": "msa-harbourline", "kind": "multi_clause", "question": "Is the Supplier's liability for fraud capped?", "answerable": true, "clauses": ["9.2"], "must_contain": ["not capped"]}
+{"id": "q13", "contract": "msa-harbourline", "kind": "multi_clause", "question": "Can the Customer give notice of termination for convenience by email?", "answerable": true, "clauses": ["13.2"], "must_contain": ["hand or recorded post"]}
+{"id": "q14", "contract": "msa-harbourline", "kind": "paraphrase", "question": "What happens if the platform goes down a lot?", "answerable": true, "clauses": ["2.3"], "must_contain": ["service credit"]}
+{"id": "q15", "contract": "msa-harbourline", "kind": "paraphrase", "question": "Can the price go up?", "answerable": true, "clauses": ["4.4"], "must_contain": ["4%"]}
+{"id": "q16", "contract": "msa-harbourline", "kind": "paraphrase", "question": "Can Tessel hand this contract over to another company?", "answerable": true, "clauses": ["12.1", "12.2"], "must_contain": ["consent", "Affiliate"]}
+{"id": "q17", "contract": "msa-harbourline", "kind": "computed", "question": "How much does the Customer pay each quarter?", "answerable": true, "clauses": ["4.1"], "must_contain": ["60,000"]}
+{"id": "q18", "contract": "msa-harbourline", "kind": "unanswerable", "question": "Does the agreement restrict either party from hiring the other's employees?", "answerable": false, "clauses": [], "must_contain": []}
+{"id": "q19", "contract": "msa-harbourline", "kind": "unanswerable", "question": "How long does the Customer have to dispute an invoice?", "answerable": false, "clauses": [], "must_contain": []}
+{"id": "q20", "contract": "msa-harbourline", "kind": "unanswerable", "question": "Does the Supplier have to put source code in escrow?", "answerable": false, "clauses": [], "must_contain": []}
+{"id": "q21", "contract": "msa-harbourline", "kind": "unanswerable", "question": "What audit rights does the Customer have?", "answerable": false, "clauses": [], "must_contain": []}
+{"id": "q22", "contract": "nda-kestrel", "kind": "direct", "question": "How long must information be kept confidential after the NDA ends?", "answerable": true, "clauses": ["4.3"], "must_contain": ["3 years"]}
+{"id": "q23", "contract": "nda-kestrel", "kind": "direct", "question": "How much notice is needed to terminate the NDA?", "answerable": true, "clauses": ["4.2"], "must_contain": ["30 days"]}
+{"id": "q24", "contract": "nda-kestrel", "kind": "direct", "question": "Which law governs the NDA?", "answerable": true, "clauses": ["7.1"], "must_contain": ["New York"]}
+{"id": "q25", "contract": "nda-kestrel", "kind": "unanswerable", "question": "Is there a cap on liability under the NDA?", "answerable": false, "clauses": [], "must_contain": []}

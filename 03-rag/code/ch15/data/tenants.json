@@ -1,0 +1,6 @@
+{
+ "FJORD-NOTE-KALD": {"tenant": "fjord-capital", "ticker": "KALD"},
+ "FJORD-NOTE-BREN": {"tenant": "fjord-capital", "ticker": "BREN"},
+ "ALDER-NOTE-VNTR": {"tenant": "alder-invest", "ticker": "VNTR"},
+ "ALDER-NOTE-SOLV": {"tenant": "alder-invest", "ticker": "SOLV"}
+}

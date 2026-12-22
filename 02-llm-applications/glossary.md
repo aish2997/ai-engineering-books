@@ -1,0 +1,143 @@
+# Glossary: LLM Applications and Context Engineering: Building Reliable Features on Model APIs
+
+Every term the book defines, with the chapter that introduces it.
+
+- **abstention** (ch. 10): the system declining to answer because the source does not support an answer, returned as a distinct outcome that code and the interface handle.
+- **abstraction** (ch. 13): a simpler interface placed over something more detailed, which hides part of what happens underneath.
+- **API call** (ch. 2): one HTTPS request to a provider's model endpoint and the response to it.
+- **API key** (ch. 2): a secret string that identifies your account to a provider and authorises its requests.
+- **assistant message** (ch. 2): a message with the role `assistant`, carrying something the model generated in an earlier turn.
+- **batch API** (ch. 8): an endpoint that processes many requests asynchronously at a lower price and returns the results later.
+- **benchmark** (ch. 9): a public, fixed set of tasks with a scoring method, used to compare models.
+- **cache breakpoint** (ch. 8): a marker in a request that says where a cacheable prefix ends.
+- **cache hit** (ch. 8): a request whose beginning matched a stored prefix, so those tokens were read from the cache.
+- **cache prefix** (ch. 8): the part of a prompt, from its first token up to a breakpoint, that is stored and must match exactly to be reused.
+- **cache write** (ch. 8): a request that stores a new prefix in the cache, on some providers at a higher price than ordinary input.
+- **cached tokens** (ch. 8): input tokens that the provider served from its prompt cache and billed at a reduced rate.
+- **capability** (ch. 9): how difficult a task a model can perform correctly, which in practice means its score on your own test set.
+- **cascade** (ch. 9): sending a request to a small model first and escalating to a larger one only when the first result looks unreliable.
+- **chain** (ch. 13): a fixed sequence of steps, such as template, model call and parser, where each step's output is the next step's input.
+- **circuit breaker** (ch. 14): a component that stops calling a dependency after repeated failures and lets through an occasional probe to detect recovery.
+- **citation** (ch. 10): a pointer from a statement in the answer to the passage in the source that supports it, most usefully an exact quote with its location.
+- **classifier** (ch. 12): a program that assigns an input to one of a fixed set of categories; the classical kind learns how from labelled examples.
+- **compaction** (ch. 7): a provider feature that automatically replaces older context with a shorter representation when the conversation grows large.
+- **confidence threshold** (ch. 12): a cut-off on a classifier's probability for its top answer; at or above it the answer is accepted, below it the input is handled another way.
+- **constrained decoding** (ch. 4): restricting the tokens a model may choose at each step so that its output is guaranteed to match a schema.
+- **context budget** (ch. 6): an explicit allocation of the context window among instructions, examples, documents, history, tool results and the output, with a check that the total fits.
+- **context compression** (ch. 6): replacing material with a shorter version, such as a summary or extracted quotes, at the cost of detail.
+- **context engineering** (ch. 6): deciding what goes into the model's context window for each request, in what form and in what order.
+- **context rot** (ch. 6): the decline in a model's reliability as the amount of input grows, even when the task stays the same.
+- **context selection** (ch. 6): choosing, for each request, the subset of the available material that the request needs.
+- **context widening** (ch. 15): re-asking a question with more of the source document after the model abstained on a selected subset of it.
+- **context window** (ch. 1): the maximum number of tokens, input and output together, that a model can work with in one call.
+- **conversation history** (ch. 7): the ordered list of all messages exchanged in a conversation so far.
+- **conversation state** (ch. 7): whatever must be carried from one turn to the next for the conversation to continue, held either by your application or by the provider.
+- **conversation summary** (ch. 7): a short model-written text that replaces older turns in the request.
+- **delimiter** (ch. 3): a marker, such as an XML-style tag, that separates one part of a prompt from another, typically instructions from data.
+- **deprecation** (ch. 9): a provider's announcement that a model will be switched off on a stated date, after which requests to it fail.
+- **document loader** (ch. 13): a component that reads a source such as a PDF or web page and returns its text and metadata in a standard shape.
+- **enum** (ch. 4): a field restricted to a fixed list of allowed values.
+- **evidence quote** (ch. 4): a verbatim passage from the source, returned with an extracted value to show where it came from.
+- **exponential backoff** (ch. 14): waiting longer before each successive retry, usually doubling the wait up to a cap.
+- **extraction** (ch. 4): reading unstructured text and filling a predefined structure with the facts it contains.
+- **fallback** (ch. 9): a second model or provider that handles a request when the first one fails or is unavailable.
+- **fault injection** (ch. 14): deliberately making a dependency fail in a controlled way to observe and test how the system responds.
+- **feature** (ch. 12): a number computed from an input, such as a weighted word count, that a learning algorithm uses to make its prediction.
+- **few-shot example** (ch. 3): a sample input with the desired output, placed in the prompt to show the model what is wanted.
+- **field-level accuracy** (ch. 4): the share of labelled fields where the extracted value equals the expected one, reported per field.
+- **framework** (ch. 13): a library that sits between your code and the provider SDK and supplies ready-made building blocks for prompts, parsing, documents and multi-step pipelines.
+- **function calling** (ch. 5): another name for tool calling, used mainly in OpenAI's and Google's documentation.
+- **graceful degradation** (ch. 14): continuing to serve a reduced but useful version of a feature when a dependency fails.
+- **grounding** (ch. 10): supplying the source material in the request and requiring the model's answer to come from that material instead of from its training.
+- **hallucination** (ch. 1): model output that states something false or unsupported as if it were fact.
+- **hybrid system** (ch. 12): a design that combines a cheap, predictable component such as rules or a classifier with a model, each handling the inputs it is better at.
+- **image tokens** (ch. 11): the input tokens an image is converted into, determined by its pixel dimensions and the provider's rules.
+- **input tokens** (ch. 8): the tokens in everything a request sends to the model, billed at the input price.
+- **instruction** (ch. 3): a sentence in a prompt that tells the model what to do or how to behave.
+- **jitter** (ch. 14): randomness added to retry waits so that many clients do not retry at the same moment.
+- **JSON** (ch. 4): a text format for data built from objects, arrays, strings, numbers, booleans and null.
+- **JSON Schema** (ch. 4): a standard, written in JSON, for describing the allowed shape of a JSON value.
+- **label** (ch. 12): the correct category for one example, usually decided by a person.
+- **LLM** (ch. 1): a large language model, a program that computes how likely each possible next token is, given the text so far.
+- **LLM-labelled data** (ch. 12): training data whose labels were written by a language model instead of a person, used to train a smaller model.
+- **long-context prompting** (ch. 6): laying out a prompt that contains tens of thousands of tokens of material so that the model can find and use what it needs.
+- **lost in the middle** (ch. 6): the tendency of a model to use information at the start and end of a long context more reliably than information in the middle.
+- **max output tokens** (ch. 2): the ceiling you set on how many tokens the model may generate in one reply.
+- **memory note** (ch. 7): a structured, running list of a conversation's facts and decisions, updated as older turns are dropped.
+- **message** (ch. 2): one entry in the conversation sent to a model, made of a role and content.
+- **model selection** (ch. 9): deciding which model handles which task in an application, based on measurements of quality, cost and latency.
+- **model tier** (ch. 1): a position in a provider's line-up that trades capability against price and speed.
+- **model version pinning** (ch. 9): naming a fixed model snapshot in your code so that the model changes only when you change the identifier.
+- **model-neutral interface** (ch. 13): one way of calling a model that works the same across providers, with translation to each provider's API done underneath.
+- **multimodal** (ch. 11): describes a model that accepts more than one kind of input, such as text, images, documents and audio, in the same request.
+- **native audio input** (ch. 11): giving a multimodal model the audio itself, instead of a transcript, so that one call both hears and reasons.
+- **next-token prediction** (ch. 1): the single operation a language model performs, producing a probability for every token that could come next.
+- **non-determinism** (ch. 1): the property that the same input can produce different outputs.
+- **OCR** (ch. 11): optical character recognition, dedicated software that converts an image of text into text, usually with positions and confidence scores.
+- **open-weight model** (ch. 9): a model whose trained parameters are published, so anyone can host it themselves or through a hosting company.
+- **output parser** (ch. 13): a component that turns a model's text reply into a Python value and usually supplies the format instructions for the prompt.
+- **output tokens** (ch. 8): the tokens the model generates in its response, including any thinking, billed at the higher output price.
+- **over-steering** (ch. 3): a model copying a pattern from examples or emphatic wording into cases where it was not meant to apply.
+- **parallel tool calls** (ch. 5): several tool calls in a single model reply, each of which needs its own result before the next model call.
+- **pinned fact** (ch. 7): a piece of information kept outside the trimmed history and included in every request.
+- **prompt caching** (ch. 8): a provider feature that stores the processed beginning of a prompt so later requests with the same beginning are cheaper and faster.
+- **prompt design** (ch. 3): writing and revising the text sent to a model so that it does a task reliably across the inputs it will meet.
+- **prompt template** (ch. 3): the fixed text of a prompt with named placeholders that are filled in for each call.
+- **prompt version** (ch. 3): one immutable revision of a prompt, identified so that outputs can be traced to the text that produced them.
+- **Pydantic model** (ch. 4): a Python class whose annotated attributes define a data shape that Pydantic can validate and convert to JSON Schema.
+- **quote verification** (ch. 10): checking in code that each quoted passage in an answer occurs in the source it is attributed to.
+- **RAG** (ch. 6): retrieval-augmented generation, the pattern of retrieving passages relevant to a question from a larger collection and putting them in the prompt for the model to answer from.
+- **rate limit** (ch. 2): the cap a provider places on how many requests or tokens an account may use in a period of time.
+- **rate-limit error** (ch. 14): the HTTP 429 response a provider returns when you have exceeded your allowed requests or tokens for the period, often with a `retry-after` value.
+- **reasoning model** (ch. 1): a model that generates intermediate reasoning tokens before its visible answer.
+- **refusal** (ch. 14): a successful response in which the model or a safety system declines to answer, reported through the stop reason.
+- **regular expression** (ch. 12): a pattern that describes a set of strings, used to find or validate text with a known format.
+- **repair loop** (ch. 4): a capped retry in which the validation errors from an invalid reply are sent back to the model so it can correct them.
+- **retry** (ch. 14): sending the same request again after a failure, in the hope that the cause was temporary.
+- **retryable error** (ch. 14): a failure where the same request may succeed if sent again unchanged, such as a timeout, a rate limit or a server error.
+- **role** (ch. 2): the label on a message saying who its content comes from.
+- **routing** (ch. 9): choosing which model handles a request before the main model call, using a rule or a small classifier.
+- **rule-based system** (ch. 12): logic written by hand as explicit conditions, such as patterns and thresholds, that maps inputs to outputs without any training.
+- **sampling** (ch. 1): choosing the next token by a random draw from the model's probability distribution.
+- **schema validation** (ch. 4): checking a value against a schema and reporting where it does not match.
+- **semantic cache** (ch. 8): a response cache that returns a stored answer when a new request is similar in meaning to an earlier one.
+- **server-sent events (SSE)** (ch. 15): an HTTP response of type `text/event-stream` in which the server sends a sequence of small named events over one connection, used to stream model output to a browser.
+- **sliding window** (ch. 7): a trimming rule that keeps the most recent turns that fit within a fixed budget.
+- **speaker diarisation** (ch. 11): working out who spoke when in a recording and labelling each segment of the transcript with a speaker.
+- **speech-to-text** (ch. 11): software that converts recorded speech into written words.
+- **stateless API** (ch. 2): an API that keeps nothing between requests, so each request must carry everything it needs.
+- **stop reason** (ch. 2): the field in a response that says why generation ended.
+- **streaming** (ch. 2): receiving a reply in pieces while it is being generated, instead of all at once at the end.
+- **structured output** (ch. 4): model output in a predefined machine-readable shape, with named fields of known types.
+- **system prompt** (ch. 2): the developer's instructions and background for the model, sent separately from the conversation.
+- **temperature** (ch. 1): a setting that sharpens (below 1) or flattens (above 1) the distribution before the draw; 0 always picks the most likely token.
+- **terms sheet** (ch. 15): Lexa's structured summary of a contract's key terms, each with its source quote and clause.
+- **test set (prompt)** (ch. 3): a small fixed list of inputs with pass criteria, run against every version of a prompt.
+- **thin wrapper** (ch. 13): a small layer of your own code that every model call passes through, holding the model interface, retries, logging and usage accounting.
+- **time to live** (ch. 8): how long a cache entry stays usable after it was last written or read.
+- **timeout** (ch. 14): a limit on how long the caller waits for a call before giving up on it.
+- **token** (ch. 1): the unit of text a model reads and writes, usually a word or a piece of a word.
+- **token budget** (ch. 8): a limit set in advance on the tokens a request, feature, user or tenant may consume.
+- **token counting** (ch. 6): finding out how many tokens a request will use before sending it, by estimate or with the provider's counting endpoint.
+- **tokenisation** (ch. 1): splitting text into tokens before the model sees it, and joining tokens back into text afterwards.
+- **tool** (ch. 5): a function in your application that you make available for a model to request.
+- **tool call** (ch. 5): a structured request in the model's reply to run one tool with given arguments, identified by an id.
+- **tool choice** (ch. 5): the request setting that controls whether the model may call tools, must call one, must call a specific one, or may not call any.
+- **tool definition** (ch. 5): the description of a tool sent to the model: its name, a plain-language description, and a JSON Schema for its arguments.
+- **tool result** (ch. 5): the message that returns a tool's output, or its error, to the model, tied to the tool call by its id.
+- **top-p** (ch. 1): a setting that restricts the draw to the most likely tokens whose probabilities add up to p.
+- **training cutoff** (ch. 1): the date after which a model has seen no data.
+- **training data** (ch. 12): the examples, each paired with its correct answer, from which a classifier learns.
+- **transcription** (ch. 11): the act of converting speech to text; its output is a transcript.
+- **trimming** (ch. 7): sending only part of the conversation history in a request, usually by dropping the oldest turns.
+- **truncation** (ch. 14): a reply cut off at the output token limit, reported through the stop reason.
+- **turn** (ch. 7): one user message together with the assistant's reply and any tool calls and tool results made to produce it.
+- **unsupported claim** (ch. 10): a statement in an answer that the provided source does not support, whether invented, contradicted by the source, or going beyond it.
+- **usage** (ch. 2): the part of a response that reports how many input and output tokens the call consumed.
+- **user message** (ch. 2): a message with the role `user`, carrying the input the model should respond to.
+- **vendor lock-in** (ch. 13): dependence on one supplier's interfaces that makes moving to another expensive.
+- **verifier** (ch. 10): a second model call that judges whether an answer is supported by its cited evidence.
+- **vision input** (ch. 11): an image given to a model as part of a message for it to read.
+- **word error rate** (ch. 11): substitutions plus deletions plus insertions needed to turn a reference transcript into the machine's transcript, divided by the number of words in the reference.
+- **wrong abstention** (ch. 15): a result in which the system declined to answer a question that the source does answer.
+- **zero-shot** (ch. 3): a prompt that gives instructions and no examples.

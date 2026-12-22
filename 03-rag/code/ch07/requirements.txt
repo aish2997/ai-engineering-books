@@ -1,0 +1,2 @@
+# Only for the tool walkthrough (ch07/llamaindex_demo.py). The rest of the chapter needs nothing extra.
+llama-index-core==0.14.26

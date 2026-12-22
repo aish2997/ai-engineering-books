@@ -1,0 +1,2 @@
+# Only for the tool walkthrough (ch08/modal_sandbox.py). Everything else needs pytest and the standard library.
+modal>=1.7

@@ -1,0 +1,6 @@
+# Chapter 5 needs these on top of the book's core requirements.
+reportlab>=4      # make_pdf.py: builds the sample contract PDF
+pypdf>=6          # naive_extract.py
+pdfplumber>=0.11  # layout_parse.py: words with positions, ruled tables
+# Optional, large (pulls in PyTorch and downloads models on first use):
+# docling>=2      # docling_parse.py, docling_check.py

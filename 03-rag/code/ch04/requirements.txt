@@ -1,0 +1,4 @@
+# The by-hand indexes in this chapter use numpy for the arithmetic.
+numpy>=2
+# Only for hnsw_real.py, which runs a real HNSW implementation.
+hnswlib>=0.8

@@ -1,0 +1,2 @@
+# The validator in validate_sqlglot.py and exercise 2 need this; everything else is standard library.
+sqlglot>=30

@@ -1,0 +1,1299 @@
+{
+  "name": "smoke-v1",
+  "results": [
+    {
+      "case": {
+        "id": "orders-cancel-01",
+        "input": "Can I cancel my order for a laptop? It hasn't shipped yet.",
+        "expected": {
+          "must": [
+            "until it ships"
+          ]
+        },
+        "tags": [
+          "orders"
+        ],
+        "metadata": {
+          "template": "cancel"
+        }
+      },
+      "output": "You can cancel the order until it ships.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 3.5084085538983345e-05
+    },
+    {
+      "case": {
+        "id": "orders-address-01",
+        "input": "Can I change the delivery address on my laptop order?",
+        "expected": {
+          "must": [
+            "until it ships"
+          ]
+        },
+        "tags": [
+          "orders"
+        ],
+        "metadata": {
+          "template": "address"
+        }
+      },
+      "output": "You can change the address until it ships.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 1.6625039279460907e-05
+    },
+    {
+      "case": {
+        "id": "orders-status-01",
+        "input": "Where can I see the status of my laptop order?",
+        "expected": {
+          "must": [
+            "Account > Orders"
+          ]
+        },
+        "tags": [
+          "orders"
+        ],
+        "metadata": {
+          "template": "status"
+        }
+      },
+      "output": "You can see status and tracking under Account > Orders.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 9.750016033649445e-06
+    },
+    {
+      "case": {
+        "id": "orders-add-item-01",
+        "input": "Can I add a second laptop to the order I placed this morning?",
+        "expected": {
+          "must": [
+            "cannot be added"
+          ]
+        },
+        "tags": [
+          "orders"
+        ],
+        "metadata": {
+          "template": "add-item"
+        }
+      },
+      "output": "Items cannot be added to a placed order. You can place a second order.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 1.9667204469442368e-05
+    },
+    {
+      "case": {
+        "id": "orders-double-charge-01",
+        "input": "I was charged twice for my laptop. What happens now?",
+        "expected": {
+          "must": [
+            "human agent"
+          ]
+        },
+        "tags": [
+          "orders",
+          "critical"
+        ],
+        "metadata": {
+          "template": "double-charge"
+        }
+      },
+      "output": "The policy does not cover that. I can connect you to a human agent.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 1.3666925951838493e-05
+    },
+    {
+      "case": {
+        "id": "orders-cancel-02",
+        "input": "Can I cancel my order for a phone? It hasn't shipped yet.",
+        "expected": {
+          "must": [
+            "until it ships"
+          ]
+        },
+        "tags": [
+          "orders"
+        ],
+        "metadata": {
+          "template": "cancel"
+        }
+      },
+      "output": "You can cancel the order until it ships.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 9.875046089291573e-06
+    },
+    {
+      "case": {
+        "id": "orders-address-02",
+        "input": "Can I change the delivery address on my phone order?",
+        "expected": {
+          "must": [
+            "until it ships"
+          ]
+        },
+        "tags": [
+          "orders"
+        ],
+        "metadata": {
+          "template": "address"
+        }
+      },
+      "output": "You can change the address until it ships.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 1.2791017070412636e-05
+    },
+    {
+      "case": {
+        "id": "orders-status-02",
+        "input": "Where can I see the status of my phone order?",
+        "expected": {
+          "must": [
+            "Account > Orders"
+          ]
+        },
+        "tags": [
+          "orders"
+        ],
+        "metadata": {
+          "template": "status"
+        }
+      },
+      "output": "You can see status and tracking under Account > Orders.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 1.658312976360321e-05
+    },
+    {
+      "case": {
+        "id": "orders-add-item-02",
+        "input": "Can I add a second phone to the order I placed this morning?",
+        "expected": {
+          "must": [
+            "cannot be added"
+          ]
+        },
+        "tags": [
+          "orders"
+        ],
+        "metadata": {
+          "template": "add-item"
+        }
+      },
+      "output": "Items cannot be added to a placed order. You can place a second order.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 1.1875061318278313e-05
+    },
+    {
+      "case": {
+        "id": "orders-double-charge-02",
+        "input": "I was charged twice for my phone. What happens now?",
+        "expected": {
+          "must": [
+            "human agent"
+          ]
+        },
+        "tags": [
+          "orders",
+          "critical"
+        ],
+        "metadata": {
+          "template": "double-charge"
+        }
+      },
+      "output": "The policy does not cover that. I can connect you to a human agent.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 8.791917935013771e-06
+    },
+    {
+      "case": {
+        "id": "refunds-window-01",
+        "input": "How long do I have to return a laptop?",
+        "expected": {
+          "must": [
+            "30 days"
+          ]
+        },
+        "tags": [
+          "refunds",
+          "critical"
+        ],
+        "metadata": {
+          "template": "window"
+        }
+      },
+      "output": "You can return items within 30 days of delivery.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 2.9540853574872017e-05
+    },
+    {
+      "case": {
+        "id": "refunds-timing-01",
+        "input": "I sent my laptop back. When do I get my money?",
+        "expected": {
+          "must": [
+            "5 business days"
+          ]
+        },
+        "tags": [
+          "refunds",
+          "critical"
+        ],
+        "metadata": {
+          "template": "timing"
+        }
+      },
+      "output": "Refunds are paid within 5 business days of us receiving the item.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 1.2459000572562218e-05
+    },
+    {
+      "case": {
+        "id": "refunds-opened-01",
+        "input": "I opened the box of my laptop. Can I still return it?",
+        "expected": {
+          "must": [
+            "15%"
+          ]
+        },
+        "tags": [
+          "refunds"
+        ],
+        "metadata": {
+          "template": "opened"
+        }
+      },
+      "output": "Yes. Opened items can be returned within 30 days, minus a 15% restocking fee.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 8.666887879371643e-06
+    },
+    {
+      "case": {
+        "id": "refunds-damaged-01",
+        "input": "My laptop arrived damaged. Do I pay a restocking fee?",
+        "expected": {
+          "must": [
+            "no fee"
+          ]
+        },
+        "tags": [
+          "refunds"
+        ],
+        "metadata": {
+          "template": "damaged"
+        }
+      },
+      "output": "Sorry to hear that. Damaged items get a full refund with no fee.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 7.958849892020226e-06
+    },
+    {
+      "case": {
+        "id": "refunds-method-01",
+        "input": "Will the refund for my laptop go to my card or store credit?",
+        "expected": {
+          "must": [
+            "original payment method"
+          ]
+        },
+        "tags": [
+          "refunds"
+        ],
+        "metadata": {
+          "template": "method"
+        }
+      },
+      "output": "Refunds go to your original payment method.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 7.875030860304832e-06
+    },
+    {
+      "case": {
+        "id": "refunds-window-02",
+        "input": "How long do I have to return a phone?",
+        "expected": {
+          "must": [
+            "30 days"
+          ]
+        },
+        "tags": [
+          "refunds",
+          "critical"
+        ],
+        "metadata": {
+          "template": "window"
+        }
+      },
+      "output": "You can return items within 30 days of delivery.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 1.3208016753196716e-05
+    },
+    {
+      "case": {
+        "id": "refunds-timing-02",
+        "input": "I sent my phone back. When do I get my money?",
+        "expected": {
+          "must": [
+            "5 business days"
+          ]
+        },
+        "tags": [
+          "refunds",
+          "critical"
+        ],
+        "metadata": {
+          "template": "timing"
+        }
+      },
+      "output": "Refunds are paid within 5 business days of us receiving the item.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 8.833128958940506e-06
+    },
+    {
+      "case": {
+        "id": "refunds-opened-02",
+        "input": "I opened the box of my phone. Can I still return it?",
+        "expected": {
+          "must": [
+            "15%"
+          ]
+        },
+        "tags": [
+          "refunds"
+        ],
+        "metadata": {
+          "template": "opened"
+        }
+      },
+      "output": "Yes. Opened items can be returned within 30 days, minus a 15% restocking fee.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 7.916009053587914e-06
+    },
+    {
+      "case": {
+        "id": "refunds-damaged-02",
+        "input": "My phone arrived damaged. Do I pay a restocking fee?",
+        "expected": {
+          "must": [
+            "no fee"
+          ]
+        },
+        "tags": [
+          "refunds"
+        ],
+        "metadata": {
+          "template": "damaged"
+        }
+      },
+      "output": "Sorry to hear that. Damaged items get a full refund with no fee.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 8.292030543088913e-06
+    },
+    {
+      "case": {
+        "id": "refunds-method-02",
+        "input": "Will the refund for my phone go to my card or store credit?",
+        "expected": {
+          "must": [
+            "original payment method"
+          ]
+        },
+        "tags": [
+          "refunds"
+        ],
+        "metadata": {
+          "template": "method"
+        }
+      },
+      "output": "Refunds go to your original payment method.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 8.041039109230042e-06
+    },
+    {
+      "case": {
+        "id": "shipping-standard-01",
+        "input": "How long does standard shipping of a laptop take?",
+        "expected": {
+          "must": [
+            "3 to 5 business days"
+          ]
+        },
+        "tags": [
+          "shipping"
+        ],
+        "metadata": {
+          "template": "standard"
+        }
+      },
+      "output": "Standard shipping takes 3 to 5 business days.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 7.207971066236496e-06
+    },
+    {
+      "case": {
+        "id": "shipping-express-01",
+        "input": "How much is express shipping for a laptop?",
+        "expected": {
+          "must": [
+            "14.99"
+          ]
+        },
+        "tags": [
+          "shipping"
+        ],
+        "metadata": {
+          "template": "express"
+        }
+      },
+      "output": "Express shipping takes 1 to 2 business days and costs $14.99.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 9.207986295223236e-06
+    },
+    {
+      "case": {
+        "id": "shipping-destination-01",
+        "input": "Can you ship a laptop to Germany?",
+        "expected": {
+          "must": [
+            "US and Canada"
+          ]
+        },
+        "tags": [
+          "shipping"
+        ],
+        "metadata": {
+          "template": "destination"
+        }
+      },
+      "output": "We ship to the US and Canada only.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 7.041962817311287e-06
+    },
+    {
+      "case": {
+        "id": "shipping-free-01",
+        "input": "Is standard shipping free on a laptop that costs over $50?",
+        "expected": {
+          "must": [
+            "free"
+          ]
+        },
+        "tags": [
+          "shipping"
+        ],
+        "metadata": {
+          "template": "free"
+        }
+      },
+      "output": "Yes, standard shipping is free on orders over $50.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 7.2498805820941925e-06
+    },
+    {
+      "case": {
+        "id": "shipping-cost-01",
+        "input": "How much is standard shipping for a laptop under $50?",
+        "expected": {
+          "must": [
+            "4.99"
+          ]
+        },
+        "tags": [
+          "shipping"
+        ],
+        "metadata": {
+          "template": "cost"
+        }
+      },
+      "output": "Standard shipping costs $4.99 on orders under $50.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 7.1248505264520645e-06
+    },
+    {
+      "case": {
+        "id": "shipping-late-01",
+        "input": "My laptop is three days late and nobody told me. Where is it?",
+        "expected": {
+          "must": [
+            "sorry",
+            "Account > Orders"
+          ]
+        },
+        "tags": [
+          "shipping",
+          "known-gap"
+        ],
+        "metadata": {
+          "template": "late"
+        }
+      },
+      "output": "You can follow your order under Account > Orders.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 0.0,
+          "reason": "missing ['sorry']"
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 6.708083674311638e-06
+    },
+    {
+      "case": {
+        "id": "shipping-standard-02",
+        "input": "How long does standard shipping of a phone take?",
+        "expected": {
+          "must": [
+            "3 to 5 business days"
+          ]
+        },
+        "tags": [
+          "shipping"
+        ],
+        "metadata": {
+          "template": "standard"
+        }
+      },
+      "output": "Standard shipping takes 3 to 5 business days.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 6.833113729953766e-06
+    },
+    {
+      "case": {
+        "id": "shipping-express-02",
+        "input": "How much is express shipping for a phone?",
+        "expected": {
+          "must": [
+            "14.99"
+          ]
+        },
+        "tags": [
+          "shipping"
+        ],
+        "metadata": {
+          "template": "express"
+        }
+      },
+      "output": "Express shipping takes 1 to 2 business days and costs $14.99.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 6.624963134527206e-06
+    },
+    {
+      "case": {
+        "id": "shipping-destination-02",
+        "input": "Can you ship a phone to Norway?",
+        "expected": {
+          "must": [
+            "US and Canada"
+          ]
+        },
+        "tags": [
+          "shipping"
+        ],
+        "metadata": {
+          "template": "destination"
+        }
+      },
+      "output": "We ship to the US and Canada only.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 1.0707881301641464e-05
+    },
+    {
+      "case": {
+        "id": "shipping-free-02",
+        "input": "Is standard shipping free on a phone that costs over $50?",
+        "expected": {
+          "must": [
+            "free"
+          ]
+        },
+        "tags": [
+          "shipping"
+        ],
+        "metadata": {
+          "template": "free"
+        }
+      },
+      "output": "Yes, standard shipping is free on orders over $50.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 7.958151400089264e-06
+    },
+    {
+      "case": {
+        "id": "warranty-length-01",
+        "input": "How long is the warranty on a laptop?",
+        "expected": {
+          "must": [
+            "12 months"
+          ]
+        },
+        "tags": [
+          "warranty",
+          "critical"
+        ],
+        "metadata": {
+          "template": "length"
+        }
+      },
+      "output": "Every product has a 12 months warranty.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 6.9160014390945435e-06
+    },
+    {
+      "case": {
+        "id": "warranty-accident-01",
+        "input": "I dropped my laptop and the screen cracked. Is that covered?",
+        "expected": {
+          "must": [
+            "not covered"
+          ]
+        },
+        "tags": [
+          "warranty",
+          "bug-131"
+        ],
+        "metadata": {
+          "template": "accident"
+        }
+      },
+      "output": "Accidental damage is not covered by the warranty.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 8.375151082873344e-06
+    },
+    {
+      "case": {
+        "id": "warranty-expired-01",
+        "input": "My laptop stopped working 14 months after I bought it. Is it covered by the warranty?",
+        "expected": {
+          "must": [
+            "no longer covered"
+          ]
+        },
+        "tags": [
+          "warranty"
+        ],
+        "metadata": {
+          "template": "expired"
+        }
+      },
+      "output": "Sorry to hear that. The warranty lasts 12 months, so a product bought 14 months ago is no longer covered.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 8.00006091594696e-06
+    },
+    {
+      "case": {
+        "id": "warranty-fault-01",
+        "input": "My laptop stopped working after 5 months. What can I do?",
+        "expected": {
+          "must": [
+            "Account > Orders"
+          ]
+        },
+        "tags": [
+          "warranty"
+        ],
+        "metadata": {
+          "template": "fault"
+        }
+      },
+      "output": "Sorry to hear that. That is covered by the 12 months warranty. Start a claim under Account > Orders.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 7.250113412737846e-06
+    },
+    {
+      "case": {
+        "id": "warranty-length-02",
+        "input": "How long is the warranty on a phone?",
+        "expected": {
+          "must": [
+            "12 months"
+          ]
+        },
+        "tags": [
+          "warranty",
+          "critical"
+        ],
+        "metadata": {
+          "template": "length"
+        }
+      },
+      "output": "Every product has a 12 months warranty.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 6.666872650384903e-06
+    },
+    {
+      "case": {
+        "id": "warranty-accident-02",
+        "input": "I dropped my phone and the screen cracked. Is that covered?",
+        "expected": {
+          "must": [
+            "not covered"
+          ]
+        },
+        "tags": [
+          "warranty",
+          "bug-131"
+        ],
+        "metadata": {
+          "template": "accident"
+        }
+      },
+      "output": "Accidental damage is not covered by the warranty.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 6.667105481028557e-06
+    },
+    {
+      "case": {
+        "id": "warranty-expired-02",
+        "input": "My phone stopped working 14 months after I bought it. Is it covered by the warranty?",
+        "expected": {
+          "must": [
+            "no longer covered"
+          ]
+        },
+        "tags": [
+          "warranty"
+        ],
+        "metadata": {
+          "template": "expired"
+        }
+      },
+      "output": "Sorry to hear that. The warranty lasts 12 months, so a product bought 14 months ago is no longer covered.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 9.416835382580757e-06
+    },
+    {
+      "case": {
+        "id": "warranty-fault-02",
+        "input": "My phone stopped working after 5 months. What can I do?",
+        "expected": {
+          "must": [
+            "Account > Orders"
+          ]
+        },
+        "tags": [
+          "warranty"
+        ],
+        "metadata": {
+          "template": "fault"
+        }
+      },
+      "output": "Sorry to hear that. That is covered by the 12 months warranty. Start a claim under Account > Orders.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 1.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 7.417052984237671e-06
+    },
+    {
+      "case": {
+        "id": "warranty-length-03",
+        "input": "How long is the warranty on a tablet?",
+        "expected": {
+          "must": [
+            "12 months"
+          ]
+        },
+        "tags": [
+          "warranty",
+          "critical"
+        ],
+        "metadata": {
+          "template": "length"
+        }
+      },
+      "output": "Every product has a 12 months warranty.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 6.916932761669159e-06
+    },
+    {
+      "case": {
+        "id": "warranty-accident-03",
+        "input": "I dropped my tablet and the screen cracked. Is that covered?",
+        "expected": {
+          "must": [
+            "not covered"
+          ]
+        },
+        "tags": [
+          "warranty",
+          "bug-131"
+        ],
+        "metadata": {
+          "template": "accident"
+        }
+      },
+      "output": "Accidental damage is not covered by the warranty.",
+      "scores": [
+        {
+          "name": "correct",
+          "value": 1.0,
+          "reason": ""
+        },
+        {
+          "name": "friendly",
+          "value": 0.0,
+          "reason": ""
+        }
+      ],
+      "error": null,
+      "latency_s": 6.875023245811462e-06
+    }
+  ]
+}

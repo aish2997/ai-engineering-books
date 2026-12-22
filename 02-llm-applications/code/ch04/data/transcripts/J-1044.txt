@@ -1,0 +1,16 @@
+Consultation J-1044
+Date: 2026-11-13
+Speakers: DOCTOR (Dr. Haddad), PATIENT (Mr. Baptiste, 45)
+
+DOCTOR: Come in, have a seat. What can I do for you?
+PATIENT: It's my right knee. It's been hurting for about three weeks. I run a lot, and after a run it swells up.
+DOCTOR: Is it stiff in the mornings?
+PATIENT: Yes, for the first ten minutes or so. Then it loosens.
+DOCTOR: Any locking, or giving way?
+PATIENT: No, nothing like that.
+DOCTOR: Let me examine it. Tell me if this hurts. Tender along the outside, a little fluid, the ligaments feel stable. I think this is an overuse injury, not a tear. Do you take any regular medication?
+PATIENT: Just omeprazole, 20 milligrams once a day, for reflux.
+DOCTOR: OK. For the knee, take ibuprofen with food when it's bad. Keep taking the omeprazole, it'll protect your stomach.
+PATIENT: And the running?
+DOCTOR: No running for two weeks. Ice it after any activity. I'm referring you to physiotherapy, they'll call you with an appointment. If it isn't improving by then we'll get an X-ray. I'd like to see you again in four weeks.
+PATIENT: Four weeks. Got it.

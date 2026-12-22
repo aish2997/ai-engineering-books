@@ -1,0 +1,1000 @@
+{"id": "T-0001", "text": "Hi there, What size is the printer? I need the dimensions. It was a gift for my son. Please help.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0002", "text": "Hi there, My refund hasn't shown up on my card.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0003", "text": "Hello team, Money for the returned monitor has not come through. Where is my order A-7933? I bought it last month. Pls rply asap", "label": "refund_status", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0004", "text": "Hey Order A-7300 is stuck on processing what is going on Pls relpy asap", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0005", "text": "Hello, What size is the mouse? I need the dimensions. I'm travelling next week so it is urgent. Please help.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0006", "text": "Hey My package with the monitor seems to be lost in tansit I'm travelling next week so it is urgent Regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0007", "text": "Good morning I changed my mind about the router how do I return it Pls reply asap", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0008", "text": "Has the refund for my laptop been processed yet? I ordred a laptop 6 days ago and have heard nothing. It was a gift for my son. Cheers", "label": "refund_status", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0009", "text": "Good morning Do you ship to the UK or only the US Thank you!", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0010", "text": "hi, can the charger be wall mounted? cheers", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0011", "text": "hello team, when will i get my refund for a-7842? thank you!", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0012", "text": "Hey, Want to exchange the keyboard for a different model, or just return it.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0013", "text": "Hi, It says delivered but I never got the printer. Cheers", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0014", "text": "hi there, how do i send back my speaker? it is not what i expected. i've been a customer for years. thank you!", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0015", "text": "Hi there, Order A-4675 is stuck on processing, what is going on? Please help.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0016", "text": "Hello team, How much is express delivery for a tablet? Please help.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0017", "text": "Hi, Status of my order please, number is A-8207. Thanks in advance.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0018", "text": "Hi there, I changed my mind about the keyboard, how do I reutrn it?", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0019", "text": "Quick question. Why was I charged tax on the charger? The refund for my charger was less than I paid, why?", "label": "payment_billing", "kind": "mixed", "other_topic": "refund_status"}
+{"id": "T-0020", "text": "Wrong apartment number on A-5389, please correct it. I'm travelling next week so it is urgent. Thank you!", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0021", "text": "there is a chage from you on my statement that i don't recognise. thank you!", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0022", "text": "quick question do you offer weekend delivery also i ordered a printer 9 days ago and have heard nothing please help", "label": "order_status", "kind": "mixed", "other_topic": "shipping_info"}
+{"id": "T-0023", "text": "Hi there Will the earbuds be back in stock soon Thanks in advnce", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0024", "text": "hey, can someone look at a-3118 for me? please help.", "label": "refund_status", "kind": "vague", "other_topic": "order_status"}
+{"id": "T-0025", "text": "Quick question. I want to return the e-reader I bought. On top of that, i returned the e-reader 21 days ago and still have no money back.", "label": "refund_status", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0026", "text": "hi, what are the delivery options for a webcam? regards", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0027", "text": "The tracking for A-6205 has not updated since last week. Please help.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0028", "text": "Hello team Order A-6592 is stuck on processing what is going on", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0029", "text": "Hi there, Question about delivery.", "label": "order_status", "kind": "vague", "other_topic": "shipping_info"}
+{"id": "T-0030", "text": "Hi there, Please start a retrun for A-2166. Regards", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0031", "text": "hey, please start a return for a-9609. i'd like to make a warranty claim for my phone case. my order number is a-9609. cheers", "label": "return_request", "kind": "mixed", "other_topic": "warranty_claim"}
+{"id": "T-0032", "text": "the refund for my smart watch was less than i paid, why? thanks.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0033", "text": "Good morning Not happy with the TV what can I do Pls reply asap", "label": "return_request", "kind": "vague", "other_topic": "warranty_claim"}
+{"id": "T-0034", "text": "quick question. i only got part of my money back for the mouse. please help.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0035", "text": "I need a VAT receipt for my earbuds. Cheers", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0036", "text": "hi, i need a return label for order a-6037. i bought it last month. cheers", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0037", "text": "How long do refunds take to reach my bank? Double payment taken for A-4916, please check. Ceers", "label": "refund_status", "kind": "mixed", "other_topic": "payment_billing"}
+{"id": "T-0038", "text": "hey, my tv stopped working after 3 months. pls reply asap", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0039", "text": "hello team, is my ssd still under the 12 month warranty?", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0040", "text": "Hello Do you accept PayPal Cheers", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0041", "text": "Am I still inside the return window? I recived the keyboard 7 days ago.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0042", "text": "I only got part of my money back for the tablet. I already checked Account > Orders. Please help.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0043", "text": "Hi there, Please start a return for A-5958. More importantly, the battery in my laptop died after 10 months. Is that covered? Please help.", "label": "warranty_claim", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0044", "text": "hi, i need a return label for order a-2431. anyway, the charging port on my monitor failed, what are my options? thanks.", "label": "warranty_claim", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0045", "text": "I need to update the card on my account. Please help.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0046", "text": "Quick question. The tracking for A-3686 has not updated since last week. I've been a customer for years. Pls reply asap", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0047", "text": "double payment tkaen for a-8726, please check.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0048", "text": "hey, not happy with the tablet, what can i do? thanks.", "label": "return_request", "kind": "vague", "other_topic": "warranty_claim"}
+{"id": "T-0049", "text": "Hi, Does the keyboard work with a Mac? Pls reply asap", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0050", "text": "i need a vat rceeipt for my soundbar cheers", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0051", "text": "hi, the screen on my tablet has dead pixels, can i claim on the warranty? cheers", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0052", "text": "hello team, my package with the tablet seems to be lost in transit. cheers", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0053", "text": "I need help with my order A-5990. I ordered it during the sale. Please help.", "label": "cancel_or_change", "kind": "vague", "other_topic": "order_status"}
+{"id": "T-0054", "text": "hey, still waiting for a-5588. when does it arrive? thanks in advance.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0055", "text": "Is my tablet still under the 12 month warranty? Anyway, where do I post my tablet to return it? I bought it last month.", "label": "return_request", "kind": "mixed", "other_topic": "warranty_claim"}
+{"id": "T-0056", "text": "Hey, What size is the tablet? I need the dimensions.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0057", "text": "Do you accept PayPal? I'm travelling next week so it is urgent. Please help.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0058", "text": "Quick question. I retruned the headphones 17 days ago and still have no money back. Thanks in advance.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0059", "text": "hi, can you tell me when order a-4715 will get here? regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0060", "text": "hello team, it says delivered but i never got the smart watch. please help.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0061", "text": "The screen on my webcam has dead pixels, can I claim on the warranty? Pls reply asap", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0062", "text": "Hi, Tracking number for my speaker doesn't work. So now: when will I get my refund for A-3715?", "label": "refund_status", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0063", "text": "You charged me $14.99 for shipping I didn't choose.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0064", "text": "Can I get next-day delivery? Regards", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0065", "text": "Hi, Is the headphones compatible with Android? This is the second time I'm writing. Regards", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0066", "text": "Hey Can someone look at A-6216 for me My order number is A-6216 Cheers", "label": "refund_status", "kind": "vague", "other_topic": "order_status"}
+{"id": "T-0067", "text": "Qick question. I need to update the card on my account. I bought it last month. Regards", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0068", "text": "Hello team Ordered twice by mistake please cancel one of them", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0069", "text": "Hey, Tracking number for my smart watch doesn't work. My order number is A-7538.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0070", "text": "hi how long do refuds take to reach my bank this is the second time i'm writing thanks", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0071", "text": "hey, refund for a-8100 still pending, can you check? cheers", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0072", "text": "Hello, The discount code didn't apply to my earbuds. I'm travelling next week so it is urgent. Cheers", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0073", "text": "I need a return laebl for order A-8809. I already checked Account > Orders. Regards", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0074", "text": "Quick question. Why was 15% taken off my refund?", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0075", "text": "Hi there, Has the refund for my kyboard been processed yet? I ordered it during the sale. Pls reply asap", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0076", "text": "Hey My monitor has a defect the button is stuck I've been a cutomer for years Regards", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0077", "text": "My package with the router seems to be lost in transit. Regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0078", "text": "Hello team, Wrong apartment number on A-6312, please correct it. I'm travelling next week so it is urgent. Thanks.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0079", "text": "Tracking number for my HDMI cable doesn't work. Regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0080", "text": "Hi there Why was 15% taken off my refund Pls reply asap", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0081", "text": "Is there a restocking fee if I return the mouse? Cheers", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0082", "text": "Quick question. I ordered a phone case 20 days ago and have heard nothing. I bought it last month.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0083", "text": "Hello, Will the HDMI cable be back in stock soon? Please help.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0084", "text": "Good morning, Is it too late to cancel A-8689? Cheers", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0085", "text": "Quick question. What does shipping cost on a small order? And i want to swap the charger in my order for a different colour before it goes out. Thanks in advance.", "label": "cancel_or_change", "kind": "mixed", "other_topic": "shipping_info"}
+{"id": "T-0086", "text": "Hi Stop my order A-9442 I don't need the tablet now I ordered it during the sale", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0087", "text": "Hello team, Payment failed three times at checkout. The tracking for A-4078 has not updated since last week. It was a gift for my son. Thanks in advance.", "label": "payment_billing", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0088", "text": "Hey, I need to update the card on my account.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0089", "text": "Hi there, How do I get my SSD repaired or replaced under warranty? Thanks in advance.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0090", "text": "order a-5275 is stuck on processing, what is going on? thanks.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0091", "text": "Do you ship to Canada? I bought it last month.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0092", "text": "Quick question Still waiting for A-9220 When does it arrive Cheers", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0093", "text": "Money for the returned soundbar has not come through Thanks in advance", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0094", "text": "Want to exchange the webcam for a different model, or just return it. I'm travelling next week so it is urgent. Cheers", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0095", "text": "Good morning, Has my webcam been dispatched yet? I've been a customer for years.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0096", "text": "Quick question. Is the tablet waterproof? This is the second time I'm writing. Pls reply asap", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0097", "text": "Order A-2518 is stuck on processing, what is going on? My order number is A-2518. Thanks in advance.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0098", "text": "What is your return policy on an opened smart watch? I ordered it during the sale.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0099", "text": "Hi I got the wrong colour SSD and want to return it Thanks in advance", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0100", "text": "good morning, please start a return for a-9464. thank you!", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0101", "text": "Hello team How many business days is standard delivery Please help", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0102", "text": "Hey Wrong apartment number on A-3925 please correct it I already checked Account > Orders Pls reply asap", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0103", "text": "what are the delivery options for a webcam?", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0104", "text": "Hey, Double payment taken for A-7841, please check.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0105", "text": "I want to swap the keyboard in my order for a different colour before it goes out. It was a gift for my son. Cheers", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0106", "text": "is there a restocking fee if i return the monitor? thank you!", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0107", "text": "Hey, Does the warranty cover a phone case that I dropped? Thank you!", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0108", "text": "Good morning, Does the printer come with a charger in the box? This is the second time I'm writing.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0109", "text": "my router still hasn't arrived and it has been 7 days.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0110", "text": "what is the battery life of the smart watch? please help.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0111", "text": "i need to update the card on my account.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0112", "text": "Hello team, Need to update the shipping address on my order.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0113", "text": "good mornnig please start a return for a-6019 this is the second time i'm writing", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0114", "text": "The courier says they tried to deliver my charger but nobody came. Thanks.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0115", "text": "Order A-2377 is stuck on processing, what is going on? Regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0116", "text": "Quick question. Returning A-7428. Do I need the original box? Regards", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0117", "text": "hi there, is shipping free if i spend over $50? cheers", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0118", "text": "how long does standard shipping take?", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0119", "text": "Hello, Problem with my laptop. I'm travelling next week so it is urgent.", "label": "return_request", "kind": "vague", "other_topic": "warranty_claim"}
+{"id": "T-0120", "text": "it says delivered but i never got the e-reader. this is the second time i'm writing.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0121", "text": "Hi, My refund hasn't shown up on my card. I'm travelling next week so it is urgent. Thanks in advance.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0122", "text": "Hello team, Need to update the shipping address on my order. I already cheked Account > Orders. Please help.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0123", "text": "hi, can i get next-day delivery? cheers", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0124", "text": "I need to cahnge the delivery address on A-6043.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0125", "text": "Good morning, The refund for my keyboard was less than I paid, why? Please help.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0126", "text": "Am I still inside the return window? I received the headphones 14 days ago. I bought it last month. Cheers", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0127", "text": "Can I get next-day delivery? Please help.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0128", "text": "Hello team, It says delivered but I never got the soundbar. Thanks.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0129", "text": "Hello, What does shipping cost on a small order? I'm travelling next week so it is urgent. Thanks.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0130", "text": "Good morning, Is the charger compatible with Android? Cheers", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0131", "text": "I was promised a refund for A-8134 and nothing has arrived. Cheers", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0132", "text": "Do you deliver to PO boxes? This is the second time I'm writing.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0133", "text": "Hi, Is my phone case still under the 12 month warranty? Thanks in advance.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0134", "text": "Is the printer compatible with Android?", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0135", "text": "Quick question. Can you tell me when order A-3367 will get here? I ordered it during the sale. Thanks in advance.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0136", "text": "my phone case is faulty it keeps switching itself off i'm travelling next week so it is urgent please help", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0137", "text": "The discount code didn't apply to my webcam Thanks in advance", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0138", "text": "Hi there, Has the refund for my power bank been processed yet? Anyway, payment failed three times at checkout. Please help.", "label": "payment_billing", "kind": "mixed", "other_topic": "refund_status"}
+{"id": "T-0139", "text": "Quick question. Payment failed three times at checkout.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0140", "text": "Is my webcam still under the 12 month warranty More importantly does this webcam support Bluetooth 5 I'm travelling next week so it is urgent Thank you!", "label": "product_question", "kind": "mixed", "other_topic": "warranty_claim"}
+{"id": "T-0141", "text": "returning a-4496. do i need the original box? thanks in advance.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0142", "text": "Hello, Wrong apartment number on A-1115, plese correct it. Thank you!", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0143", "text": "When will I get my refund for A-1229? But what I really need: i need to update the card on my account.", "label": "payment_billing", "kind": "mixed", "other_topic": "refund_status"}
+{"id": "T-0144", "text": "hey, can the headphones be wall mounted? please help.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0145", "text": "Can I change the address? I'm moving next week. It was a gift for my son. Pls reply asap", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0146", "text": "hello team, ordered twice by mistake, please cancel one of them. thanks in advance.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0147", "text": "Has my pirnter been dispatched yet?", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0148", "text": "please call me about a-2571. thanks.", "label": "refund_status", "kind": "vague", "other_topic": "order_status"}
+{"id": "T-0149", "text": "hi there, status of my order please, number is a-4289. it was a gift for my son.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0150", "text": "Hello, Please start a return for A-8776. And my charger stopped working after 14 months. I boght it last month.", "label": "warranty_claim", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0151", "text": "Is the tablet compatible with Android? Also, how do I send back my tablet? It is not what I expected. I ordered it during the sale. Regards", "label": "return_request", "kind": "mixed", "other_topic": "product_question"}
+{"id": "T-0152", "text": "hi, has the refund for my charger been processed yet?", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0153", "text": "Hi there What does shipping cost on a small order Thanks", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0154", "text": "Hi there, What size is the laptop? I need the dimensions. Anyway, the laptop won't turn on any more, is it under warranty? Thanks in advance.", "label": "warranty_claim", "kind": "mixed", "other_topic": "product_question"}
+{"id": "T-0155", "text": "Hi, Where is my order A-3235? Thanks in advance.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0156", "text": "hey, ordered twice by mistake, please cancel one of them.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0157", "text": "is shipping free if i spend over $50? my order number is a-1140. thanks.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0158", "text": "Hello team, Is there a shipping fee to Alaska? So now: i ordered the wrong SSD, can I cancel before it ships? I ordered it during the sale. Please help.", "label": "cancel_or_change", "kind": "mixed", "other_topic": "shipping_info"}
+{"id": "T-0159", "text": "Hi, How do I get my phone case repaired or replcaed under warranty?", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0160", "text": "Hi there, Can the webcam be wall mounted? Thanks in advance.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0161", "text": "hi there i need a return label for order a-5718 anyway where is my refund order a-5718 i ordered it during the sale regards", "label": "refund_status", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0162", "text": "Where do I post my laptop to return it?", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0163", "text": "can the hdmi cable be wall mounted? thanks.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0164", "text": "Hi, Can you add a charger to order A-2276 before it ships? I'm travelling next week so it is urgent.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0165", "text": "please call me about a-4346. i'm travelling next week so it is urgent.", "label": "refund_status", "kind": "vague", "other_topic": "order_status"}
+{"id": "T-0166", "text": "hi there, returning a-3599. do i need the original box? so now: i'd like to make a warranty claim for my speaker. regards", "label": "warranty_claim", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0167", "text": "Hey, Please cancel order A-5768. I'm travelling next week so it is urgent.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0168", "text": "Hey Am I still inside the return window I received the HDMI cable 17 days ago", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0169", "text": "Can I return a smart watch that I already opened", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0170", "text": "good morning the price at checkout was higher than on the product page i ordered it during the sale", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0171", "text": "Hello, How long does standard shipping take? Regards", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0172", "text": "hi, i want to swap the smart watch in my order for a different colour before it goes out. pls reply asap", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0173", "text": "Which courier do you use for deliveries But what I really need: where is my order A-2975 Regards", "label": "order_status", "kind": "mixed", "other_topic": "shipping_info"}
+{"id": "T-0174", "text": "Hello, Can I pay for a earbuds in instalments? Pls reply asap", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0175", "text": "Quick question. You said the refund takes 5 business days and it has been 21. Pls reply asap", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0176", "text": "Hello, Do you accept PayPal? I ordered it during the sale. Please help.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0177", "text": "Hi, Ordered twice by mistake, please cancel one of them. My order number is A-8002. Pls reply asap", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0178", "text": "Is the HDMI cable waterproof? My order number is A-4791. Please help.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0179", "text": "Good morning The tracking for A-5389 has not updated since last week", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0180", "text": "Hi, Please cancel order A-1076. Pls reply asap", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0181", "text": "Hello Do you ship to Canada Thanks in advance", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0182", "text": "Hi there, I was charged twice for order A-7692. Thaks in advance.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0183", "text": "do you deliver to po boxes? this is the second time i'm writing. thanks.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0184", "text": "Hi there, You said the refund takes 5 business days and it has been 11. Regards", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0185", "text": "Helo Can the e-reader be wall mounted Pls reply asap", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0186", "text": "Quick question. Tracking number for my TV doesn't work. Cheers", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0187", "text": "Hi, Why was I charged tax on the monitor? It was a gift for my son. Thanks.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0188", "text": "The price at checkout was higher than on the product page. Pls reply asap", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0189", "text": "Not happy with the phone case, what can I do? Thanks in advance.", "label": "warranty_claim", "kind": "vague", "other_topic": "return_request"}
+{"id": "T-0190", "text": "Hey, Need to update the shipping address on my order.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0191", "text": "Hey, Please start a return for A-4761. Pls reply asap", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0192", "text": "The screen on my e-reader has dead pixels, can I claim on the warranty? Please help.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0193", "text": "Hey, Does the warranty cover a smart watch that I dropped?", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0194", "text": "Tracking number for my TV doesn't work Please help", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0195", "text": "Can I change the address? I'm moving next week. Pls reply asap", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0196", "text": "Has the refund for my speaker been processed yet? Regards", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0197", "text": "Hi, I want to swap the HDMI cable in my order for a different colour before it goes out. Thank you!", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0198", "text": "Hey, Which headphones do you recommend for gaming? Please help.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0199", "text": "hello, my prinetr has a defect, the button is stuck. cheers", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0200", "text": "Good morning, The charging port on my TV failed, what are my options?", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0201", "text": "hey, problem with my webcam. please help.", "label": "return_request", "kind": "vague", "other_topic": "warranty_claim"}
+{"id": "T-0202", "text": "good morning, do you deliver to po boxes? and i want to swap the speaker in my order for a different colour before it goes out. thank you!", "label": "cancel_or_change", "kind": "mixed", "other_topic": "shipping_info"}
+{"id": "T-0203", "text": "Hey, I need to update the card on my account. Cheers", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0204", "text": "Refund for A-2120 still pending, can you check? Please help.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0205", "text": "Hey I returned the TV 6 days ago and still have no money back I'm travelling next week so it is urgent Regards", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0206", "text": "How long does standard shipping take? Pls reply asap", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0207", "text": "Hi, Can someone look at A-6915 for me? I ordered it during the sale.", "label": "order_status", "kind": "vague", "other_topic": "cancel_or_change"}
+{"id": "T-0208", "text": "quick question. problem with my power bank. my order number is a-1207.", "label": "return_request", "kind": "vague", "other_topic": "warranty_claim"}
+{"id": "T-0209", "text": "My smart watch has a defect the button is stuck", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0210", "text": "Hello team I put the wrong postcode on A-7964 can you fix it Thanks in advance", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0211", "text": "Am I still inside the return window? I received the TV 8 days ago. Pls reply asap", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0212", "text": "Wrong apartment number on A-6682, please correct it. I already checked Account > Orders. Pls reply asap", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0213", "text": "Status of my order please, number is A-7433. And ordered twice by mistake, please cancel one of them. I bought it last month. Thanks in advance.", "label": "cancel_or_change", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0214", "text": "hi my charger still hasn't arrived and it has been 16 days i'm travelling next week so it is urgent thanks", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0215", "text": "quick question. where is my order a-8183? is there a shipping fee to alaska? i've been a customer for years.", "label": "order_status", "kind": "mixed", "other_topic": "shipping_info"}
+{"id": "T-0216", "text": "Hello, How long does standard shipping take? Thanks.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0217", "text": "Quick question. Tracking number for my laptop doesn't work. Regrds", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0218", "text": "Is the speaker compatible with Android? It was a gift for my son.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0219", "text": "Hello Any update on A-9734 It was due yesterday Pls reply asap", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0220", "text": "Good morning, The charger arrived fine but broke after 2 months of normal use. Please help.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0221", "text": "Hi Returning A-5784 Do I need the orignial box Regards", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0222", "text": "can i get next-day delivery i'm travelling next week so it is urgent cheers", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0223", "text": "Hey, Will the phone case be back in stock soon? Pls reply asap", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0224", "text": "good morning, it says delivered but i never got the mouse. thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0225", "text": "The tracking for A-6948 has not updated since last week. I already checked Account > Orders.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0226", "text": "Hello, Why was I charged tax on the earbuds? Please help.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0227", "text": "my webcam stopped working after 6 months.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0228", "text": "Hello, Problem with my printer. Please help.", "label": "product_question", "kind": "vague", "other_topic": "warranty_claim"}
+{"id": "T-0229", "text": "hi where is my order a-2739 thanks in advance", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0230", "text": "good morning, i got the wrong colour speaker and want to return it. anyway, did you receive my returned speaker? i'm waiting on the refund. thanks.", "label": "refund_status", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0231", "text": "Hello My package with the soundbar seems to be lost in transit Cheers", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0232", "text": "how do i cancel an order that is still processing? i'm travelling next week so it is urgent. regards", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0233", "text": "Hey One side of my soundbar no longer works It is 14 months old My order number is A-4809", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0234", "text": "hey, can i get next-day delivery? more importantly, where is my order a-5246? pelase help.", "label": "order_status", "kind": "mixed", "other_topic": "shipping_info"}
+{"id": "T-0235", "text": "hi there, not happy with the keyboard, what can i do?", "label": "return_request", "kind": "vague", "other_topic": "warranty_claim"}
+{"id": "T-0236", "text": "Why was 15% taken off my refund? I'm travelling next week so it is urgent.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0237", "text": "the laptop doesn't fit my setup, i'd like to send it back.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0238", "text": "Hello Has my e-reader been dispatched yet My order number is A-9153", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0239", "text": "hi there, if i order a tablet today, how fast is express? i already checked account > orders. please help.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0240", "text": "hi, which printer do you recommend for gaming? i ordered it during the sale. cheers", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0241", "text": "Hey, It says delivered but I never got the router.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0242", "text": "hello team, you said the refund takes 5 business days and it has been 11. i bought it last month. please help.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0243", "text": "Hello, The courier says they tried to deliver my keyboard but nobody came. Thanks in advance.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0244", "text": "quick question. still waiting for a-5050. when does it arrive? my oredr number is a-5050. thanks.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0245", "text": "Good morning The refund for my laptop was less than I paid why Status of my order please number is A-2657 Thanks in advance", "label": "refund_status", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0246", "text": "hey, i want to return the mouse i bought. on top of that, my mouse stopped working after 12 months. regards", "label": "warranty_claim", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0247", "text": "my card was declined but the money left my account. i ordered it during the sale.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0248", "text": "hi, the tracking for a-3944 has not updated since last week. this is the second time i'm writing.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0249", "text": "Quick question. I ordered a printer 18 days ago and have heard nothing. So now: my card was declined but the money left my account.", "label": "payment_billing", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0250", "text": "Quick question. I put the wrong postcode on A-2829, can you fix it? It was a gift for my son.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0251", "text": "Order A-1967 is stuck on processing, what is going on? I'm travelling next week so it is urgent. Cheers", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0252", "text": "hey, the courier says they tried to deliver my tv but nobody came.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0253", "text": "which tablet do you recommend for gaming? my order number is a-5071. regards", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0254", "text": "Hey How do I pair the earbuds with my phone But what I really need: is there a restocking fee if I return the earbuds I bought it last month Regards", "label": "return_request", "kind": "mixed", "other_topic": "product_question"}
+{"id": "T-0255", "text": "Hi, How do I pair the tablet with my phone? Thanks.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0256", "text": "How do I set up my new earbuds? Cheers", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0257", "text": "Does this webcam support Bluetooth 5? Thanks in advance.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0258", "text": "Hey Do you accept PayPal My order number is A-5678", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0259", "text": "How long do refunds take to reach my bank? This is the second time I'm writing.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0260", "text": "Need to update the shipping address on my order. It was a gift for my son.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0261", "text": "Wrong apartment number on A-8210 please correct it", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0262", "text": "Hi, The charging port on my webcam failed, what are my options? Pls reply asap", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0263", "text": "Will the SSD be back in stcok soon?", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0264", "text": "Hey, My mouse has a defect, the button is stuck. Thanks.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0265", "text": "Hello team Still waiting for A-6819 When does it arrive I already checked Account > Orders", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0266", "text": "will the earbuds be back in stock soon? i already checked account > orders. please help.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0267", "text": "How do I send back my monitor It is not what I expected I've been a custoemr for years Cheers", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0268", "text": "good morning, the screen on my earbuds has dead pixels, can i claim on the warranty? please help.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0269", "text": "hey why was i charged tax on the headphones this is the second time i'm writing thank you!", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0270", "text": "Good morning, How do I set up my new smart watch? I've been a customer for years. Pls reply asap", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0271", "text": "quick question. the refund for my charger was less than i paid, why? i ordered it during the sale. please help.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0272", "text": "Hello team, I ordered the wrong e-reader, can I cancel before it ships? I bought it last month. Pls reply asap", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0273", "text": "Am I still inside the return window? I received the laptop 14 days ago. This is the second time I'm writing. Please help.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0274", "text": "i need help with my order a-1210. pls reply asap", "label": "return_request", "kind": "vague", "other_topic": "order_status"}
+{"id": "T-0275", "text": "Quick question. Is it too late to cancel A-3730? Thanks in advance.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0276", "text": "quick question is there a shipping fee to alaska anyway the tracking for a-7214 has not updated since last week i already checked account > orders", "label": "order_status", "kind": "mixed", "other_topic": "shipping_info"}
+{"id": "T-0277", "text": "How do I send back my smart watch? It is not what I expected. It was a gift for my son.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0278", "text": "Do you ship to Canada?", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0279", "text": "hello team the charging port on my earbuds failed what are my options regards", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0280", "text": "Quick question. Please start a return for A-2275. More importantly, where is my refund? Order A-2275. Thanks.", "label": "refund_status", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0281", "text": "Hello team Ordered twice by mistake please cancel one of them Chers", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0282", "text": "Quick question. Tracking number for my monitor doesn't work. I put the wrong postcode on A-8938, can you fix it? Regards", "label": "order_status", "kind": "mixed", "other_topic": "cancel_or_change"}
+{"id": "T-0283", "text": "Hey, The headphones arrived fine but broke after 6 months of normal use. I've been a customer for years. Regards", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0284", "text": "good morning, is there a restocking fee if i return the power bank? anyway, how long do refunds take to reach my bank? please help.", "label": "refund_status", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0285", "text": "The screen on my SSD has dead pixels, can I claim on the warranty? Please help.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0286", "text": "Hello, My soundbar has a defect, the button is stuck. More importantly, how do I set up my new soundbar? Thanks.", "label": "product_question", "kind": "mixed", "other_topic": "warranty_claim"}
+{"id": "T-0287", "text": "Hi there, Where do I post my charger to return it? I bought it last month.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0288", "text": "Hi there, The webcam doesn't fit my setup, I'd like to send it back. It was a gift for my son. Thanks in advance.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0289", "text": "Hello team, Ordeerd twice by mistake, please cancel one of them. Pls reply asap", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0290", "text": "Refund for A-4432 still pending, can you check? Where do I post my smart wtch to return it? Please help.", "label": "refund_status", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0291", "text": "my package with the tablet seems to be lost in transit.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0292", "text": "Where is my order A-8931? Thanks.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0293", "text": "quick question. is my power bank still under the 12 month warranty? i already checked account > orders. regards", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0294", "text": "Can you add a keyboard to order A-3290 before it ships?", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0295", "text": "Hello, How do I send back my TV? It is not what I expected. It was a gift for my son. Cheers", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0296", "text": "Hey, I got the wrong colour charger and want to return it.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0297", "text": "Hello team, My refnud hasn't shown up on my card. I already checked Account > Orders. Regards", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0298", "text": "Quick question. Can you tell me when order A-2004 will get here? On top of that, my refund hasn't shown up on my card.", "label": "refund_status", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0299", "text": "has my keyboard been dispatched yet? please help.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0300", "text": "Hey, Does the warranty cover a earbuds that I dropped? Thanks.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0301", "text": "Hello team, Can you add a e-reader to order A-8157 before it ships? Thanks in advance.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0302", "text": "Quick question. Can you tell me when order A-5828 will get here? Cheers", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0303", "text": "Quick question. The batery in my TV died after 4 months. Is that covered? Is there a restocking fee if I return the TV? Thanks.", "label": "warranty_claim", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0304", "text": "hello team, how many business days is standard delivery? i'm travelling next week so it is urgent. thanks in advance.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0305", "text": "Hey Where do I post my earbuds to return it Plesae help", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0306", "text": "I got the wrong colour HDMI cable and want to return it. Anyway, one side of my HDMI cable no longer works. It is 12 months old.", "label": "warranty_claim", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0307", "text": "good morning can i return a speaker that i already opened", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0308", "text": "I'd like to make a warranty claim for my SSD. I already checked Account > Orders. Thank you!", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0309", "text": "quick question. how do i set up my new tv? the screen on my tv has dead pixels, can i claim on the warranty? please help.", "label": "product_question", "kind": "mixed", "other_topic": "warranty_claim"}
+{"id": "T-0310", "text": "Has the refund for my TV been processed yet Thanks", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0311", "text": "hey can you tell me when order a-4373 will get here this is the second time i'm writing", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0312", "text": "hey, when will i get my refund for a-9723? pls reply asap", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0313", "text": "Hi there Still waiting for A-5450 When does it arrive Cheers", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0314", "text": "Hey, Is there a shipping fee to Alaska? My order number is A-8344. Pls reply asap", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0315", "text": "hello team stop my order a-8408 i don't need the charger now", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0316", "text": "I was promised a refund for A-1194 and nothing has arrived. Regadrs", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0317", "text": "the refund for my charger was less than i paid, why? thanks.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0318", "text": "hello team, what size is the webcam? i need the dimensions. thanks.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0319", "text": "Quick question. Is my monitor still under the 12 month warranty?", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0320", "text": "Hi, Cancel my order for the mouse please. And order A-3941 is stuck on processing, what is going on? I already checked Account > Orders. Cheers", "label": "order_status", "kind": "mixed", "other_topic": "cancel_or_change"}
+{"id": "T-0321", "text": "Hi there, I ordered a SSD 9 days ago and have heard nothing.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0322", "text": "Hi there, I want to return the laptop I bought. Thank you!", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0323", "text": "What size is the mouse? I need the dimensions. Thanks.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0324", "text": "good morning, i got the wrong colour speaker and want to return it. thanks in advance.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0325", "text": "Hello, Has my monitor been dispatched yet? Thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0326", "text": "My package with the tablet seems to be lost in transit. Regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0327", "text": "hi there, ordered twice by mistake, please cancel one of them. cheers", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0328", "text": "One side of my TV no longer works. It is 14 months old. And how do I set up my new TV? My order number is A-6356.", "label": "product_question", "kind": "mixed", "other_topic": "warranty_claim"}
+{"id": "T-0329", "text": "Hey What is the battery life of the power bank", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0330", "text": "Good morning Mnoey issue with my last order Cheers", "label": "refund_status", "kind": "vague", "other_topic": "payment_billing"}
+{"id": "T-0331", "text": "Need to update the shipping address on my order. Regards", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0332", "text": "How do I set up my new speaker? Please help.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0333", "text": "Hi there I need help with my order A-7722 My order number is A-7722", "label": "payment_billing", "kind": "vague", "other_topic": "order_status"}
+{"id": "T-0334", "text": "Hello team, How long do refunds take to reach my bank? I already checked Account > Orders. Regards", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0335", "text": "Hi there, The charging port on my router failed, what are my options?", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0336", "text": "Hey, Has my earbuds been dispatched yet? Pls reply asap", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0337", "text": "Quick question. How do I send back my power bank? It is not what I expected. Thanks in advance.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0338", "text": "Hello team, Is the tablet waterproof? Thanks.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0339", "text": "Hi there How do I get my soundbar repaired or replaced under warranty I bought it last month Cheers", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0340", "text": "Hi there, Tracking number for my soundbar doesn't work. Cheers", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0341", "text": "Hello team, My HDMI cable is faulty, it keeps switching itself off.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0342", "text": "Hi there, The refund for my printer was less than I paid, why?", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0343", "text": "Hello, How do I cancel an order that is still processing? This is the second time I'm writing.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0344", "text": "i returned the tablet 12 days ago and still have no money back. i ordered it during the sale. thanks.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0345", "text": "I want to swap the monitor in my order for a different colour bfore it goes out. Regards", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0346", "text": "Hi there Which courier do you use for deliveries", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0347", "text": "Order A-6557 is stuck on processing, what is going on?", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0348", "text": "hi there the hdmi cable arrived fine but broke after 7 months of normal use it was a gift for my son pls reply asap", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0349", "text": "Hello, I want to swap the keyboard in my order for a different colour before it goes out. The courier says they tried to deliver my keyboard but nobody came.", "label": "cancel_or_change", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0350", "text": "Do you ship to Canada? Thanks.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0351", "text": "Hi The charging port on my charger failed what are my options I've been a customer for years Thanks", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0352", "text": "I need a return label for order A-2030. I bought it last month. Chers", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0353", "text": "Good morning, Not happy with the keyboard, what can I do?", "label": "return_request", "kind": "vague", "other_topic": "warranty_claim"}
+{"id": "T-0354", "text": "Good morning, I changed my mind about the speaker, how do I return it? I ordered it during the sale. Please help.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0355", "text": "Hi, I ordered a router 9 days ago and have heard nothing. Thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0356", "text": "hey, i want to swap the e-reader in my order for a different colour before it goes out. pls reply asap", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0357", "text": "i put the wrong postcode on a-3356, can you fix it? thank you!", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0358", "text": "Hi, Has my printer been dispatched yet? Pls reply asap", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0359", "text": "I got the wrong colour soundbar and want to return it.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0360", "text": "Hello, Where is my order A-9935? My order number is A-9935.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0361", "text": "Quick question. The discount code didn't apply to my TV. I'm travelling next week so it is urgent. Regards", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0362", "text": "Hello, I'd like to make a warranty claim for my printer.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0363", "text": "Is shipping free if I spend over $50? Regards", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0364", "text": "did you receive my returned hdmi cable? i'm waiting on the refund. regards", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0365", "text": "good morning there is a charge from you on my statement that i don't recognise thanks in advance", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0366", "text": "Quick question. Does the power bank come with a charger in the box? Pls reply asap", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0367", "text": "hi, can i change the address? i'm moving next week.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0368", "text": "Hi there, The courier says they tried to deliver my SSD but nobody came. Please help.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0369", "text": "Quick question. Any update on A-2319? It was due yesterday.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0370", "text": "hello team, which power bank do you recommend for gaming? i've been a customer for years. regards", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0371", "text": "Good morning, When will I get my refund for A-3844? It was a gift for my son.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0372", "text": "I got the wrong colour monitor and want to return it Thanks in advance", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0373", "text": "Good morning, The earbuds is not right. Thank you!", "label": "return_request", "kind": "vague", "other_topic": "warranty_claim"}
+{"id": "T-0374", "text": "Hey, Why was 15% taken off my refund?", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0375", "text": "Hey, Want to exchange the power bank for a different model, or just return it. Thanks.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0376", "text": "Hi there, My speaker is faulty, it keeps switching itself off.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0377", "text": "Hello team, How do I get my SSD repaired or replaced under warranty? This is the second time I'm writing. Thanks in advance.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0378", "text": "I need to change the dlivery address on A-3369. Thanks in advance.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0379", "text": "Good morning, I changed my mind about the earbuds, how do I return it? Thanks.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0380", "text": "hello i need a return label for order a-1499 also is my keyboard still under the 12 month warranty", "label": "warranty_claim", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0381", "text": "Hi there Any update on A-2874 It was due yesterday So now: the discount code didn't apply to my soundbar Pls reply asap", "label": "payment_billing", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0382", "text": "Good morning I need to change the delivery address on A-8975 Pls reply asap", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0383", "text": "Good morning Has the refund for my mouse been processed yet Thanks", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0384", "text": "It says delivered but I never got the charger Regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0385", "text": "Good morning, Want to exchange the headphones for a different model, or just return it. My order number is A-2909. Thank you!", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0386", "text": "Hello Which courier do you use for deliveries Pls reply asap", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0387", "text": "do you ship to the uk or only the us?", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0388", "text": "Hi, What is your return policy on an opened earbuds?", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0389", "text": "hi there, one side of my webcam no longer works. it is 11 months old. thank you!", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0390", "text": "How long do refunds take to reach my bank? My order number is A-9273.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0391", "text": "Hey, My card was declined but the money left my account. Please help.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0392", "text": "I only got part of my money back for the e-reader. I bought it last month. Thanks.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0393", "text": "Hi, Does this e-reader support Bluetooth 5? I already checked Account > Orders. Please help.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0394", "text": "Hey Am I still inside the return window I received the laptop 10 days ago I already checked Account > Orders Cheers", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0395", "text": "hi there, what are the delivery options for a ssd? i'm travelling next week so it is urgent.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0396", "text": "Hi It says delivered but I never got the soundbar", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0397", "text": "quick question. any update on a-7811? it was due yesterday. thanks.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0398", "text": "Hello, Does the warranty cover a headphones that I dropped? I've been a customer for years. Thanks in advance.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0399", "text": "ordered twice by mistake, please cancel one of them. on top of that, the tracking for a-4148 has not updated since last week. i bought it last month.", "label": "order_status", "kind": "mixed", "other_topic": "cancel_or_change"}
+{"id": "T-0400", "text": "order a-3920 is stuck on processing, what is going on? regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0401", "text": "hi there, i only got part of my money back for the charger. i ordered it during the sale. thank you!", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0402", "text": "Quick question. How do I get my TV repaired or replaced under warranty? I've been a customer for years. Pls reply asap", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0403", "text": "Quick question. Has the refund for my charger been processed yet? Can I return a charger that I already opened? Regards", "label": "refund_status", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0404", "text": "Is the webcam compatible with Android?", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0405", "text": "Hi there Does the soundbar work with a Mac Cheers", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0406", "text": "Please cancel order A-4525 Regards", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0407", "text": "Do you ship to Canada? I've been a customer for years.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0408", "text": "Hi there, Is shipping free if I spend over $50?", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0409", "text": "Hi, What size is the tablet? I need the dimensions. Pls reply asap", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0410", "text": "Hello, Does the laptop work with a Mac? Cheers", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0411", "text": "how much is express delivery for a tablet?", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0412", "text": "Good morning, Want to exchange the charger for a different model, or just return it. Cheers", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0413", "text": "My TV still hasn't arrived and it has been 11 days More importantly when will I get my refund for A-6451 My order number is A-6451", "label": "refund_status", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0414", "text": "Good morning, I changed my mind about the keyboard, how do I retrn it?", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0415", "text": "Quick question I ordered the wrong TV can I cancel before it ships Thank you!", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0416", "text": "Hi, The courier says they tried to deliver my speaker but nobody came. Thanks.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0417", "text": "hello is the soundbar compatible with android it was a gift for my son cheers", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0418", "text": "want to exchange the phone case for a different model, or just return it.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0419", "text": "hi there, do you accept paypal?", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0420", "text": "hi there, i ordered a headphones 19 days ago and have heard nothing. i already checked account > orders. regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0421", "text": "Quick question. Returning A-5946. Do I need the original box? I bought it last month.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0422", "text": "hello, stop my order a-1479, i don't need the charger now. i've been a customer for years. thanks.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0423", "text": "returning a-8648. do i need the original box?", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0424", "text": "Hello, Can I change the address? I'm moving next week. It was a gift for my son.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0425", "text": "Hi, The courier says they tried to deliver my tablet but nobody came. I bought it last month. Cheers", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0426", "text": "Hi The courier says they tried to deliver my phone case but nobody came I bought it last month Thanks", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0427", "text": "Quick question. One side of my mouse no longer works. It is 3 months old. I already checked Account > Orders. Thanks.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0428", "text": "hi there tracking number for my keyboard doesn't work thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0429", "text": "hello how do i send back my smart watch it is not what i expected cheers", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0430", "text": "Hello team, The tracking for A-8547 has not updated since last week. Pls reply asap", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0431", "text": "Hey, Is shipping free if I spend over $50? Please help.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0432", "text": "Good morning I ordered a power bank 12 days ago and have heard nothing Cheers", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0433", "text": "Good morning, Will the tablet be back in stock soon? Also, what is your return policy on an opened tablet? Pls reply asap", "label": "return_request", "kind": "mixed", "other_topic": "product_question"}
+{"id": "T-0434", "text": "Hello, Do you ship to Canada? Regards", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0435", "text": "Hello Do you offer weekend delivery So now: has my mouse been dispatched yet I already checked Account > Orders Thanks in advance", "label": "order_status", "kind": "mixed", "other_topic": "shipping_info"}
+{"id": "T-0436", "text": "hi there, how do i set up my new webcam? this is the second time i'm writing. rgeards", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0437", "text": "Where is my order A-8390 Thanks", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0438", "text": "good morning tracking number for my hdmi cale doesn't work", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0439", "text": "Hi there, What is the difference between the two monitor models? Pls rely asap", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0440", "text": "Good morning, Can I get next-day delivery? Pls reply asap", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0441", "text": "Good morning, My package with the HDMI cable seems to be lost in transit. My order number is A-1193. Thanks.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0442", "text": "i need a return label for order a-9139. i'm travelling next week so it is urgent. thank you!", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0443", "text": "Hey, How long do refunds take to reach my bank? I already checked Account > Orders. Thanks.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0444", "text": "Where do I post my SSD to return it? So now: my SSD is faulty, it keeps switching itself off. Thanks in advance.", "label": "warranty_claim", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0445", "text": "Where is my order A-4620? Thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0446", "text": "Hello, Not happy with the mouse, what can I do? Thanks.", "label": "return_request", "kind": "vague", "other_topic": "warranty_claim"}
+{"id": "T-0447", "text": "i want to swap the webcam in my order for a different colour before it goes out", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0448", "text": "Quick question. Any update on A-9510? It was due yesterday. I bought it last month. Cheers", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0449", "text": "Hi, Refund for A-4675 still pending, can you check? So now: can I get an invoice for A-4675?", "label": "payment_billing", "kind": "mixed", "other_topic": "refund_status"}
+{"id": "T-0450", "text": "hello team, refund for a-1110 still pending, can you check? thank you!", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0451", "text": "Good morning, The charging port on my webcam failed, what are my options? Pls reply asap", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0452", "text": "Hello Is there a restocking fee if I return the webcam I bought it last month Regards", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0453", "text": "Hello team, Has the refund for my headphones been processed yet? Pls reply asap", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0454", "text": "hey, the courier says they tred to deliver my phone case but nobody came. i bought it last month.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0455", "text": "Hi, The e-reader is making a buzzing noise, I think it is defective. Thank you!", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0456", "text": "hello, the courier says they tried to deliver my soundbar but nobody came. thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0457", "text": "quick question. is there a shipping fee to alaska? regards", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0458", "text": "Good morning, What size is the SSD? I need the dimensions. I bought it last month.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0459", "text": "Hi there, Where is my order A-6726? More importantly, how do I cancel an order that is still processing?", "label": "cancel_or_change", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0460", "text": "Hi Why was 15% taken off my refund Pls reply asap", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0461", "text": "Still waiting for A-7366 When does it arrive", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0462", "text": "hello team need to update the shipping address on my order please help", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0463", "text": "hi, i was charged twce for order a-7456. but what i really need: has the refund for my router been processed yet? regards", "label": "refund_status", "kind": "mixed", "other_topic": "payment_billing"}
+{"id": "T-0464", "text": "Hello team, My package with the laptop seems to be lost in transit.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0465", "text": "Hello team, Has my HDMI cable been dispatched yet? This is the second time I'm writing.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0466", "text": "Good morning, I returned the keyboard 5 days ago and still have no money back. I'm travelling next week so it is urgent. Regards", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0467", "text": "hello team, the courier says they tried to deliver my laptop but nobody came.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0468", "text": "I got the wrong colour TV and want to return it Pls reply asap", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0469", "text": "Hello team, What is your return policy on an opened earbuds?", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0470", "text": "Can you tell me when order A-2571 will get here? Regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0471", "text": "Hello team, How do I get my headphones repaired or replaced under warranty?", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0472", "text": "Hello team, The router is making a buzzing noise, I think it is defective. I've been a customer for years. Please help.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0473", "text": "Good morning Where do I post my soundbar to return it", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0474", "text": "Hey, Can you tell me when order A-2676 will get here? Thanks.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0475", "text": "How long do refunds take to reach my bank?", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0476", "text": "Hello, Am I still inside the return window? I received the keyboard 5 days ago. Anyway, did you receive my returned keyboard? I'm waiting on the refund. I ordered it during the sale. Thanks in advance.", "label": "refund_status", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0477", "text": "how many business days is standard delivery? thank you!", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0478", "text": "I want to swap the monitor in my order for a different colour before it goes out Cheers", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0479", "text": "Hey, You said the refund takes 5 business days and it has been 8. Please help.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0480", "text": "Hello, How much is express delivery for a e-reader? Thank you!", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0481", "text": "good morning status of my order please number is a-9136", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0482", "text": "Good morning I want to swap the speaker in my order for a different colour before it goes out Please help", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0483", "text": "Hi there Can you add a smart watch to order A-1398 before it ships Regards", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0484", "text": "Can I pay for a laptop in instalments? I bought it last month.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0485", "text": "Hey I want to return the printer I bought", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0486", "text": "Hi, Can someone look at A-5473 for me? Regards", "label": "cancel_or_change", "kind": "vague", "other_topic": "order_status"}
+{"id": "T-0487", "text": "Good morning, Does the warranty cover a power bank that I dropped?", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0488", "text": "Refund for A-4565 still pending, can you check?", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0489", "text": "am i still inside the return window? i received the ssd 14 days ago. i've been a customer for years. pls reply asap", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0490", "text": "What does shiping cost on a small order? Pls reply asap", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0491", "text": "cancel my order for the webcam please. please help.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0492", "text": "hello, i changed my mind about the speaker, how do i return it? i've been a customer for years. please help.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0493", "text": "Hey, You charged me $14.99 for shipping I didn't choose. My refund hasn't shown up on my card.", "label": "payment_billing", "kind": "mixed", "other_topic": "refund_status"}
+{"id": "T-0494", "text": "Do you offer weekend delivery? Thanks in advance.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0495", "text": "Which charger do you recommend for gaming? More importantly, am I still inside the return window? I received the charger 12 days ago. I bought it last month. Thanks.", "label": "return_request", "kind": "mixed", "other_topic": "product_question"}
+{"id": "T-0496", "text": "Hello I returned the smart watch 6 days ago and still have no money back", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0497", "text": "Quick question. The monitor doesn't fit my setup, I'd like to send it back. Regards", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0498", "text": "Is there a restocking fee if I return the SSD Please help", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0499", "text": "I put the wrong postcode on A-1698, can you fix it? Pls reply asap", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0500", "text": "good morning, can i change the address? i'm moving next week. it was a gift for my son. thanks.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0501", "text": "Good morning The tracking for A-6793 has not updated since last week", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0502", "text": "How many business days is standard delivery Thanks in advance", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0503", "text": "hi there, stop my order a-9890, i don't need the laptop now. please help.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0504", "text": "hello, the refund for my laptop was less than i paid, why? this is the second time i'm writing. thanks in advance.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0505", "text": "i changed my mind about the hdmi cable, how do i return it? more importantly, is my hdmi cable still under the 12 month warranty?", "label": "warranty_claim", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0506", "text": "Hi there, I was promised a refund for A-1204 and nothing has arrived. I bought it last month.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0507", "text": "hey, status of my order please, number is a-3455. regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0508", "text": "Can I get next-day delivery? I already checked Account > Orders. Pls reply asap", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0509", "text": "Hi there, The keyboard arrived fine but broke after 10 months of normal use. Regards", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0510", "text": "Hi there My refund hasn't shown up on my card And i need a VAT receipt for my earbuds", "label": "payment_billing", "kind": "mixed", "other_topic": "refund_status"}
+{"id": "T-0511", "text": "The monitor is making a buzzng noise, I think it is defective. Cheers", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0512", "text": "quick question please cancel order a-4177 anyway i ordered a ssd 12 days ago and have heard nothing cheers", "label": "order_status", "kind": "mixed", "other_topic": "cancel_or_change"}
+{"id": "T-0513", "text": "good morning can i return a mouse that i already opened thanks in advance", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0514", "text": "Hello team My laptop has a defect the button is stuck More importantly where do I post my laptop to return it Please help", "label": "return_request", "kind": "mixed", "other_topic": "warranty_claim"}
+{"id": "T-0515", "text": "Hi there, I ordered a webcam 10 days ago and have heard nothing. I'm travelling next week so it is urgent.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0516", "text": "order a-1562 is stuck on processing, what is going on? i already checked account > orders. thanks.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0517", "text": "Hi, I need a return label for order A-4627. Thanks.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0518", "text": "Money for the returned monitor has not come through.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0519", "text": "hey, where do i post my laptop to return it? i bought it last month.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0520", "text": "i changed my mind about the webcam how do i return it", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0521", "text": "hello my card was declined but the money left my account and has the refund for my webcam been processed yet this is the second time i'm writing pls reply asap", "label": "refund_status", "kind": "mixed", "other_topic": "payment_billing"}
+{"id": "T-0522", "text": "Please cancel order A-2184", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0523", "text": "Hi The soundbar is not right This is the second time I'm writing Thank you!", "label": "product_question", "kind": "vague", "other_topic": "return_request"}
+{"id": "T-0524", "text": "Quick question. What is the difference between the two earbuds models? Cheers", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0525", "text": "Hello team, I put the wrong postcode on A-8986, can you fix it?", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0526", "text": "Want to exchange the webcam for a different model, or just return it.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0527", "text": "how long do refunds take to reach my bank? cheers", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0528", "text": "Still waiting for A-2706. When does it arrive? I ordered it during the sale.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0529", "text": "Can the earbuds be wall mounted? This is the second time I'm writing.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0530", "text": "Hey, Order A-7173 is stuck on processing, what is going on?", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0531", "text": "What size is the router I need the dimensions", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0532", "text": "hello, what is your return policy on an opened speaker? on top of that, my speaker has a defect, the button is stuck. thanks.", "label": "warranty_claim", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0533", "text": "Hi The courier says they tried to deliver my laptop but nobody came", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0534", "text": "hi, is there a restocking fee if i return the soundbar? i already checked account > orders.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0535", "text": "Hello team I want to swap the HDMI cable in my order for a different colour before it goes out Regards", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0536", "text": "Is there a shipping fee to Alaska?", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0537", "text": "When will I get my refund for A-5179 I bought it last month Cheers", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0538", "text": "do you offer weekend delivery? i'm travelling next week so it is urgent. please help.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0539", "text": "Order A-4617 is stuck on processing what is going on", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0540", "text": "Good morning, I ordered a keyboard 7 days ago and have heard nothing. Thanks.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0541", "text": "Quick question. What is your return policy on an opened phone case? Thanks.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0542", "text": "Please start a return for A-7152. I ordered it during the sale. Cheers", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0543", "text": "Quick question. Can someone look at A-4206 for me? Thanks.", "label": "order_status", "kind": "vague", "other_topic": "cancel_or_change"}
+{"id": "T-0544", "text": "Hi, Can I get next-day delivery? And has my SSD been dispatched yet? This is the second time I'm writing. Thanks in advance.", "label": "order_status", "kind": "mixed", "other_topic": "shipping_info"}
+{"id": "T-0545", "text": "where do i post my headphones to return it regards", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0546", "text": "hello, can i return a mouse that i already opened?", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0547", "text": "Tracking number for my charger doesn't work. Regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0548", "text": "Good morning, Do you offer weekend delivery? Pls reply asap", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0549", "text": "hey, why was 15% taken off my refund? thank you!", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0550", "text": "Hello team, How do I send back my SSD? It is not what I expected.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0551", "text": "Can I pay for a SSD in instalments Also why was 15% taken off my refund Please help", "label": "refund_status", "kind": "mixed", "other_topic": "payment_billing"}
+{"id": "T-0552", "text": "hello, trcaking number for my e-reader doesn't work. on top of that, my refund hasn't shown up on my card. thanks in advance.", "label": "refund_status", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0553", "text": "Hi there, Does this phone case support Bluetooth 5? I've been a customer for years. Cheers", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0554", "text": "quick question. when will i get my refund for a-5252? am i still inside the return window? i received the mouse 4 days ago.", "label": "refund_status", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0555", "text": "is my e-reader still under the 12 month warranty?", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0556", "text": "What are the delivery options for a speaker? Thanks in advance.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0557", "text": "Hi there Want to exchange the monitor for a different model or just return it Please help", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0558", "text": "Money for the returned speaker has not come through.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0559", "text": "What is the difference between the two printer models Pls reply asap", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0560", "text": "hello team, my phone case has a defect, the button is stuck. this is the second time i'm writing. please help.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0561", "text": "where is my refund? order a-7548. thank you!", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0562", "text": "order a-4442 is stuck on processing, what is going on? pls reply asap", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0563", "text": "Can you add a webcam to order A-9676 before it ships? Any update on A-9676? It was due yesterday. Thanks.", "label": "cancel_or_change", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0564", "text": "Where is my order A-4170?", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0565", "text": "Can the tablet be wall mounted? My tablet is faulty, it keeps switching itself off. Thanks.", "label": "product_question", "kind": "mixed", "other_topic": "warranty_claim"}
+{"id": "T-0566", "text": "Hey, Does the warranty cover a power bank that I dropped? Thanks in advance.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0567", "text": "hello team, the tracking for a-7054 has not updated since last week. pls reply asap", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0568", "text": "Hello, My card was declined but the money left my account.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0569", "text": "quick question. the courier says they tried to deliver my phone case but nobody came.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0570", "text": "I only got part of my money back for the TV", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0571", "text": "Hi, My speaer still hasn't arrived and it has been 7 days.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0572", "text": "Hi Returning A-1127 Do I need the original box Anyway one side of my TV no longer works It is 8 months old It was a gift for my son Thank you!", "label": "warranty_claim", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0573", "text": "Hello team, Ordered twice by mistake, please cancel one of them. Thank you!", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0574", "text": "I only got part of my money back for the e-reader. I ordered it during the sale.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0575", "text": "Good morning, How much is express delivery for a monitor? More importantly, can I change the address? I'm moving next week. Thanks.", "label": "cancel_or_change", "kind": "mixed", "other_topic": "shipping_info"}
+{"id": "T-0576", "text": "Hey, When will I get my refund for A-9005? Returning A-9005. Do I need the original box? Thanks.", "label": "refund_status", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0577", "text": "Quick question. I changed my mind about the headphones, how do I return it?", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0578", "text": "Good morning, The screen on my HDMI cable has dead pixels, can I claim on the warranty? I already checked Account > Orders. Thank you!", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0579", "text": "hi why was 15% taken off my rfeund this is the second time i'm writing", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0580", "text": "I changed my mind about the tablet, how do I return it? And does the warranty cover a tablet that I dropped? Cheers", "label": "warranty_claim", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0581", "text": "Hi there, Any update on A-4463? It was due yesterday. Please help.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0582", "text": "quick question. i got the wrong colour monitor and want to return it. but what i really need: how long do refunds take to reach my bank?", "label": "refund_status", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0583", "text": "hi, i was charged twice for order a-5754. tanks in advance.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0584", "text": "Hello, Do you offer weekend delivery? And it says delivered but I never got the TV. Please help.", "label": "order_status", "kind": "mixed", "other_topic": "shipping_info"}
+{"id": "T-0585", "text": "Hello team, The tablet is making a buzzing noise, I think it is defective. Please help.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0586", "text": "My TV still hasn't arrived and it has been 14 days. I've been a cusomer for years. Please help.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0587", "text": "Hi Do you accept PayPal", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0588", "text": "Quick question. The price at checkout was higher than on the product page. Thank you!", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0589", "text": "i need to updtae the card on my account. this is the second time i'm writing.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0590", "text": "I got the wrong colour soundbar and want to return it. Thanks in advance.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0591", "text": "Good morning, Do you accept PayPal? Pls reply asap", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0592", "text": "is the keyboard compatible with android? i bought it last month. thanks in advance.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0593", "text": "hi, what is your return policy on an opened monitor? cheers", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0594", "text": "Tracking number for my charger doesn't work. Regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0595", "text": "hello team, do you ship to the uk or only the us? so now: any update on a-1906? it was due yesterday.", "label": "order_status", "kind": "mixed", "other_topic": "shipping_info"}
+{"id": "T-0596", "text": "Good morning Is my router still under the 12 month warranty It was a gift for my son", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0597", "text": "refund for a-4777 still pending can you check", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0598", "text": "hello team, what is the battery life of the monitor? my order number is a-1547. regards", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0599", "text": "hi, i only got part of my money back for the keyboard. i've been a customer for years.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0600", "text": "Good morning, Is it too late to cancel A-4957? Thank you!", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0601", "text": "Hello team, Still waiting for A-3971. When does it arrive? My order number is A-3971.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0602", "text": "Can I return a power bank that I already opened? Cheers", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0603", "text": "Good morning, You said the refund takes 5 business days and it has been 20.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0604", "text": "Hi there, Where is my refund? Order A-1769.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0605", "text": "I need to change the delivery address on A-5739. I ordered it during the sale.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0606", "text": "Hello, I need to change the delivery addrses on A-9969. My order number is A-9969. Thanks.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0607", "text": "what is your return policy on an opened laptop i've been a custoer for years", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0608", "text": "ordered twice by mistake, please cancel one of them.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0609", "text": "Good morning, Please start a return for A-6503. I bought it last month. Regards", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0610", "text": "Hello team, What does shipping cost on a small order? Pls reply asap", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0611", "text": "Is there a shipping fee to Alaska? I ordered it during the sale. Please help.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0612", "text": "hello, why was 15% taken off my refund? more importantly, the discount code didn't apply to my earbuds. thanks in advance.", "label": "payment_billing", "kind": "mixed", "other_topic": "refund_status"}
+{"id": "T-0613", "text": "My TV stopped working after 5 months. I've been a customer for years. Cheers", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0614", "text": "quick question. my keyboard has a defect, the button is stuck. more importantly, does the keyboard work with a mac?", "label": "product_question", "kind": "mixed", "other_topic": "warranty_claim"}
+{"id": "T-0615", "text": "good morning, i changed my mind about the webcam, how do i retrn it?", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0616", "text": "Hi there, Cancel my order for the power bank please. I bought it last month. Pls reply asap", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0617", "text": "good morning i want to return the earbuds i bought regards", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0618", "text": "money for the returned phone case has not come through. please help.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0619", "text": "Hi there How do I pair the soundbar with my phne Thank you!", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0620", "text": "Quick question Did you receive my returned soundbar I'm waiting on the refund", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0621", "text": "Good morning, Where do I post my webcam to return it? Also, i only got part of my mnoey back for the webcam. I ordered it during the sale. Thank you!", "label": "refund_status", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0622", "text": "How many business days is standard delivery? Regards", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0623", "text": "The tracking for A-6887 has not updated since last week. It was a gift for my son. Thanks.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0624", "text": "Hi there, My headphones still hasn't arrived and it has been 4 days. Cheers", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0625", "text": "quick question. ordered twice by mistake, please cancel one of them. please help.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0626", "text": "Hello, Where is my refund? Order A-3361. Regards", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0627", "text": "Status of my order please, number is A-7796. My order number is A-7796. Regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0628", "text": "Will the headphones be back in stock soon? The charging port on my headphones failed, what are my options?", "label": "product_question", "kind": "mixed", "other_topic": "warranty_claim"}
+{"id": "T-0629", "text": "Hi there, Order A-4615 is stuck on processing, what is going on? Regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0630", "text": "Hello, The courier says they tried to deliver my earbuds but nobody came. Thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0631", "text": "my package with the ssd seems to be lost in transit. i bought it last month.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0632", "text": "Good morning What is the battery life of the headphones I've been a customer for years Regards", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0633", "text": "Hi, My card was declned but the money left my account. Please help.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0634", "text": "Quick question. Still waiting for A-5419. When does it arrive?", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0635", "text": "problem with my phnoe case. regards", "label": "warranty_claim", "kind": "vague", "other_topic": "product_question"}
+{"id": "T-0636", "text": "You said the refund takes 5 busienss days and it has been 15.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0637", "text": "hi, will the laptop be back in stock soon? i'm trvaelling next week so it is urgent. thank you!", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0638", "text": "can you add a keyboard to order a-6809 before it ships i bought it last motnh thanks in advance", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0639", "text": "Hi there, Any update on A-7348? It was due yesterday. Cheers", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0640", "text": "quick question. is there a restocking fee if i return the phone case? please help.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0641", "text": "hi there, where is my order a-9187? and is it too late to cancel a-9187? thanks.", "label": "cancel_or_change", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0642", "text": "One side of my smart watch no longer works. It is 11 months old. Thanks in advance.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0643", "text": "Hi, How do I pair the power bank with my phone? Pls reply asap", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0644", "text": "Hey Do you offer weekend delivery", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0645", "text": "Hi there, The tracking for A-8188 has not updated since last week. Plaese help.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0646", "text": "quick question. please call me about a-9163. cheers", "label": "payment_billing", "kind": "vague", "other_topic": "order_status"}
+{"id": "T-0647", "text": "quick question. what is your return policy on an opened router? please help.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0648", "text": "hey, the courier says they tried to deliver my smart watch but nobody came. i already checked account > orders. thanks in advance.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0649", "text": "My refund hasn't shown up on my card.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0650", "text": "what is your return policy on an opened keyboard thank you!", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0651", "text": "quick question. i got the wrong colour smart watch and want to return it. thanks.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0652", "text": "What is your return policy on an opened e-reader? This is the second time I'm writing.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0653", "text": "What is the battery life of the printer? Cheers", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0654", "text": "hello team, what is the battery life of the tv?", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0655", "text": "hi, it says delivered but i never got the e-reader.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0656", "text": "Does the warranty cover a tablet that I dropped Thank you!", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0657", "text": "Good morning, Do you ship to the UK or only the US? This is the second time I'm writing. Pls reply asap", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0658", "text": "I need to change the delivery address on A-5907. Thank you!", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0659", "text": "hi there, my power bank still hasn't arrived and it has been 17 days.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0660", "text": "Good morning, Stop my order A-4560, I don't need the power bank now.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0661", "text": "Quick question My package with the router seems to be lost in transit More importantly payment failed three tmies at checkout I've been a customer for years Thanks in advance", "label": "payment_billing", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0662", "text": "hi, i'd like to make a warranty claim for my laptop. i ordered it during the sale. thanks in advance.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0663", "text": "Hello team My package with the power bank seems to be lost in transit This is the second time I'm writing Thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0664", "text": "how do i get my charger repaired or replaced under warranty", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0665", "text": "my package with the monitor seems to be lost in tarnsit", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0666", "text": "Hey, How do I get my SSD repaired or replcaed under warranty? Cheers", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0667", "text": "hi, order a-6870 is stuck on processing, what is going on? i ordered it dring the sale.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0668", "text": "Why was 15% taken off my refund Regards", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0669", "text": "question about delivery. pls reply asap", "label": "order_status", "kind": "vague", "other_topic": "shipping_info"}
+{"id": "T-0670", "text": "The price at checkout was higher than on the product page. My package with the headphones seems to be lost in transit.", "label": "payment_billing", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0671", "text": "I need to update the card on my account.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0672", "text": "hello, which monitor do you recommend for gaming?", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0673", "text": "i ordered a printer 16 days ago and have heard nothing.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0674", "text": "Quick question. Any update on A-8658? It was due yesterday. So now: i was promised a refund for A-8658 and nothing has arrived.", "label": "refund_status", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0675", "text": "Quick question. My refund hasn't shown up on my card. Pelase help.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0676", "text": "Hi It says delivered but I never got the router Thanks in advance", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0677", "text": "Hello, My soundbar is faulty, it keeps switching itself off. This is the second time I'm writing.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0678", "text": "Hi there, The soundbar is not right. It was a gift for my son.", "label": "return_request", "kind": "vague", "other_topic": "warranty_claim"}
+{"id": "T-0679", "text": "hello, my tv has a defect, the button is stuck. thanks.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0680", "text": "not happy with the smart watch, what can i do? i bought it last month.", "label": "return_request", "kind": "vague", "other_topic": "warranty_claim"}
+{"id": "T-0681", "text": "What size is the monitor? I need the dimensions. Thanks.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0682", "text": "Quick question. I need a return label for order A-3121.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0683", "text": "Hey, My refund hasn't shown up on my card. My order number is A-3519.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0684", "text": "hello, what size is the earbuds? i need the dimensions. thanks in advance.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0685", "text": "hi need to update the shipping adress on my order what are the delivery options for a power bank thank you!", "label": "cancel_or_change", "kind": "mixed", "other_topic": "shipping_info"}
+{"id": "T-0686", "text": "If I order a HDMI cable today, how fast is express? I've been a customer for years. Thank you!", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0687", "text": "Stop my order A-8035, I don't need the keyboard now.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0688", "text": "Do you deliver to PO boxes?", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0689", "text": "Good morning, What is your return policy on an opened smart watch?", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0690", "text": "money for the returned charger has not come through.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0691", "text": "Hey, I ordered the wrong HDMI cable, can I cancel before it ships? I ordered it during the sale.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0692", "text": "hello team, i was promised a refund for a-1242 and nothing has arrived. more importantly, i need a vat receipt for my smart watch. cheers", "label": "payment_billing", "kind": "mixed", "other_topic": "refund_status"}
+{"id": "T-0693", "text": "Can the tablet be wall mounted? I ordered it during the sale. Please help.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0694", "text": "Hello team, How do I cancel an order that is stlil processing? Also, it says delivered but I never got the monitor. Please help.", "label": "order_status", "kind": "mixed", "other_topic": "cancel_or_change"}
+{"id": "T-0695", "text": "can you add a monitor to order a-8877 before it ships? on top of that, any update on a-8877? it was due yesterday. thanks.", "label": "order_status", "kind": "mixed", "other_topic": "cancel_or_change"}
+{"id": "T-0696", "text": "Good morning Where is my order A-5529 I bought it last month Thanks", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0697", "text": "quick question one side of my tablet no longer works it is 9 months old please help", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0698", "text": "Good morning, Need to update the shipping address on my order. Regards", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0699", "text": "hi, am i still inside the return window? i received the ssd 19 days ago. pls reply asap", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0700", "text": "Hi, Where is my order A-6331? Anyway, ordered twice by mistake, please cacnel one of them. Thanks.", "label": "cancel_or_change", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0701", "text": "hi, money for the returned phone case has not come through. i already checked account > orders.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0702", "text": "Hey Can I change the address I'm moving next week", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0703", "text": "hi there, cancel my order for the phone case please. please help.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0704", "text": "Hi there, Has the refund for my soundbar been processed yet? Thanks.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0705", "text": "Hey, How do I get my charger repaired or replaced under warranty? Cheers", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0706", "text": "Quick question. How do I send back my speaker? It is not what I expected. And the speaker arrived fine but broke after 8 months of normal use.", "label": "warranty_claim", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0707", "text": "Hi, Can I change the address? I'm moving next week. Also, still waitnig for A-4547. When does it arrive? I'm travelling next week so it is urgent. Please help.", "label": "order_status", "kind": "mixed", "other_topic": "cancel_or_change"}
+{"id": "T-0708", "text": "hi there, how do i set up my new speaker? pls reply asap", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0709", "text": "Hi, The laptop doesn't fit my setup, I'd like to send it back. Please help.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0710", "text": "please call me about a-2644. it was a gift for my son. cheers", "label": "payment_billing", "kind": "vague", "other_topic": "order_status"}
+{"id": "T-0711", "text": "Does the monitor work with a Mac? Thanks in advance.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0712", "text": "Hi there, Ordered twice by mistake, please cancel one of them. Cheers", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0713", "text": "Hello, I only got part of my money back for the SSD. Pls reply asap", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0714", "text": "Which webcam do you recommend for gaming? Reards", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0715", "text": "hi problem with my tablet thanks in advance", "label": "product_question", "kind": "vague", "other_topic": "warranty_claim"}
+{"id": "T-0716", "text": "Hello team, My SSD has a defect, the button is stuck. I've been a customer for years.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0717", "text": "Hi, Where is my refund? Order A-3284. I already checked Account > Orders. Thanks.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0718", "text": "hey, am i still inside the return window? i received the power bank 14 days ago. regards", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0719", "text": "any update on a-2231? it was due yesterday. more importantly, can you add a e-reader to order a-2231 before it ships? thank you!", "label": "cancel_or_change", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0720", "text": "Hi there, Do you deliver to PO boxes? I ordered it during the sale.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0721", "text": "Can I get next-day delivery Thank you!", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0722", "text": "Hi You said the refund takes 5 business days and it has been 11 Please help", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0723", "text": "Hey, My package with the TV seems to be lost in transit.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0724", "text": "hi there, order a-5963 is stuck on processing, what is going on?", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0725", "text": "hey, my hdmi cable has a defect, the button is stuck. this is the second time i'm writing. please help.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0726", "text": "Good morning, You said the refund tkaes 5 business days and it has been 6. Thank you!", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0727", "text": "Is the laptop waterproof? Thank you!", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0728", "text": "Good morning The prcie at checkout was higher than on the product page It was a gift for my son Please help", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0729", "text": "Hello team, The discount code didn't apply to my HDMI cable. Money for the returned HDMI cable has not come through.", "label": "payment_billing", "kind": "mixed", "other_topic": "refund_status"}
+{"id": "T-0730", "text": "The courier says they tried to deliver my router but nobody came. Thanks.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0731", "text": "Reufnd for A-1246 still pending can you check My order number is A-1246 Pls reply asap", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0732", "text": "The tracking for A-3600 has not updated since last week. This is the second time I'm writing.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0733", "text": "Good morning Double payment taken for A-8408 please check Please help", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0734", "text": "Good morning, My power bank still hasn't arrived and it has been 11 days. Please help.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0735", "text": "good morning, how do i get my printer repaired or replaced under warranty? and does the printer have a usb-c port? please help.", "label": "product_question", "kind": "mixed", "other_topic": "warranty_claim"}
+{"id": "T-0736", "text": "I was charged twice for order A-6452 Pls reply asap", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0737", "text": "Hey, I put the wrong postcode on A-9347, can you fix it? Thanks.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0738", "text": "Hi, The tracking for A-9918 has not updated since last week. Thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0739", "text": "Hi there, I got the wrong colour keyboard and want to return it. This is the second time I'm writing. Thanks.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0740", "text": "Hello team, Can I return a soundbar that I already opened?", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0741", "text": "My soundbar stopped working after 11 months It was a gift for my son Regards", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0742", "text": "Hi, I only got part of my money back for the charger.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0743", "text": "hello team, want to exchange the tablet for a different model, or just return it.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0744", "text": "The price at checkout was higher than on the product page. I ordered it during the sale. Please help.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0745", "text": "Does this SSD support Bluetooth 5", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0746", "text": "Hi there, Reund for A-8470 still pending, can you check?", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0747", "text": "I returned the keyboard 5 days ago and still have no money back. Regards", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0748", "text": "Quick question. Status of my order please, number is A-5687.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0749", "text": "When will I get my rfund for A-7690? Cheers", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0750", "text": "Please cancel oredr A-7233 Thank you!", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0751", "text": "Where do I post my e-reader to return it? Pls rely asap", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0752", "text": "What is your return policy on an opened phone case I ordered it during the sale Regards", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0753", "text": "Does the speaker work with a Mac?", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0754", "text": "Is it too late to cancel A-9041? Thanks.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0755", "text": "Good morning Can the power bank be wall mounted And the charging port on my power bank failed what are my options My order number is A-5787 Please help", "label": "warranty_claim", "kind": "mixed", "other_topic": "product_question"}
+{"id": "T-0756", "text": "Hello team, It says delivered but I never got the webcam. Plaese help.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0757", "text": "whre is my order a-1878? cheers", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0758", "text": "Hey, Which speaker do you reommend for gaming?", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0759", "text": "Hello team, My tabet is faulty, it keeps switching itself off.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0760", "text": "Hello team, My refund hasn't shown up on my card. My order number is A-9300. Thanks.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0761", "text": "Please cncel order A-4210. I'm travelling next week so it is urgent. Thank you!", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0762", "text": "Hi there, Can someone look at A-2997 for me? Thanks in advance.", "label": "cancel_or_change", "kind": "vague", "other_topic": "order_status"}
+{"id": "T-0763", "text": "which courier do you use for deliveries?", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0764", "text": "hey, the webcam doesn't fit my setup, i'd like to send it back. thank you!", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0765", "text": "Quick question. I want to return the monitor I bought. Thank you!", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0766", "text": "hello team, my webcam still hasn't arrived and it has been 14 days.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0767", "text": "hello team, does the hdmi cable come with a charger in the box? i ordered it during the sale. regards", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0768", "text": "Is it too late to cncel A-6029? Cheers", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0769", "text": "Quick question My charger still hasn't arrived and it has been 9 days I ordered it during the sale Pls reply asap", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0770", "text": "why was 15% tkaen off my refund? pls reply asap", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0771", "text": "Quick question. Is my HDMI cable still under the 12 month warranty? Regards", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0772", "text": "Hello, Does the printer come with a charger in the box? Cheers", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0773", "text": "Hello team, Any update on A-1686? It was due yesterday.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0774", "text": "hi, how do i send back my router? it is not what i expected. it was a gift for my son.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0775", "text": "Tracking number for my smart watch doesn't work So now: the price at checkout was higher than on the product page Please help", "label": "payment_billing", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0776", "text": "Hi, Does the tablet have a USB-C port? Pls reply asap", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0777", "text": "Hello, Tracking number for my soundbar doesn't work. I'm travelling next week so it is urgent.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0778", "text": "Quick question. Status of my order please, number is A-9637. I already checked Account > Orders.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0779", "text": "Hello team, Has my e-reader been dispatched yet? Regrads", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0780", "text": "want to exchange the router for a different model, or just return it. i'm travelling next week so it is urgent. please help.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0781", "text": "Hello team, Will the e-reader be back in stock soon? Please help.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0782", "text": "hello team, want to exchange the tablet for a different model, or just return it. it was a gift for my son. cheers", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0783", "text": "hey, has the refund for my charger been processed yet? i've been a customer for years.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0784", "text": "Hey, Which courier do you use for deliveries? But what I really need: i ordered a headphones 8 days ago and have heard nothing. Please help.", "label": "order_status", "kind": "mixed", "other_topic": "shipping_info"}
+{"id": "T-0785", "text": "Hello team, I need a return label for order A-4516.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0786", "text": "The refund for my monitor was less than I paid, why? I already checked Account > Orders.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0787", "text": "Hello team, Still waiting for A-9989. When does it arrive? I bought it last month. Cheers", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0788", "text": "good morning, any update on a-1680? it was due yesterday. it was a gift for my son.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0789", "text": "returning a-2390 do i need the original box", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0790", "text": "Hello, Why was I charged tax on the soundbar? I'm travelling next week so it is urgent. Thank you!", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0791", "text": "Hello, I got the wrong colour e-reader and want to return it. I've been a customer for years. Thanks in advance.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0792", "text": "hello team, the discount code didn't apply to my mouse. more importantly, money for the returned mouse has not come through. thanks in advance.", "label": "refund_status", "kind": "mixed", "other_topic": "payment_billing"}
+{"id": "T-0793", "text": "Please call me about A-3985.", "label": "refund_status", "kind": "vague", "other_topic": "order_status"}
+{"id": "T-0794", "text": "Hey, Has the refund for my e-reader been processed yet? Cheers", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0795", "text": "Returning A-3885. Do I need the original box? Thanks.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0796", "text": "Hello, What is the battrey life of the SSD? Thanks.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0797", "text": "hello team, ordered twice by mistake, please cancel one of them. thank you!", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0798", "text": "Hello Which courier do you use for deliveries My order number is A-4520 Thanks", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0799", "text": "Hello team The refund for my TV was less than I paid why Regards", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0800", "text": "it says delivered but i never got the laptop", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0801", "text": "Good morning, When will I get my refund for A-4066? Thank you!", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0802", "text": "Hey, Is my phone case still under the 12 month warranty?", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0803", "text": "Hey, Has my laptop been dispatched yet? Pls reply asap", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0804", "text": "Can I change the address I'm moving next week I already checked Account > Orders Regards", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0805", "text": "I only got part of my money back for the e-reader. Thanks.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0806", "text": "Hello team, Has my soundbar been dispatched yet? Need to update the shipping address on my order. I've been a customer for years. Thank you!", "label": "order_status", "kind": "mixed", "other_topic": "cancel_or_change"}
+{"id": "T-0807", "text": "Does the monitor come with a charger in the box? Also, the battery in my monitor died after 2 months. Is that covered?", "label": "warranty_claim", "kind": "mixed", "other_topic": "product_question"}
+{"id": "T-0808", "text": "good morning, one side of my tv no longer works. it is 7 months old. i'm travelling next week so it is urgent. please help.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0809", "text": "Hi, Can the power bank be wall mounted?", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0810", "text": "Hi, How many business days is standard delivery? I've been a customer for years. Please help.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0811", "text": "hello, the charger won't turn on any more, is it under warranty?", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0812", "text": "Hi there, Has the refund for my charger been processed yet?", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0813", "text": "Where is my refund? Order A-6382.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0814", "text": "i was promised a refund for a-6267 and nothing has arrived. pls reply asap", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0815", "text": "Where is my refund? Order A-8373. Please help.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0816", "text": "My package with the e-reader seems to be lost in transit. I ordered it during the sale. Cheers", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0817", "text": "i want to return the printer i bought. regards", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0818", "text": "hi there, am i still inside the return window? i received the ssd 7 days ago. please help.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0819", "text": "Double payment taken for A-2509, please check. I already checked Account > Orders.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0820", "text": "Hello, The courier says they treid to deliver my TV but nobody came. Thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0821", "text": "How long do refunds take to reach my bank? Cheers", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0822", "text": "Please start a return for A-7368 Pls reply asap", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0823", "text": "Hey, Still waiting for A-6427. When does it arrive? Thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0824", "text": "Hey, Why was I charged tax on the phone case?", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0825", "text": "Can I get an invoice for A-3458? This is the second time I'm writing.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0826", "text": "Refund for A-5579 still pending can you check I already checked Account > Orders Thank you!", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0827", "text": "Hi, Problem with my monitor.", "label": "product_question", "kind": "vague", "other_topic": "warranty_claim"}
+{"id": "T-0828", "text": "Hey, My package with the tablet seems to be lost in transit. Thanks.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0829", "text": "hello, the laptop doesn't fit my setup, i'd like to send it back. anyway, where is my refund? order a-8539. i've been a customer for years.", "label": "refund_status", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0830", "text": "Do you offer weekend delivery? I ordered it during the sale. Please help.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0831", "text": "Good morning, I need to update the card on my account. It was a gift for my son. Thanks in advance.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0832", "text": "Good morning, Please start a return for A-5145. This is the second time I'm writing. Thank you!", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0833", "text": "hi, where is my order a-7609? thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0834", "text": "Hello, Please cancel order A-7701. I ordered it during the sale. Thanks.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0835", "text": "is there a restocking fee if i return the earbuds? ceers", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0836", "text": "quick question my power bank has a defect the button is stuck", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0837", "text": "the earbuds arrived fine but boke after 4 months of normal use.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0838", "text": "The screen on my charger has dead pixels, can I claim on the warranty? It was a gift for my son. Pls reply asap", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0839", "text": "hi there, the charging port on my tv failed, what are my options? pls reply asap", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0840", "text": "Hello Order A-9769 is stuck on processing what is going on Also can I pay for a power bank in instalments", "label": "payment_billing", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0841", "text": "Quick question. Is there a restocking fee if I return the keyboard? Please help.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0842", "text": "good morning, how do i set up my new webcam? this is the second time i'm writing. thank you!", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0843", "text": "Hi, Money for the returned webcam has not come through.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0844", "text": "Hello team, Is my TV still under the 12 month warranty? Thanks.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0845", "text": "Has the refund for my tablet been processed yet? Please help.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0846", "text": "Status of my order please, number is A-5803. Thanks.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0847", "text": "if i order a phone case today how fast is express please help", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0848", "text": "Hi, I was promised a refund for A-4793 and nothing has arrived. Thank you!", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0849", "text": "Is my printer still under the 12 month warranty? Pls reply asap", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0850", "text": "What are the delivery options for a earbuds? Cheers", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0851", "text": "hi there when will i get my refund for a-3694 thanks", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0852", "text": "How long does standard shipping take?", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0853", "text": "it says delivered but i never got the tv. my order number is a-4496. please help.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0854", "text": "Quick question. When will I get my refund for A-8342? Thanks.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0855", "text": "I want to swap the headphones in my order for a different colour before it goes out Cheers", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0856", "text": "hello, do you offer weekend delivery? please help.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0857", "text": "Hello I need a return label for order A-2267 I'm travelling next week so it is urgent Please help", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0858", "text": "hello team, is shipping free if i spend over $50? also, stop my order a-7247, i don't need the mouse now. pls reply asap", "label": "cancel_or_change", "kind": "mixed", "other_topic": "shipping_info"}
+{"id": "T-0859", "text": "Double payment taken for A-9654, please check. This is the second time I'm writing. Plaese help.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0860", "text": "Any update on A-1114 It was due yesterday I've been a customer for years Regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0861", "text": "Hello team, How do I pair the phone case with my phone?", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0862", "text": "Hi, Where is my order A-3817? I bought it last month. Regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0863", "text": "hey, order a-5807 is stuck on processing, what is going on? pls reply asap", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0864", "text": "There is a charge from you on my statement that I don't recognise. I already checked Account > Orders. Thanks.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0865", "text": "Can you tell me when order A-9936 will get here? Pls reply asap", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0866", "text": "Quick question. My webcam stopped working after 8 months. Pls reply asap", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0867", "text": "Hey, Status of my order please, number is A-7004. Thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0868", "text": "Hi, Money issue with my last order. Regards", "label": "refund_status", "kind": "vague", "other_topic": "payment_billing"}
+{"id": "T-0869", "text": "Hello team, Do you offer weekend delivery? Cheers", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0870", "text": "Quick question. Is the e-reader compatible with Android? Regards", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0871", "text": "What is the difference between the two printer models?", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0872", "text": "hi there, what is the battery life of the ssd? thank you!", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0873", "text": "what size is the tablet? i need the dimensions. regards", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0874", "text": "Still waiting for A-2082. When does it arrive? Please help.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0875", "text": "hi need to update the shipping address on my order", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0876", "text": "Quick question How do I send back my charger It is not what I expected Is the charger waterproof", "label": "return_request", "kind": "mixed", "other_topic": "product_question"}
+{"id": "T-0877", "text": "Good morning It says delivered but I never got the monitor More importantly can you add a monitor to order A-5544 before it ships I ordered it during the sale Pls reply asap", "label": "cancel_or_change", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0878", "text": "hi, do you offer weekend delivery? so now: how do i cancel an order that is still processing? regards", "label": "cancel_or_change", "kind": "mixed", "other_topic": "shipping_info"}
+{"id": "T-0879", "text": "Hi there Question about delivery I'm travelling next week so it is urgent Pls reply asap", "label": "shipping_info", "kind": "vague", "other_topic": "order_status"}
+{"id": "T-0880", "text": "Hello, The phone case doesn't fit my setup, I'd like to send it back. My order number is A-9375. Please help.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0881", "text": "Good morning Still waiting for A-4800 When does it arrive I ordered it during the sale Thanks in advance", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0882", "text": "Hi there How do I send back my soundbar It is not what I expected Please help", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0883", "text": "Hi, Question about delivery. Cheers", "label": "shipping_info", "kind": "vague", "other_topic": "order_status"}
+{"id": "T-0884", "text": "hey the router arrived fine but broke after 11 months of normal use i already checked account > orders thank you!", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0885", "text": "Hi, The refund for my SSD was less than I paid, why? This is the second time I'm writing. Regards", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0886", "text": "Hi there, I only got part of my money back for the keyboard. Thanks in advance.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0887", "text": "what is the battery life of the hdmi cable? it was a gift for my son.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0888", "text": "Hello team Is there a restocking fee if I return the printer", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0889", "text": "Hello team, Where is my refund? Order A-3791. I ordered it during the sale.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0890", "text": "good morning, i ordered a keyboard 4 days ago and have heard nothing. thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0891", "text": "hey i ordered a printer 10 days ago and have heard nothing thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0892", "text": "hello team is tehre a shipping fee to alaska i bought it last month cheers", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0893", "text": "Hello team, Ordered twice by mistake, please cancel one of them. I bought it last month. Regards", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0894", "text": "my laptop stopped working after 4 months thanks in advance", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0895", "text": "i only got part of my money back for the mouse. my order number is a-9449.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0896", "text": "hey, my package with the smart watch seems to be lost in transit. please help.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0897", "text": "Hello, Order A-1740 is stuck on processing, what is going on? On top of that, i put the wrong postcode on A-1740, can you fix it? I already checked Account > Orders.", "label": "cancel_or_change", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0898", "text": "hey, you said the refund takes 5 business days and it has been 12.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0899", "text": "I was charged twice for order A-1062. Thanks.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0900", "text": "Good morning My monitor has a defect the button is stuck I've been a customer for years Thanks", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0901", "text": "Good morning, Is it too late to cancel A-1015? It was a gift for my son. Regards", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0902", "text": "quick question. has my tablet been dispatched yet? thanks in advance.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0903", "text": "hello team, has the refund for my tablet been processed yet? thank you!", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0904", "text": "Hi there, Can I get next-day delivery?", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0905", "text": "Please start a return for A-5716. I already checked Account > Orders.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0906", "text": "Hi there, Is there a shipping fee to Alaska? I'm travelling next week so it is urgent.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0907", "text": "The router won't turn on any more, is it under warranty? I bought it last month. Please help.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0908", "text": "Still waiting for A-6546. When does it arrive? So now: i need to update the card on my account. Cheers", "label": "payment_billing", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0909", "text": "hello team, the screen on my mouse has dead pixels, can i claim on the warranty? cheers", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0910", "text": "Hi there, How do I get my headphones repaired or replaced under warranty? Anyway, is there a restocking fee if I return the headphones?", "label": "return_request", "kind": "mixed", "other_topic": "warranty_claim"}
+{"id": "T-0911", "text": "the keyboard arrived fine but broke after 11 months of normal use.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0912", "text": "Good morning, Payment failed three times at checkout. More importantly, how long do refunds take to reach my bank? It was a gift for my son. Thanks.", "label": "refund_status", "kind": "mixed", "other_topic": "payment_billing"}
+{"id": "T-0913", "text": "hello team problem with my laptop i already checked account > orders", "label": "warranty_claim", "kind": "vague", "other_topic": "product_question"}
+{"id": "T-0914", "text": "What is your return policy on an opened router? I already checked Account > Orders. Thanks in advance.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0915", "text": "hi, how do i pair the keyboard with my phone? regards", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0916", "text": "Hello, Is it too late to cancel A-6610? Pls reply asap", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0917", "text": "Is shipping free if I spnd over $50? Pls reply asap", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0918", "text": "how do i pair the power bank with my phone and i need a return label for order a-3862 thank you!", "label": "return_request", "kind": "mixed", "other_topic": "product_question"}
+{"id": "T-0919", "text": "Good morning My earbuds has a defect the button is stuck", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0920", "text": "Good morning, Money for the returned tablet has not come through.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0921", "text": "Hi there, One side of my headphones no longer works. It is 4 months old.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0922", "text": "Good morning, I was charged twice for order A-5485. Cheers", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0923", "text": "Hello, Does the e-reader work with a Mac? Thank you!", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0924", "text": "Hi, Which courier do you use for deliveries? Cheers", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0925", "text": "Good morning, The discount code didn't apply to my SSD. Cheers", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0926", "text": "good morning, my card was declined but the money left my account. cheers", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0927", "text": "Any updtae on A-8640? It was due yesterday.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0928", "text": "hello, i returned the router 8 days ago and still have no money back. cheers", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0929", "text": "How long do refunds take to reach my bank I already checekd Account > Orders Pls reply asap", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0930", "text": "can you tell me when order a-8421 will get here thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0931", "text": "Hey, I put the wrong postcode on A-6735, can you fix it? Cheers", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0932", "text": "good morning, what size is the headphones? i need the dimensions. it was a gift for my son.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0933", "text": "refund for a-7212 still pending can you cehck pls reply asap", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0934", "text": "hello team, what is the difference between the two monitor models?", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0935", "text": "Hello, Where is my refund? Order A-2295. Thank you!", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0936", "text": "Hello team, The screen on my smart watch has dead pixels, can I claim on the warranty? I'm travelling next week so it is urgent. Thank you!", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0937", "text": "quick question. i put the wrong postcode on a-4720, can you fix it? thanks in advance.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0938", "text": "Hello My tablet still hasn't arrvied and it has been 14 days Please help", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0939", "text": "Quick question One side of my soundbar no longer works It is 4 months old But what I really need: does the soundbar have a USB-C port I bought it last month Cheers", "label": "product_question", "kind": "mixed", "other_topic": "warranty_claim"}
+{"id": "T-0940", "text": "Hi there I returned the e-reader 7 days ago and sitll have no money back I ordered it during the sale Cheers", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0941", "text": "hi there any update on a-3836 it was due yesterday regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0942", "text": "Money issue with my last order My order number is A-5087", "label": "refund_status", "kind": "vague", "other_topic": "payment_billing"}
+{"id": "T-0943", "text": "Hey, My router still hasn't arived and it has been 6 days. I ordered it during the sale. Thanks in advance.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0944", "text": "order a-2073 is stuck on processing, what is going on?", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0945", "text": "Hello, I ordered the wrong TV, can I cancel before it ships? Anyway, still waitnig for A-4637. When does it arrive? This is the second time I'm writing.", "label": "order_status", "kind": "mixed", "other_topic": "cancel_or_change"}
+{"id": "T-0946", "text": "The courier says they tried to deliver my smart watch but nobody came This is the second time I'm writing Thanks in advance", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0947", "text": "quick question. there is a charge from you on my statement that i don't recognise. thanks.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0948", "text": "Good morning, When will I get my refund for A-1212?", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0949", "text": "please start a return for a-9906 i ordered it during the sale", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0950", "text": "good morning, where is my order a-1577? thanks in advance.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0951", "text": "Hi, Do you deliver to PO boxes? I bought it last month.", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0952", "text": "hey, has my tabet been dispatched yet? anyway, i need a vat receipt for my tablet.", "label": "payment_billing", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0953", "text": "Hey, My package with the power bank seems to be lost in transit. Thnak you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0954", "text": "hi, the printer arrived fine but broke after 3 months of normal use. thanks in advance.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0955", "text": "Refund for A-7490 still pending, can you check? My order number is A-7490. Thanks in advance.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0956", "text": "The price at checkout was higher than on the product page. Thanks.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0957", "text": "still waiting for a-8753. when does it arrive? thanks.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0958", "text": "The tablet is not right. I'm travelling next week so it is urgent. Regards", "label": "return_request", "kind": "vague", "other_topic": "warranty_claim"}
+{"id": "T-0959", "text": "Hello, The charging port on my monitor failed, what are my options? It was a gift for my son. Regards", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0960", "text": "Hi there, Where do I post my power bank to return it? Thanks in advance.", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0961", "text": "Question about delivery. I'm travelling next week so it is urgent.", "label": "shipping_info", "kind": "vague", "other_topic": "order_status"}
+{"id": "T-0962", "text": "quick question. how much is express delivery for a webcam? i've been a customer for years. thank you!", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0963", "text": "Hello, I need help with my order A-8559. Please help.", "label": "payment_billing", "kind": "vague", "other_topic": "order_status"}
+{"id": "T-0964", "text": "I need to change the delivery address on A-2890. It says delivered but I never got the laptop. Regards", "label": "cancel_or_change", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0965", "text": "hi there, still waiting for a-8129. when does it arrive? please help.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0966", "text": "I was promised a refund for A-5210 and nothing has arrived. Plese help.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0967", "text": "Hi there, Why was I charged tax on the HDMI cable? And my refund hasn't sohwn up on my card. Please help.", "label": "refund_status", "kind": "mixed", "other_topic": "payment_billing"}
+{"id": "T-0968", "text": "how long do refunds take to reach my bank? cheers", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0969", "text": "Hello, Has the refund for my speaker been processed yet? Cheers", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0970", "text": "hello, is there a restocking fee if i return the charger? but what i really need: one side of my charger no longer works. it is 8 months old.", "label": "warranty_claim", "kind": "mixed", "other_topic": "return_request"}
+{"id": "T-0971", "text": "hi, what size is the soundbar? i need the dimensions.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0972", "text": "Please start a return for A-3183. Pls reply asap", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0973", "text": "does the e-reader have a usb-c port? cheers", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0974", "text": "Hi, My soundbar still hasn't arrived and it has been 20 days. Regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0975", "text": "can the speaker be wall mounted? thnaks in advance.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0976", "text": "Any update on A-6595? It was due yesterday.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0977", "text": "Hi I need a VAT receipt for my power bank I ordered a power bank 11 days ago and have heard nothing", "label": "payment_billing", "kind": "mixed", "other_topic": "order_status"}
+{"id": "T-0978", "text": "good morning, the router won't turn on any more, is it under warranty?", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0979", "text": "Hi, Payment failed three times at checkout.", "label": "payment_billing", "kind": "clear", "other_topic": null}
+{"id": "T-0980", "text": "How much is express delivery for a phone case Regards", "label": "shipping_info", "kind": "clear", "other_topic": null}
+{"id": "T-0981", "text": "Good morning, Can I return a earbuds that I already opened?", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0982", "text": "Hello, I put the wrong postcode on A-6017, can you fix it? Thanks in advance.", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0983", "text": "Hello, Please call me about A-9085. Cheers", "label": "order_status", "kind": "vague", "other_topic": "refund_status"}
+{"id": "T-0984", "text": "Hello It says delivered but I never got the TV Pls reply asap", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0985", "text": "How long do refunds take to reach my bank? Thanks in advance.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0986", "text": "Hi there, I only got part of my money back for the headphones. I bought it last month. Regards", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0987", "text": "Hi there, Prolbem with my SSD. Thank you!", "label": "return_request", "kind": "vague", "other_topic": "warranty_claim"}
+{"id": "T-0988", "text": "please start a return for a-6489 i ordered it during the sale thank you!", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0989", "text": "Hi, I ordered a charger 16 days ago and have heard nothing. Thanks.", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0990", "text": "Hi, You said the refund takes 5 business days and it has been 14. Pls reply asap", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0991", "text": "Hello, Does the warranty cover a monitor that I dropped? It was a gift for my son. Please help.", "label": "warranty_claim", "kind": "clear", "other_topic": null}
+{"id": "T-0992", "text": "Good morning, I ordered a monitor 13 days ago and have heard nothing. Thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0993", "text": "hello team, where is my order a-8513? regards", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0994", "text": "Quick question Am I still inside the return window I received the speaker 18 days ago My order number is A-6616 Please help", "label": "return_request", "kind": "clear", "other_topic": null}
+{"id": "T-0995", "text": "Hi, Tracking number for my monitor doesn't work. Thank you!", "label": "order_status", "kind": "clear", "other_topic": null}
+{"id": "T-0996", "text": "hello team, i returned the ssd 20 days ago and still have no moey back.", "label": "refund_status", "kind": "clear", "other_topic": null}
+{"id": "T-0997", "text": "Hello team, Does the HDMI cable work with a Mac? Thanks in advance.", "label": "product_question", "kind": "clear", "other_topic": null}
+{"id": "T-0998", "text": "Is it too late to cancel A-6356", "label": "cancel_or_change", "kind": "clear", "other_topic": null}
+{"id": "T-0999", "text": "good morning, how do i pair the earbuds with my phone? so now: i need a return label for order a-8012. cheers", "label": "return_request", "kind": "mixed", "other_topic": "product_question"}
+{"id": "T-1000", "text": "Good morning Returning A-4404 Do I need the original box Regards", "label": "return_request", "kind": "clear", "other_topic": null}

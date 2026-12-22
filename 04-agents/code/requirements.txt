@@ -1,0 +1,6 @@
+# Core: everything in the book runs offline with these.
+pytest>=8
+pydantic>=2
+# Needed only for live mode (AIBOOK_LIVE=1), which calls a real model.
+anthropic>=1.0
+# Chapters that use a framework list it in their own chNN/requirements.txt.

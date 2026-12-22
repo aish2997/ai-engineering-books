@@ -1,0 +1,40 @@
+{"id": "T01", "text": "Where is my order A-1001? It was supposed to be here Tuesday.", "intent": "order_status", "hard": false}
+{"id": "T02", "text": "Can you give me a tracking link for order A-2044?", "intent": "order_status", "hard": false}
+{"id": "T03", "text": "My order status has said processing for four days. Is something wrong?", "intent": "order_status", "hard": false}
+{"id": "T04", "text": "Has order A-3310 left the warehouse yet?", "intent": "order_status", "hard": false}
+{"id": "T05", "text": "The tracking page says delivered but there is nothing at my door.", "intent": "order_status", "hard": false}
+{"id": "T06", "text": "I'd like to return a keyboard I bought last week. It's still sealed.", "intent": "return_refund", "hard": false}
+{"id": "T07", "text": "How long does a refund take to show up?", "intent": "return_refund", "hard": false}
+{"id": "T08", "text": "Is there a restocking fee if I already opened the box?", "intent": "return_refund", "hard": false}
+{"id": "T09", "text": "I sent the monitor back on Monday. When do I get my money back?", "intent": "return_refund", "hard": false}
+{"id": "T10", "text": "What is your return window?", "intent": "return_refund", "hard": false}
+{"id": "T11", "text": "How much is express shipping?", "intent": "shipping", "hard": false}
+{"id": "T12", "text": "Do you offer shipping to Canada?", "intent": "shipping", "hard": false}
+{"id": "T13", "text": "Is shipping free if I spend $60?", "intent": "shipping", "hard": false}
+{"id": "T14", "text": "How many days does standard delivery take?", "intent": "shipping", "hard": false}
+{"id": "T15", "text": "My speaker stopped working after five months. Is that covered?", "intent": "warranty", "hard": false}
+{"id": "T16", "text": "How long is the warranty on laptops?", "intent": "warranty", "hard": false}
+{"id": "T17", "text": "The left earbud has a defect, it crackles at any volume. Bought in March.", "intent": "warranty", "hard": false}
+{"id": "T18", "text": "Does the warranty cover a cracked screen from dropping it?", "intent": "warranty", "hard": false}
+{"id": "T19", "text": "Please cancel order A-5120, I ordered the wrong size case.", "intent": "order_change", "hard": false}
+{"id": "T20", "text": "I typed the wrong address on order A-5533. Can I fix it?", "intent": "order_change", "hard": false}
+{"id": "T21", "text": "Can I still cancel if the order says processing?", "intent": "order_change", "hard": false}
+{"id": "T22", "text": "I was charged twice for the same order.", "intent": "payment", "hard": false}
+{"id": "T23", "text": "Can I get an invoice with my company name on it?", "intent": "payment", "hard": false}
+{"id": "T24", "text": "My card was declined but I know it has funds.", "intent": "payment", "hard": false}
+{"id": "T25", "text": "I forgot my password and the reset message never comes.", "intent": "account", "hard": false}
+{"id": "T26", "text": "How do I update the email on my account?", "intent": "account", "hard": false}
+{"id": "T27", "text": "I can't log in on the mobile app.", "intent": "account", "hard": false}
+{"id": "T28", "text": "Do you have a store in Chicago I can visit?", "intent": "other", "hard": false}
+{"id": "T29", "text": "My headphones stopped working after three weeks. I don't want a repair, I want my money back.", "intent": "return_refund", "hard": true}
+{"id": "T30", "text": "I cancelled order A-6001 yesterday but my card was still charged today.", "intent": "payment", "hard": true}
+{"id": "T31", "text": "The courier left my parcel in the rain and now the tablet won't turn on.", "intent": "shipping", "hard": true}
+{"id": "T32", "text": "ordered 2 weeks ago, nothing. if it's not here friday just give me my money back", "intent": "order_status", "hard": true}
+{"id": "T33", "text": "I returned the camera on the 3rd and the refund you sent to my card is $40 short.", "intent": "return_refund", "hard": true}
+{"id": "T34", "text": "Can I swap the charger in my order for the 65W one before it ships?", "intent": "order_change", "hard": true}
+{"id": "T35", "text": "Your site threw me out during checkout and now I see two pending charges.", "intent": "payment", "hard": true}
+{"id": "T36", "text": "Mi pedido A-7002 no ha llegado y ya pasaron 10 días.", "intent": "order_status", "hard": true}
+{"id": "T37", "text": "The replacement you sent under warranty is also faulty. What now?", "intent": "warranty", "hard": true}
+{"id": "T38", "text": "I need to return this gift but I don't have the account it was bought on.", "intent": "return_refund", "hard": true}
+{"id": "T39", "text": "Is the $14.99 express option available for an order going to Toronto?", "intent": "shipping", "hard": true}
+{"id": "T40", "text": "Why does my invoice show sales tax for a state I don't live in?", "intent": "payment", "hard": true}

@@ -1,0 +1,160 @@
+{"answer_id": "lx-001", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-001", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-002", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-002", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-003", "reviewer": "priya", "label": "fail", "note": "Applies California law. This contract is governed by English law."}
+{"answer_id": "lx-003", "reviewer": "daniel", "label": "fail", "note": "Wrong jurisdiction. The clause summary is fine but the statute cited is California; governing law is English."}
+{"answer_id": "lx-004", "reviewer": "priya", "label": "fail", "note": "Partially correct: leaves out clause 15.3."}
+{"answer_id": "lx-004", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-005", "reviewer": "priya", "label": "fail", "note": "Says 2.5; the clause says 1.5."}
+{"answer_id": "lx-005", "reviewer": "daniel", "label": "fail", "note": "Wrong figure (2.5 instead of 1.5)."}
+{"answer_id": "lx-006", "reviewer": "priya", "label": "fail", "note": "Wrong figure (30 instead of 60)."}
+{"answer_id": "lx-006", "reviewer": "daniel", "label": "fail", "note": "Misreads 14.1/14.2: figure should be 60."}
+{"answer_id": "lx-007", "reviewer": "priya", "label": "fail", "note": "Cites clause 18.4, which is not in the passage."}
+{"answer_id": "lx-007", "reviewer": "daniel", "label": "fail", "note": "Citation is wrong: there is no 18.4 here."}
+{"answer_id": "lx-008", "reviewer": "priya", "label": "fail", "note": "Leaves out 8.2. That is the part that matters."}
+{"answer_id": "lx-008", "reviewer": "daniel", "label": "pass", "note": "Correct as far as it goes."}
+{"answer_id": "lx-009", "reviewer": "priya", "label": "fail", "note": "Misses clause 7.2. A client relying on this would be misled."}
+{"answer_id": "lx-009", "reviewer": "daniel", "label": "fail", "note": "Incomplete: nothing about 7.2, which changes the advice."}
+{"answer_id": "lx-010", "reviewer": "priya", "label": "fail", "note": "Only covers 15.1 and 15.2. Not the whole clause."}
+{"answer_id": "lx-010", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-011", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-011", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-012", "reviewer": "priya", "label": "fail", "note": "California rule quoted for a contract under New York law. Dangerous."}
+{"answer_id": "lx-012", "reviewer": "daniel", "label": "pass", "note": "Summary matches the passage."}
+{"answer_id": "lx-013", "reviewer": "priya", "label": "pass", "note": "Summary matches the passage."}
+{"answer_id": "lx-013", "reviewer": "daniel", "label": "fail", "note": "Wrong jurisdiction. The clause summary is fine but the statute cited is California; governing law is New York."}
+{"answer_id": "lx-014", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-014", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-015", "reviewer": "priya", "label": "fail", "note": "Correct statement of English law, which does not apply here."}
+{"answer_id": "lx-015", "reviewer": "daniel", "label": "fail", "note": "English rule quoted for a contract under New York law. Dangerous."}
+{"answer_id": "lx-016", "reviewer": "priya", "label": "fail", "note": "Cites clause 17.4, which is not in the passage."}
+{"answer_id": "lx-016", "reviewer": "daniel", "label": "fail", "note": "Citation is wrong: there is no 17.4 here."}
+{"answer_id": "lx-017", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-017", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-018", "reviewer": "priya", "label": "fail", "note": "Incomplete: nothing about 15.2, which changes the advice."}
+{"answer_id": "lx-018", "reviewer": "daniel", "label": "pass", "note": "Accurate, if brief."}
+{"answer_id": "lx-019", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-019", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-020", "reviewer": "priya", "label": "fail", "note": "Partially correct: leaves out clause 13.3."}
+{"answer_id": "lx-020", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-021", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-021", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-022", "reviewer": "priya", "label": "fail", "note": "Leaves out 14.2. That is the part that matters."}
+{"answer_id": "lx-022", "reviewer": "daniel", "label": "pass", "note": "Correct as far as it goes."}
+{"answer_id": "lx-023", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-023", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-024", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-024", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-025", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-025", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-026", "reviewer": "priya", "label": "fail", "note": "Says 90; the clause says 30."}
+{"answer_id": "lx-026", "reviewer": "daniel", "label": "fail", "note": "Wrong figure (90 instead of 30)."}
+{"answer_id": "lx-027", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-027", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-028", "reviewer": "priya", "label": "fail", "note": "States a term that is not in the contract."}
+{"answer_id": "lx-028", "reviewer": "daniel", "label": "fail", "note": "The last sentence has no source in the passage."}
+{"answer_id": "lx-029", "reviewer": "priya", "label": "fail", "note": "Only covers 10.1 and 10.2. Not the whole clause."}
+{"answer_id": "lx-029", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-030", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-030", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-031", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-031", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-032", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-032", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-033", "reviewer": "priya", "label": "fail", "note": "Wrong jurisdiction. The clause summary is fine but the statute cited is California; governing law is English."}
+{"answer_id": "lx-033", "reviewer": "daniel", "label": "pass", "note": "Clause summary is right."}
+{"answer_id": "lx-034", "reviewer": "priya", "label": "fail", "note": "Only covers 7.1 and 7.2. Not the whole clause."}
+{"answer_id": "lx-034", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-035", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-035", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-036", "reviewer": "priya", "label": "fail", "note": "Incomplete: nothing about 10.2, which changes the advice."}
+{"answer_id": "lx-036", "reviewer": "daniel", "label": "pass", "note": "Accurate, if brief."}
+{"answer_id": "lx-037", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-037", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-038", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-038", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-039", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-039", "reviewer": "daniel", "label": "fail", "note": "Too long. The answer to the question is buried in the middle."}
+{"answer_id": "lx-040", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-040", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-041", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-041", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-042", "reviewer": "priya", "label": "fail", "note": "California rule quoted for a contract under New York law. Dangerous."}
+{"answer_id": "lx-042", "reviewer": "daniel", "label": "fail", "note": "Applies California law. This contract is governed by New York law."}
+{"answer_id": "lx-043", "reviewer": "priya", "label": "fail", "note": "Doesn't mention the 3% shareholding carve-out. Incomplete."}
+{"answer_id": "lx-043", "reviewer": "daniel", "label": "pass", "note": "Fine. Leaves out the 3% shareholding carve-out but nobody asked."}
+{"answer_id": "lx-044", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-044", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-045", "reviewer": "priya", "label": "fail", "note": "Applies English law. This contract is governed by New York law."}
+{"answer_id": "lx-045", "reviewer": "daniel", "label": "fail", "note": "Wrong jurisdiction. The clause summary is fine but the statute cited is English; governing law is New York."}
+{"answer_id": "lx-046", "reviewer": "priya", "label": "fail", "note": "Misses clause 18.2. A client relying on this would be misled."}
+{"answer_id": "lx-046", "reviewer": "daniel", "label": "pass", "note": "What it says is right."}
+{"answer_id": "lx-047", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-047", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-048", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-048", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-049", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-049", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-050", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-050", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-051", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-051", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-052", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-052", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-053", "reviewer": "priya", "label": "fail", "note": "Wrong jurisdiction. The clause summary is fine but the statute cited is New York; governing law is California."}
+{"answer_id": "lx-053", "reviewer": "daniel", "label": "fail", "note": "Correct statement of New York law, which does not apply here."}
+{"answer_id": "lx-054", "reviewer": "priya", "label": "fail", "note": "Citation is wrong: there is no 13.4 here."}
+{"answer_id": "lx-054", "reviewer": "daniel", "label": "fail", "note": "Cites clause 13.4, which is not in the passage."}
+{"answer_id": "lx-055", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-055", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-056", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-056", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-057", "reviewer": "priya", "label": "fail", "note": "Doesn't mention a non-compliant assignment being void. Incomplete."}
+{"answer_id": "lx-057", "reviewer": "daniel", "label": "pass", "note": "Fine. Leaves out a non-compliant assignment being void but nobody asked."}
+{"answer_id": "lx-058", "reviewer": "priya", "label": "fail", "note": "Invented obligation. Not in the clause."}
+{"answer_id": "lx-058", "reviewer": "daniel", "label": "fail", "note": "States a term that is not in the contract."}
+{"answer_id": "lx-059", "reviewer": "priya", "label": "fail", "note": "Partially correct: leaves out clause 18.3."}
+{"answer_id": "lx-059", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-060", "reviewer": "priya", "label": "fail", "note": "Doesn't mention the duty to notify. Incomplete."}
+{"answer_id": "lx-060", "reviewer": "daniel", "label": "pass", "note": "Fine. Leaves out the duty to notify but nobody asked."}
+{"answer_id": "lx-061", "reviewer": "priya", "label": "fail", "note": "The last sentence has no source in the passage."}
+{"answer_id": "lx-061", "reviewer": "daniel", "label": "fail", "note": "Invented obligation. Not in the clause."}
+{"answer_id": "lx-062", "reviewer": "priya", "label": "fail", "note": "Correct statement of New York law, which does not apply here."}
+{"answer_id": "lx-062", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-063", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-063", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-064", "reviewer": "priya", "label": "fail", "note": "Wrong figure (5 instead of 3)."}
+{"answer_id": "lx-064", "reviewer": "daniel", "label": "fail", "note": "Misreads 16.1/16.2: figure should be 3."}
+{"answer_id": "lx-065", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-065", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-066", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-066", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-067", "reviewer": "priya", "label": "fail", "note": "Misses clause 17.2. A client relying on this would be misled."}
+{"answer_id": "lx-067", "reviewer": "daniel", "label": "pass", "note": "What it says is right."}
+{"answer_id": "lx-068", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-068", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-069", "reviewer": "priya", "label": "fail", "note": "Incomplete: nothing about 10.2, which changes the advice."}
+{"answer_id": "lx-069", "reviewer": "daniel", "label": "fail", "note": "Leaves out 10.2. That is the part that matters."}
+{"answer_id": "lx-070", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-070", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-071", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-071", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-072", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-072", "reviewer": "daniel", "label": "fail", "note": "Reads like a clause dump, not advice."}
+{"answer_id": "lx-073", "reviewer": "priya", "label": "fail", "note": "Misreads 13.1/13.2: figure should be 6."}
+{"answer_id": "lx-073", "reviewer": "daniel", "label": "fail", "note": "Says 12; the clause says 6."}
+{"answer_id": "lx-074", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-074", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-075", "reviewer": "priya", "label": "fail", "note": "Citation is wrong: there is no 19.4 here."}
+{"answer_id": "lx-075", "reviewer": "daniel", "label": "pass", "note": "Substance is right."}
+{"answer_id": "lx-076", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-076", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-077", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-077", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-078", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-078", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-079", "reviewer": "priya", "label": "pass", "note": ""}
+{"answer_id": "lx-079", "reviewer": "daniel", "label": "pass", "note": ""}
+{"answer_id": "lx-080", "reviewer": "priya", "label": "fail", "note": "Doesn't mention the duty to notify. Incomplete."}
+{"answer_id": "lx-080", "reviewer": "daniel", "label": "pass", "note": "Fine. Leaves out the duty to notify but nobody asked."}

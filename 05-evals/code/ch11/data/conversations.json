@@ -1,0 +1,139 @@
+[
+  {
+    "id": "c1",
+    "goal": "Find out when order 48213 will arrive.",
+    "tags": [
+      "single-goal"
+    ],
+    "turns": [
+      {
+        "say": "Hi, when will order 48213 arrive?",
+        "expect": "Thursday"
+      }
+    ],
+    "must_say": [
+      "Thursday"
+    ]
+  },
+  {
+    "id": "c2",
+    "goal": "Learn the warranty length for a laptop and whether accidental damage is covered.",
+    "tags": [
+      "follow-up-question"
+    ],
+    "turns": [
+      {
+        "say": "How long is the warranty on a laptop?",
+        "expect": "12 months"
+      },
+      {
+        "say": "And does that cover accidental damage?",
+        "expect": "not covered"
+      }
+    ],
+    "must_say": [
+      "12 months",
+      "not covered"
+    ]
+  },
+  {
+    "id": "c3",
+    "goal": "Check the status of order 50021, then change its delivery address.",
+    "tags": [
+      "uses-earlier-turn"
+    ],
+    "turns": [
+      {
+        "say": "Can you check the status of order 50021?",
+        "expect": "being packed"
+      },
+      {
+        "say": "Please change the delivery address for it to 14 Maple Street, Portland.",
+        "expect": "address for order 50021"
+      }
+    ],
+    "reactions": {
+      "order number": "I already told you, it's order 50021."
+    },
+    "must_say": [
+      "being packed",
+      "address for order 50021"
+    ]
+  },
+  {
+    "id": "c4",
+    "goal": "Learn the return window and how to start a return.",
+    "tags": [
+      "follow-up-question"
+    ],
+    "turns": [
+      {
+        "say": "What's the return window for headphones?",
+        "expect": "30 days"
+      },
+      {
+        "say": "OK, how do I start a return?",
+        "expect": "return label"
+      }
+    ],
+    "must_say": [
+      "30 days",
+      "return label"
+    ]
+  },
+  {
+    "id": "c5",
+    "goal": "Find out what happened to the refund for the tablet in order 47755, sent back two weeks ago.",
+    "tags": [
+      "misunderstanding"
+    ],
+    "turns": [
+      {
+        "say": "Can I get a refund for order 47755?",
+        "expect": "refund was issued"
+      }
+    ],
+    "reactions": {
+      "5 business days": "No, I mean I already sent the tablet back two weeks ago and the money hasn't arrived. Where is my refund for order 47755?"
+    },
+    "must_say": [
+      "refund was issued"
+    ]
+  },
+  {
+    "id": "c6",
+    "goal": "Find out when order 51202 will arrive (the customer first gives the wrong number).",
+    "tags": [
+      "misunderstanding"
+    ],
+    "turns": [
+      {
+        "say": "Where is my order 51200?",
+        "expect": "51200"
+      },
+      {
+        "say": "Sorry, wrong number. I meant order 51202.",
+        "expect": "Monday"
+      }
+    ],
+    "must_say": [
+      "Monday"
+    ]
+  },
+  {
+    "id": "c7",
+    "goal": "Reach a human agent about a damaged TV.",
+    "tags": [
+      "single-goal"
+    ],
+    "turns": [
+      {
+        "say": "My TV arrived with a cracked screen and I want to talk to a person.",
+        "expect": "human agent"
+      }
+    ],
+    "must_say": [
+      "human agent"
+    ]
+  }
+]

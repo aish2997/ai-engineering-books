@@ -1,0 +1,22 @@
+## header
+Tessera Semiconductor Ltd.
+Quarterly report for the period ended September 30, 2026 (Q3 2026)
+(in millions of US dollars, except per-share amounts)
+
+## income_statement
+                                       Q3 2026     Q3 2025
+Revenue                                  228.4       301.7
+Cost of revenue                          156.5       181.9
+Gross profit                              71.9       119.8
+Research and development                  58.8        60.3
+Selling, general and admin.               31.7        33.9
+Operating income (loss)                 (18.6)        25.6
+Net income (loss)                       (22.1)        17.4
+Diluted earnings (loss) per share       (0.31)        0.24
+
+## highlights
+Demand for industrial sensor chips remained weak as customers continued to reduce inventory.
+The company recorded a $9.2 million inventory write-down in cost of revenue.
+
+## outlook
+Management expects Q4 2026 revenue to be flat to slightly up sequentially and does not expect to return to profitability before mid-2027.

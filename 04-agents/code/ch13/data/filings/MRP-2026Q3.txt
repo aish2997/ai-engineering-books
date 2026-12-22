@@ -1,0 +1,21 @@
+## header
+Meridian Paper Company
+Quarterly report for the period ended September 30, 2026 (Q3 2026)
+(in millions of US dollars, except per-share amounts)
+
+## income_statement
+                                       Q3 2026     Q3 2025
+Revenue                                  156.8       162.3
+Cost of revenue                          117.7       120.9
+Gross profit                              39.1        41.4
+Selling, general and admin.               26.7        26.1
+Operating income                          12.4        15.3
+Net income                                 8.9        10.6
+Diluted earnings per share                0.37        0.44
+
+## highlights
+Packaging-grade volumes rose 3% while graphic paper volumes fell 11%.
+Energy costs were 8% lower than in the prior-year quarter.
+
+## outlook
+The company plans to convert one graphic-paper machine to packaging grades in the first half of 2027.

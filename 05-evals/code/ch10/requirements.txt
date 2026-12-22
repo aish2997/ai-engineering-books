@@ -1,0 +1,4 @@
+# The chapter's own code needs only the standard library.
+# Needed only for the tool walkthrough (ch10/langsmith_walkthrough.py):
+agentevals>=0.0.9
+langsmith>=0.4

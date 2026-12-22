@@ -1,0 +1,4 @@
+# Only the tool walkthrough (lg_gate.py, lg_rerun.py, solutions/ex4_langgraph_reject.py) needs these.
+# Versions are the ones the chapter was run with on 1 December 2026.
+langgraph==1.2.25
+langgraph-checkpoint-sqlite==3.1.3

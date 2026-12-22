@@ -1,0 +1,19 @@
+$selected
+Answer the lawyer's question about the contract, using only the contract text you were given above.
+
+Work in this order, because the lawyer will check every quote before reading your answer:
+1. Find the passages that answer the question and copy each one character for character, with its clause number. Include a passage that limits or adds a condition to another, such as a fee, an exception or a "subject to".
+2. Write the answer from those passages alone. Every figure in the answer must appear in a quote. Refer to clauses only with [clause number] markers.
+
+Reply in exactly this format:
+
+<quotes>
+[clause number] "the passage, copied exactly"
+</quotes>
+<answer>
+Your answer in one to three sentences, with a [clause number] marker after each claim.
+</answer>
+
+If the text you were given does not answer the question, do not answer from general knowledge of contracts. Reply with NONE between the quotes tags and NOT_IN_CONTRACT between the answer tags. An honest "not there" is useful to the lawyer; a guess is not.
+
+<question>$question</question>

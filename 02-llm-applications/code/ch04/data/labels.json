@@ -1,0 +1,29 @@
+{
+  "J-1041": {
+    "symptoms": ["sore throat", "dry cough", "mild fever"],
+    "medications": {
+      "paracetamol": {"dose": "500 mg", "frequency": "four_times_daily"}
+    }
+  },
+  "J-1042": {
+    "symptoms": ["morning headaches", "ankle swelling"],
+    "medications": {
+      "amlodipine": {"dose": "10 mg", "frequency": "once_daily"},
+      "hydrochlorothiazide": {"dose": "12.5 mg", "frequency": "once_daily"}
+    }
+  },
+  "J-1043": {
+    "symptoms": ["right ear pain", "fever", "poor sleep", "runny nose"],
+    "medications": {
+      "amoxicillin": {"dose": "5 ml", "frequency": "three_times_daily"},
+      "ibuprofen": {"dose": null, "frequency": "as_needed"}
+    }
+  },
+  "J-1044": {
+    "symptoms": ["right knee pain", "swelling after running", "morning stiffness"],
+    "medications": {
+      "omeprazole": {"dose": "20 mg", "frequency": "once_daily"},
+      "ibuprofen": {"dose": null, "frequency": "as_needed"}
+    }
+  }
+}

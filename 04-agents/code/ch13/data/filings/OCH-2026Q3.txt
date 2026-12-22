@@ -1,0 +1,20 @@
+## header
+Orchard Health Group
+Trading update for the three months ended September 30, 2026 (Q3 2026)
+(in millions of US dollars, except per-share amounts)
+
+## income_statement
+                                       Q3 2026     Q3 2025
+Revenue                                   88.2        79.5
+Gross profit                              51.3        45.7
+Adjusted EBITDA                           14.9        11.8
+Net income                                 6.1         4.4
+Diluted earnings per share                0.19        0.14
+Adjusted EBITDA excludes share-based compensation and acquisition costs. A full income statement
+will be published with the annual report.
+
+## highlights
+Clinic visits rose 9% and the group opened four new sites.
+
+## outlook
+Full-year revenue guidance is unchanged at $345 million to $355 million.

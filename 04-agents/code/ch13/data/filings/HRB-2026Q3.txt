@@ -1,0 +1,22 @@
+## header
+Halden Robotics, Inc.
+Quarterly report for the period ended September 30, 2026 (Q3 2026)
+(in millions of US dollars, except per-share amounts)
+
+## income_statement
+                                       Q3 2026     Q3 2025
+Revenue                                  412.6       371.9
+Cost of revenue                          243.4       225.0
+Gross profit                             169.2       146.9
+Research and development                  61.0        56.2
+Selling, general and admin.               49.9        46.6
+Operating income                          58.3        44.1
+Net income                                44.7        33.0
+Diluted earnings per share                1.12        0.84
+
+## highlights
+Warehouse-automation orders grew for the fifth consecutive quarter, led by two new grocery customers in North America.
+Service and software revenue reached 31% of total revenue, up from 27% a year earlier.
+
+## outlook
+For Q4 2026 the company expects revenue between $420 million and $435 million.

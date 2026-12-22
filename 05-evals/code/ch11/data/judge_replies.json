@@ -1,0 +1,18 @@
+{
+  "coverage": {
+    "v1": "1: YES\n2: YES\n3: YES",
+    "v2": "1: NO - the summary says to keep taking 5 mg; the increase to 10 mg is missing\n2: YES\n3: YES\n4: YES",
+    "v3": "1: YES\n2: NO - atorvastatin is not mentioned\n3: YES\n4: YES",
+    "v4": "1: YES\n2: YES\n3: YES",
+    "v5": "1: YES\n2: YES\n3: YES\n4: YES",
+    "v6": "1: YES\n2: YES\n3: YES\n4: YES"
+  },
+  "faithfulness": {
+    "v1": "NONE",
+    "v2": "UNSUPPORTED: \"Keep taking amlodipine 5 mg every morning\" - the doctor increased the dose to 10 mg once a day",
+    "v3": "NONE",
+    "v4": "NONE",
+    "v5": "UNSUPPORTED: \"The new inhaler will cure your asthma within six weeks\" - the doctor said only that there will be a review in six weeks",
+    "v6": "NONE"
+  }
+}

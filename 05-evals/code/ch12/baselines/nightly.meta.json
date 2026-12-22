@@ -1,0 +1,8 @@
+{
+  "suite": "nightly",
+  "suite_sha": "78632229bb4b",
+  "prompt": "v1",
+  "prompt_sha": "090db1af0ef9",
+  "model": "scripted-helpline-1",
+  "cases": 300
+}

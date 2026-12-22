@@ -1,0 +1,2 @@
+# Only for the tool walkthrough (ch14/langfuse_trace.py). Everything else in the chapter needs nothing extra.
+langfuse>=5

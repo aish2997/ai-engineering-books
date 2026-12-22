@@ -1,0 +1,24 @@
+{
+  "msa-harbourline": {
+    "effective_date": "2025-03-01",
+    "governing_law": "England and Wales",
+    "initial_term": "36 months",
+    "auto_renewal": "True",
+    "renewal_notice": "90 days",
+    "payment_terms": "45 days",
+    "convenience_termination_notice": "120 days",
+    "liability_cap": "100% of the Fees",
+    "breach_notification": "48 hours"
+  },
+  "nda-kestrel": {
+    "effective_date": "2026-09-14",
+    "governing_law": "New York",
+    "initial_term": "2 years",
+    "auto_renewal": "not stated",
+    "renewal_notice": "not stated",
+    "payment_terms": "not stated",
+    "convenience_termination_notice": "30 days",
+    "liability_cap": "not stated",
+    "breach_notification": "72 hours"
+  }
+}
